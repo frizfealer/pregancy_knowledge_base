@@ -1548,7 +1548,6 @@
       "tags": [
         "health",
         "mid",
-        "w16",
         "curated"
       ],
       "sources": [
@@ -1556,9 +1555,14 @@
         "https://www.cdc.gov/hearher/about/index.html",
         "https://archive.cdc.gov/www_cdc_gov/maternal-mortality/php/data-research/mmrc-2017-2019.html",
         "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/",
-        "https://health.ny.gov/publications/19661.pdf",
+        "https://healthweb-back.health.ny.gov/community/pregnancy/hear_her/",
         "https://www.cdc.gov/hearher/news-media/article-urgent-warning-signs.html",
-        "https://www.MCHB.HRSA.gov/sites/default/files/mchb/hotline-toolkit/poster-nmmhh-005.pdf"
+        "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
+        "https://www.cdc.gov/blood-clots/risk-factors/pregnancy.html",
+        "https://www.medlineplus.gov/ency/patientinstructions/000593.htm",
+        "https://www.cdc.gov/hearher/hcp/overview/other.html",
+        "https://www.cdc.gov/maternal-mortality/php/data-research/mmrc/?cove-tab=1",
+        "https://www.cdc.gov/maternal-mortality/preventing-pregnancy-related-deaths/index.html"
       ],
       "cards": [
         {
@@ -1603,12 +1607,12 @@
         },
         {
           "q": {
-            "zh-Hant": "腿或手臂嚴重腫、紅、痛，在什麼期間算警訊？",
-            "en": "During what window is severe swelling, redness or pain of a leg or arm a warning sign?"
+            "zh-Hant": "Hear Her 肢體警訊標示到產後幾週？超過這時間就安全了嗎？",
+            "en": "How long does Hear Her specify for limb symptoms, and does risk end then?"
           },
           "a": {
-            "zh-Hant": "懷孕期間任何時候，到產後 6 週。",
-            "en": "Any time during pregnancy, up to 6 weeks after birth."
+            "zh-Hant": "標示到產後 6 週，但 CDC 指出血栓風險可延續至 3 個月；超過 6 週有疑似症狀仍須儘快就醫。",
+            "en": "Through 6 weeks postpartum, but CDC notes elevated clot risk through 3 months; seek prompt assessment for suspected symptoms even later."
           }
         }
       ]

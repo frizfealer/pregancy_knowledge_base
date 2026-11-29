@@ -1532,6 +1532,86 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "urgent-maternal-warning-signs",
+      "file": "daily/2026-11-29-urgent-maternal-warning-signs.html",
+      "title": {
+        "zh-Hant": "身體不對勁時，先說「我懷孕了」：CDC 的 15 個警訊，產後一年內都要記得",
+        "en": "When something feels wrong, start with \"I'm pregnant\": CDC's 15 warning signs still count for a year after birth"
+      },
+      "summary": {
+        "zh-Hant": "CDC 列出 15 個孕期和產後一年內要立即就醫的警訊，就醫時要說明正懷孕或一年內懷過孕。美國 36 州 2017–2019 年的資料中，超過 8 成孕產相關死亡被判定可以預防，53% 發生在產後 7 天到 1 年。",
+        "en": "CDC lists 15 warning signs that need care right away during pregnancy and for a year after, and says to mention that you are or recently were pregnant. In 2017–2019 data from 36 states, over 80% of pregnancy-related deaths were judged preventable, and 53% happened 7 days to 1 year after birth."
+      },
+      "tags": [
+        "health",
+        "mid",
+        "w16",
+        "curated"
+      ],
+      "sources": [
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+        "https://www.cdc.gov/hearher/about/index.html",
+        "https://archive.cdc.gov/www_cdc_gov/maternal-mortality/php/data-research/mmrc-2017-2019.html",
+        "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/",
+        "https://health.ny.gov/publications/19661.pdf",
+        "https://www.cdc.gov/hearher/news-media/article-urgent-warning-signs.html",
+        "https://www.MCHB.HRSA.gov/sites/default/files/mchb/hotline-toolkit/poster-nmmhh-005.pdf"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "出現警訊去就醫時，CDC 要你先告訴醫療人員什麼？",
+            "en": "When you seek care for a warning sign, what does CDC say to tell the staff?"
+          },
+          "a": {
+            "zh-Hant": "你正懷孕，或一年內懷過孕。",
+            "en": "That you are pregnant or were pregnant within the last year."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼值得記這些警訊？審查委員會判定多少孕產相關死亡可以預防？",
+            "en": "Why learn these signs? What share of pregnancy-related deaths did review committees judge preventable?"
+          },
+          "a": {
+            "zh-Hant": "超過 8 成（2017–2019 年 36 州資料為 84.2%）。",
+            "en": "More than 80% (84.2% in the 2017–2019 data from 36 states)."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "孕產相關死亡有多少比例發生在產後 7 天到 1 年？",
+            "en": "What share of pregnancy-related deaths happened 7 days to 1 year after birth?"
+          },
+          "a": {
+            "zh-Hant": "53%；光是產後 43–365 天就占 30%。所以警訊要一路留意到產後一年。",
+            "en": "53%; the 43–365-day window alone was 30%. That's why the signs matter for a full year after birth."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "CDC 警訊中的發燒標準是多少？",
+            "en": "What fever counts as a CDC warning sign?"
+          },
+          "a": {
+            "zh-Hant": "100.4°F（38°C）或以上。",
+            "en": "100.4°F (38°C) or higher."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "腿或手臂嚴重腫、紅、痛，在什麼期間算警訊？",
+            "en": "During what window is severe swelling, redness or pain of a leg or arm a warning sign?"
+          },
+          "a": {
+            "zh-Hant": "懷孕期間任何時候，到產後 6 週。",
+            "en": "Any time during pregnancy, up to 6 weeks after birth."
+          }
+        }
+      ]
     }
   ]
 }

@@ -1618,49 +1618,50 @@
       "slug": "fundal-height-tape",
       "file": "daily/2026-11-30-fundal-height-tape.html",
       "title": {
-        "zh-Hant": "產檢時那條皮尺在量什麼：肚子的公分數大約等於週數，差個兩公分很常見",
-        "en": "What the tape measure at your checkup is for: your bump in centimeters roughly matches your weeks, and 2 cm off is common"
+        "zh-Hant": "產檢時那條皮尺在量什麼：宮底高度要看走勢，不只看公分數",
+        "en": "What the tape measure at your checkup is for: fundal height is about trends, not just centimeters"
       },
       "summary": {
-        "zh-Hant": "約 20 週起，醫師會量「宮底高度」（恥骨到子宮頂端的公分數），20 到 36 週間大約等於週數、上下 2 到 3 公分。它是便宜的篩檢，會漏掉不少偏小的寶寶，數字差太多時下一步是超音波。",
-        "en": "From about 20 weeks, providers measure fundal height, the centimeters from pubic bone to the top of the uterus, which roughly equals your weeks (give or take 2 to 3 cm) between 20 and 36 weeks. It's a cheap screen that misses many small babies; a number far off leads to an ultrasound."
+        "zh-Hant": "孕中期起，醫療團隊可能量恥骨到子宮頂端的距離（宮底高度）。公分數可與孕週粗略比較，但不同指引的起始週數和範圍不同，正常單次讀數也不能排除胎兒生長受限；有疑慮時由醫師評估是否需要超音波。",
+        "en": "From mid-pregnancy, clinicians may measure the distance from the pubic bone to the top of the uterus (fundal height). Centimeters can be compared roughly with gestational age, but starting times and margins differ, a normal single reading cannot rule out growth restriction, and concerns may warrant ultrasound."
       },
       "tags": [
         "growth",
         "health",
         "mid",
-        "w16",
         "learn"
       ],
       "sources": [
-        "https://www.mayoclinic.org/fundal-height/expert-answers/faq-20057962",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/fundal-height/faq-20057962",
         "https://my.clevelandclinic.org/health/diagnostics/22294-fundal-height",
-        "https://www.mayoclinic.org/prenatal-care/ART-20044581",
-        "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-appointments/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4328041",
-        "https://services.nhslothian.scot/maternity/pregnancy-care-knowing-when-a-baby-is-not-growing-as-well-as-expected/",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/prenatal-care/art-20044581",
+        "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4328041/",
+        "https://www.aafp.org/afp/2021/1100/p486",
         "https://perinatal.org.uk/FetalGrowth/FHMeasurements/",
-        "https://www.aafp.org/pubs/afp/issues/2000/0215/p1184.html"
+        "https://www.aafp.org/pubs/afp/issues/2000/0215/p1184.html",
+        "https://publications.smfm.org/publications/289-society-for-maternal-fetal-medicine-consult-series-52/",
+        "https://medlineplus.gov/ency/article/001500.htm"
       ],
       "cards": [
         {
           "q": {
-            "zh-Hant": "大約 20 到 36 週之間，宮底高度（公分）大約等於什麼？",
-            "en": "Between about 20 and 36 weeks, fundal height in centimeters roughly equals what?"
+            "zh-Hant": "宮底高度的公分數和孕週有什麼關係？",
+            "en": "How does fundal height in centimeters relate to gestational age?"
           },
           "a": {
-            "zh-Hant": "懷孕週數，上下差 2 到 3 公分（來源不同，用的範圍不同）。",
-            "en": "Your weeks of pregnancy, give or take 2 to 3 cm (sources use different ranges)."
+            "zh-Hant": "約 20–36 週可作粗略比較；Mayo Clinic 的專文從 24 週後使用上下 3 公分。不能只靠這個範圍判定胎兒生長正常。",
+            "en": "Around weeks 20–36 they can be roughly compared; Mayo Clinic's dedicated article uses a 3 cm margin after week 24. That range alone cannot establish normal fetal growth."
           }
         },
         {
           "q": {
-            "zh-Hant": "超音波比較準，為什麼每次產檢還是用皮尺？",
-            "en": "Ultrasound is more accurate, so why use a tape at every visit?"
+            "zh-Hant": "超音波比較準，為什麼例行產檢還用皮尺？",
+            "en": "Why use a tape measure for routine screening when ultrasound is more accurate?"
           },
           "a": {
-            "zh-Hant": "皮尺每次都能量；超音波除非醫療上需要，一般整個孕期只建議照兩次，量出疑慮時才加開。",
-            "en": "The tape can be used every visit; ultrasound is generally recommended only twice unless medically needed, so it's added when the tape raises a concern."
+            "zh-Hant": "皮尺方便追蹤趨勢；數值或走勢異常、或有其他風險時，醫師可能安排一次或多次超音波。",
+            "en": "A tape is convenient for tracking trends; concerning readings or other risks may prompt one or more ultrasound scans."
           }
         },
         {
@@ -1669,8 +1670,8 @@
             "en": "How good is fundal height at catching small babies?"
           },
           "a": {
-            "zh-Hant": "有限。一篇系統性回顧分析的 7 項研究中，敏感度從 27% 到 76%，偽陰性偏高，要和其他資訊一起看。",
-            "en": "Limited. Across the 7 studies analyzed in a systematic review, sensitivity ranged from 27% to 76%, with high false-negative rates, so it's read alongside other information."
+            "zh-Hant": "有限。2015 年回顧中 7 項舊研究預測出生時小於胎齡的敏感度為 27%–76%，不能排除孕期生長受限。",
+            "en": "Limited. Seven older studies in a 2015 review reported 27%–76% sensitivity for small-for-gestational-age status at birth; normal measurements cannot rule out prenatal growth restriction."
           }
         },
         {

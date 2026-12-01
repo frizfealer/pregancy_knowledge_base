@@ -1690,18 +1690,17 @@
       "slug": "talk-to-the-bump-hearing",
       "file": "daily/2026-12-01-talk-to-the-bump-hearing.html",
       "title": {
-        "zh-Hant": "寶寶的耳朵這幾週正在長好：多跟肚子說說話，但耳機別貼在肚皮上",
-        "en": "Your baby's ears are forming now: talk to the bump, but keep headphones off your belly"
+        "zh-Hant": "胎兒何時開始聽見聲音？可以跟肚子說話，但別把耳機貼在肚皮上",
+        "en": "When can a fetus hear? Talk to the bump, but keep headphones off your belly"
       },
       "summary": {
-        "zh-Hant": "CDC 說胎兒耳朵約 20 週發育好、約 24 週開始對聲音有反應（其他來源從 16 到 30 週不等）。新生兒出生兩天內就偏好媽媽的聲音，可能是在肚子裡學的；日常說話、唸書就夠，同時避開超過 115 分貝的噪音，戴耳塞也保護不到寶寶。",
-        "en": "CDC says a fetus's ears develop by about week 20 and respond to sound around week 24 (other sources range from 16 to 30 weeks). Newborns prefer their mother's voice within two days, possibly learned before birth. Everyday talking and reading is enough; avoid noise over 115 dBA, which earplugs won't fully shield the baby from."
+        "zh-Hant": "CDC 說胎兒耳朵約 20 週發育、約 24 週開始對聲音有反應；聽覺是逐步成熟的。日常說話、唸書即可，不必刻意胎教。孕期應避開極大噪音；115 dBA 是 CDC／NIOSH 的避開建議，不是胎兒安全分界。",
+        "en": "CDC describes ear development around week 20 and responses to sound around week 24; hearing matures gradually. Ordinary talking and reading are optional, without special prenatal training. Avoid very loud noise in pregnancy: 115 dBA is an avoidance recommendation, not a fetal safety threshold."
       },
       "tags": [
         "education",
         "growth",
         "mid",
-        "w16",
         "learn"
       ],
       "sources": [
@@ -1710,7 +1709,8 @@
         "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-18/",
         "https://www.eput.nhs.uk/services/childrens-speech-language-therapy/universal-support-for-speech-language-and-communication-development-from-birth/bump/",
         "https://pubmed.ncbi.nlm.nih.gov/7981479/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7464711"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7464711",
+        "https://www.cdc.gov/niosh/noise/prevent/understand.html"
       ],
       "cards": [
         {
@@ -1719,8 +1719,8 @@
             "en": "According to CDC, by about what week are a fetus's ears developed, and when does it start responding to sound?"
           },
           "a": {
-            "zh-Hant": "耳朵約 20 週，反應約 24 週。其他來源給的週數從 16 週到 26–30 週不等。",
-            "en": "Ears by about week 20, responses around week 24. Other sources give weeks ranging from 16 to 26–30."
+            "zh-Hant": "耳朵約 20 週已發育，約 24 週出現聲音反應；其他來源描述的里程碑不同，不代表同一事件。",
+            "en": "Ears develop around week 20; sound responses around week 24. Other sources describe different milestones, not the same event."
           }
         },
         {
@@ -1739,8 +1739,8 @@
             "en": "If you wear earplugs somewhere very loud, is the baby protected too?"
           },
           "a": {
-            "zh-Hant": "沒有完全保護到。CDC 建議孕期避開超過 115 dBA 的地方，即使戴了聽力保護。",
-            "en": "Not fully. CDC advises avoiding places louder than 115 dBA in pregnancy, even with hearing protection."
+            "zh-Hant": "沒有完全保護到。CDC 建議避開超過 115 dBA 的場所，即使戴耳塞；較低音量也不保證安全。",
+            "en": "Not fully. CDC advises avoiding areas above 115 dBA even with earplugs; lower levels are not guaranteed safe."
           }
         },
         {
@@ -1759,8 +1759,8 @@
             "en": "In the pilot study of 34 infants, what was different after birth for babies who heard a nursery rhyme daily late in pregnancy?"
           },
           "a": {
-            "zh-Hant": "再聽到時出現整體的安撫效果；但媽媽的聲音和陌生聲音沒有差別，結果屬初步，也沒有談到智力。",
-            "en": "They showed a general calming effect when they heard it again; but the mother's voice made no difference over an unfamiliar one, the results are preliminary, and intelligence wasn't studied."
+            "zh-Hant": "暴露組對語音播放有整體安撫反應，但未證實熟悉童謠或聲音的特異性效果；研究小且未測量智力。",
+            "en": "The exposed group showed a general calming response to speech playback, but no specific effect of the familiar rhyme or voice was established; the small study did not measure intelligence."
           }
         }
       ]

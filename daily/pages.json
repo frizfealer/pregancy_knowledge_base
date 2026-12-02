@@ -1764,6 +1764,89 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "breast-pump-insurance",
+      "file": "daily/2026-12-02-breast-pump-insurance.html",
+      "title": {
+        "zh-Hant": "吸乳器多半可以讓保險付：現在先打電話問清楚這 3 件事",
+        "en": "Your health plan probably pays for a breast pump: call now and ask these 3 things"
+      },
+      "summary": {
+        "zh-Hant": "除了少數祖父級舊保單，美國健康保險都要免自付額給付吸乳器和哺乳諮詢，聯邦指引還說雙邊電動應優先、不必先讓手動失敗。但給哪一種、產前或產後拿、要不要醫師授權由保險決定，所以孕期就該問；二手的單人用吸乳器 FDA 不建議。回到紐約州職場後，每次擠奶有 30 分鐘帶薪休息，最長到產後 3 年。",
+        "en": "Apart from older grandfathered plans, U.S. health plans must cover a breast pump and lactation counseling with no cost sharing, and federal guidelines say a double electric pump shouldn't require a manual one to fail first. Your plan decides which pump, when you get it and whether a doctor must sign off, so ask during pregnancy; FDA advises against used single-user pumps. Back at work in New York, you get a 30-minute paid break each time you need to pump, for up to 3 years after birth."
+      },
+      "tags": [
+        "resources",
+        "mid",
+        "w16",
+        "learn"
+      ],
+      "sources": [
+        "https://www.healthcare.gov/what-are-my-breastfeeding-benefits/",
+        "https://www.hrsa.gov/womens-guidelines",
+        "https://www.hhs.gov/answers/affordable-care-act/are-breast-pumps-covered-by-the-affordable-care-act/index.html",
+        "https://www.fda.gov/consumers/consumer-updates/what-know-when-buying-or-using-breast-pump",
+        "https://www.fda.gov/medical-devices/breast-pumps/types-breast-pumps",
+        "https://www.fda.gov/medical-devices/breast-pumps/buying-and-renting-breast-pump",
+        "https://dol.ny.gov/breast-milk-expression-workplace",
+        "https://www.nysenate.gov/legislation/laws/LAB/206-C",
+        "https://cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html",
+        "https://www.cdc.gov/breastfeeding/about-breastfeeding/why-it-matters.html"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "依聯邦指引，要先用手動吸乳器失敗，保險才給雙邊電動嗎？",
+            "en": "Under federal guidelines, must a manual pump fail before a double electric one is covered?"
+          },
+          "a": {
+            "zh-Hant": "不用。HRSA 指引說雙邊電動應優先，不應以手動失敗為前提；但保單仍可能有自己的規則。",
+            "en": "No. HRSA's guidelines say double electric pumps should be a priority and shouldn't depend on a manual pump failing first, though plans may still have their own rules."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼孕期就該打給保險公司問吸乳器？",
+            "en": "Why call your insurer about a pump during pregnancy?"
+          },
+          "a": {
+            "zh-Hant": "因為保險公司決定給哪一種、產前或產後拿，有的還要醫師事先授權；這些產前處理比產後輕鬆。",
+            "en": "Because the plan decides which pump, whether you get it before or after the birth, and sometimes requires pre-authorization; that's easier to sort out before the baby arrives."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼 FDA 不建議用別人的二手單人用吸乳器？",
+            "en": "Why does FDA advise against a used single-user pump?"
+          },
+          "a": {
+            "zh-Hant": "因為無法保證換人使用時能清潔消毒到位，可能帶有讓媽媽或寶寶感染的微粒。",
+            "en": "Because there's no way to guarantee it can be cleaned and disinfected between users, and infectious particles could make mother or baby sick."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "在紐約州上班，擠奶的帶薪休息每次多久、可以到產後多久？",
+            "en": "Working in New York, how long is each paid pumping break, and for how long after the birth?"
+          },
+          "a": {
+            "zh-Hant": "每次合理需要時 30 分鐘帶薪，最長到產後 3 年。",
+            "en": "30 paid minutes each time you reasonably need it, for up to 3 years after the birth."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "標示「醫院級」的吸乳器就比較安全嗎？",
+            "en": "Is a pump labeled \"hospital-grade\" safer?"
+          },
+          "a": {
+            "zh-Hant": "不一定。FDA 不承認這個詞，它沒有一致的定義。",
+            "en": "Not necessarily. FDA doesn't recognize the term, and it has no consistent definition."
+          }
+        }
+      ]
     }
   ]
 }

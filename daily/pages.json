@@ -1774,26 +1774,26 @@
         "en": "Your health plan probably pays for a breast pump: call now and ask these 3 things"
       },
       "summary": {
-        "zh-Hant": "除了少數祖父級舊保單，美國健康保險都要免自付額給付吸乳器和哺乳諮詢，聯邦指引還說雙邊電動應優先、不必先讓手動失敗。但給哪一種、產前或產後拿、要不要醫師授權由保險決定，所以孕期就該問；二手的單人用吸乳器 FDA 不建議。回到紐約州職場後，每次擠奶有 30 分鐘帶薪休息，最長到產後 3 年。",
-        "en": "Apart from older grandfathered plans, U.S. health plans must cover a breast pump and lactation counseling with no cost sharing, and federal guidelines say a double electric pump shouldn't require a manual one to fail first. Your plan decides which pump, when you get it and whether a doctor must sign off, so ask during pregnancy; FDA advises against used single-user pumps. Back at work in New York, you get a 30-minute paid break each time you need to pump, for up to 3 years after birth."
+        "zh-Hant": "多數適用 ACA 預防服務規定的非祖父級商業健康保險須給付吸乳器與哺乳諮詢，網絡內的合規服務通常免自付費用；HRSA 指引優先提供雙邊電動，不需先試手動失敗。孕期可先問供應商、領取時間及授權要求。FDA 不建議共用或購買二手單人用吸乳器；紐約州每次合理需要擠奶可享 30 分鐘帶薪休息，至產後 3 年。",
+        "en": "Most non-grandfathered commercial health plans subject to ACA preventive-service requirements cover pumps and lactation counseling, generally without cost sharing in network. HRSA prioritizes double electric pumps without requiring manual pump failure. Ask during pregnancy about suppliers, timing and authorization. FDA advises against sharing or buying used single-user pumps. New York provides 30-minute paid breaks when reasonably needed to express milk, for up to 3 years after birth."
       },
       "tags": [
         "resources",
         "mid",
-        "w16",
         "learn"
       ],
       "sources": [
-        "https://www.healthcare.gov/what-are-my-breastfeeding-benefits/",
+        "https://www.healthcare.gov/coverage/breast-feeding-benefits/",
         "https://www.hrsa.gov/womens-guidelines",
-        "https://www.hhs.gov/answers/affordable-care-act/are-breast-pumps-covered-by-the-affordable-care-act/index.html",
+        "https://www.healthcare.gov/preventive-care-women/?linkId=39245576",
         "https://www.fda.gov/consumers/consumer-updates/what-know-when-buying-or-using-breast-pump",
         "https://www.fda.gov/medical-devices/breast-pumps/types-breast-pumps",
         "https://www.fda.gov/medical-devices/breast-pumps/buying-and-renting-breast-pump",
-        "https://dol.ny.gov/breast-milk-expression-workplace",
+        "https://dol.ny.gov/expressing-breast-milk-workplace",
         "https://www.nysenate.gov/legislation/laws/LAB/206-C",
-        "https://cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html",
-        "https://www.cdc.gov/breastfeeding/about-breastfeeding/why-it-matters.html"
+        "https://www.cdc.gov/breastfeeding/features/returning-to-work-and-breastfeeding.html",
+        "https://www.cdc.gov/breastfeeding/php/about/",
+        "https://www.cdc.gov/hygiene/about/about-breast-pump-hygiene.html"
       ],
       "cards": [
         {
@@ -1802,8 +1802,8 @@
             "en": "Under federal guidelines, must a manual pump fail before a double electric one is covered?"
           },
           "a": {
-            "zh-Hant": "不用。HRSA 指引說雙邊電動應優先，不應以手動失敗為前提；但保單仍可能有自己的規則。",
-            "en": "No. HRSA's guidelines say double electric pumps should be a priority and shouldn't depend on a manual pump failing first, though plans may still have their own rules."
+            "zh-Hant": "不用。HRSA 指引優先提供雙邊電動吸乳器，不應要求先試手動失敗；若保單有這項要求，應詢問符合指引的給付選項。",
+            "en": "No. HRSA prioritizes double electric pumps without requiring manual pump failure; if your plan imposes this requirement, ask about guideline-consistent coverage."
           }
         },
         {

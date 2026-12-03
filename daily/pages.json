@@ -1847,6 +1847,74 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "pregnancy-brain-memory",
+      "file": "daily/2026-12-03-pregnancy-brain-memory.html",
+      "title": {
+        "zh-Hant": "孕期變健忘不是你想太多：研究測得到，但多半只是小疏忽",
+        "en": "Pregnancy forgetfulness isn't all in your head: studies can measure it, but it's mostly small slips"
+      },
+      "summary": {
+        "zh-Hant": "整合 20 項研究的統合分析發現，孕婦的記憶分數平均比沒懷孕者低一些，孕晚期差距最明顯，但仍在正常範圍。大腦在孕期確實會重新調整，灰質減少的區域跟產後照顧寶寶有關；原因和產後是否恢復都還沒有定論。現在先把重要日期交給行事曆。",
+        "en": "A meta-analysis of 20 studies found pregnant women score somewhat lower on memory tests, most clearly in the third trimester, but still within the normal range. The brain does remodel in pregnancy, with gray matter changes in regions linked to caring for the baby; the cause and whether it recovers after birth are still open. Hand the important dates to your calendar now."
+      },
+      "tags": [
+        "mind",
+        "health",
+        "mid",
+        "w16",
+        "learn"
+      ],
+      "sources": [
+        "https://www.mja.com.au/journal/2018/208/1/cognitive-impairment-during-pregnancy-meta-analysis",
+        "https://www.nih.gov/news-events/nih-research-matters/brain-changes-observed-during-pregnancy",
+        "https://pubmed.ncbi.nlm.nih.gov/27991897/",
+        "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/tiredness/"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "孕婦和沒懷孕的人比，記憶測驗的差距在哪一段孕期最明顯？",
+            "en": "In which trimester is the memory gap between pregnant and non-pregnant women clearest?"
+          },
+          "a": {
+            "zh-Hant": "孕晚期。追蹤同一批人時，分數下滑則出現在孕早期到孕中期之間。",
+            "en": "The third trimester. In studies following the same women, the dip itself showed up between the first and second trimesters."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "研究中孕婦的記憶分數掉出正常範圍了嗎？",
+            "en": "Did pregnant women's memory scores fall outside the normal range?"
+          },
+          "a": {
+            "zh-Hant": "沒有，仍在正常範圍；作者預期主要是小疏忽，例如忘了預約產檢。",
+            "en": "No, they stayed within the normal range; the authors expect mostly minor lapses, such as forgetting to book an appointment."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼孕期「灰質變少」不一定代表大腦受損？",
+            "en": "Why doesn't \"less gray matter\" in pregnancy necessarily mean brain damage?"
+          },
+          "a": {
+            "zh-Hant": "2017 年的研究發現，減少的區域跟媽媽產後對自己寶寶有反應的區域大幅重疊，還能預測產後依附程度，研究者認為可能是一種適應。",
+            "en": "A 2017 study found the reduced regions overlapped heavily with those that responded to the mothers' own babies and predicted postpartum attachment; the researchers suggest it may be an adaptation."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "孕期睡不好，什麼情況該跟醫師說？",
+            "en": "When should poor sleep in pregnancy be raised with your doctor?"
+          },
+          "a": {
+            "zh-Hant": "當它伴隨覺得沒有希望、對以前喜歡的事失去興趣等症狀時，可能是憂鬱，有治療可以幫忙。",
+            "en": "When it comes with symptoms like feeling hopeless or losing interest in things you used to enjoy; it can be a sign of depression, and treatment can help."
+          }
+        }
+      ]
     }
   ]
 }

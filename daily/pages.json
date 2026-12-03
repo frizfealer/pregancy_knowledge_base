@@ -1853,25 +1853,28 @@
       "slug": "pregnancy-brain-memory",
       "file": "daily/2026-12-03-pregnancy-brain-memory.html",
       "title": {
-        "zh-Hant": "孕期變健忘不是你想太多：研究測得到，但多半只是小疏忽",
-        "en": "Pregnancy forgetfulness isn't all in your head: studies can measure it, but it's mostly small slips"
+        "zh-Hant": "孕期變健忘？研究測得到平均差異，但每個人不同",
+        "en": "More forgetful during pregnancy? Studies find average differences, but individuals vary"
       },
       "summary": {
-        "zh-Hant": "整合 20 項研究的統合分析發現，孕婦的記憶分數平均比沒懷孕者低一些，孕晚期差距最明顯，但仍在正常範圍。大腦在孕期確實會重新調整，灰質減少的區域跟產後照顧寶寶有關；原因和產後是否恢復都還沒有定論。現在先把重要日期交給行事曆。",
-        "en": "A meta-analysis of 20 studies found pregnant women score somewhat lower on memory tests, most clearly in the third trimester, but still within the normal range. The brain does remodel in pregnancy, with gray matter changes in regions linked to caring for the baby; the cause and whether it recovers after birth are still open. Hand the important dates to your calendar now."
+        "zh-Hant": "研究發現孕期記憶測驗平均有差異，但結果不一致，也不能判定個人的狀況。腦部 MRI 顯示灰質體積等指標會隨孕期改變，與記憶的因果關係仍不明。善用行事曆；若症狀加重或突然出現，應及時求助。",
+        "en": "Studies find average differences in memory testing during pregnancy, with mixed results that cannot determine an individual's condition. MRI shows brain changes, including gray matter volume, but their causal relationship to memory is uncertain. Use reminders and seek care for worsening or sudden symptoms."
       },
       "tags": [
         "mind",
         "health",
         "mid",
-        "w16",
         "learn"
       ],
       "sources": [
         "https://www.mja.com.au/journal/2018/208/1/cognitive-impairment-during-pregnancy-meta-analysis",
         "https://www.nih.gov/news-events/nih-research-matters/brain-changes-observed-during-pregnancy",
         "https://pubmed.ncbi.nlm.nih.gov/27991897/",
-        "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/tiredness/"
+        "https://www.nhs.uk/pregnancy/common-symptoms/tiredness/",
+        "https://link.springer.com/article/10.1186/s12884-025-07181-3",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739485/",
+        "https://www.cdc.gov/stroke/signs-symptoms/",
+        "https://www.cdc.gov/hearher/pregnant-postpartum/"
       ],
       "cards": [
         {
@@ -1886,12 +1889,12 @@
         },
         {
           "q": {
-            "zh-Hant": "研究中孕婦的記憶分數掉出正常範圍了嗎？",
-            "en": "Did pregnant women's memory scores fall outside the normal range?"
+            "zh-Hant": "孕期記憶測驗的平均結果能判定每個人都正常嗎？",
+            "en": "Can average pregnancy memory test results establish that every individual is within normal limits?"
           },
           "a": {
-            "zh-Hant": "沒有，仍在正常範圍；作者預期主要是小疏忽，例如忘了預約產檢。",
-            "en": "No, they stayed within the normal range; the authors expect mostly minor lapses, such as forgetting to book an appointment."
+            "zh-Hant": "不能。2018 年研究的群體平均仍在正常範圍，但個人差異及生活影響仍需評估。",
+            "en": "No. Group averages were within normal limits in the 2018 review, but individual differences and effects on daily life still need assessment."
           }
         },
         {

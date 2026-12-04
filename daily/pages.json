@@ -1915,6 +1915,74 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "pelvic-floor-before-leaks",
+      "file": "daily/2026-12-04-pelvic-floor-before-leaks.html",
+      "title": {
+        "zh-Hant": "多達 4 成孕婦會漏尿：趁還沒漏，現在就開始練骨盆底肌",
+        "en": "Up to 4 in 10 pregnant women leak urine: start pelvic floor exercises now, before it starts"
+      },
+      "summary": {
+        "zh-Hant": "長大的寶寶會壓在膀胱和骨盆底肌上。Cochrane 整理的試驗中，孕期還沒漏尿就開始練骨盆底肌的人，孕晚期漏尿風險少 62%、產後 3–6 個月少 29%；肌肉練強要好幾個月，所以孕中期是好時機。一回只要慢收、快收各 10 次，一天 3 回。",
+        "en": "A growing baby presses on the bladder and pelvic floor. In trials pooled by Cochrane, women who trained their pelvic floor before any leaking had a 62% lower risk of leaking in late pregnancy and 29% lower at 3–6 months after birth; strengthening takes months, so the second trimester is a good time to start. One round is up to 10 slow holds and 10 quick squeezes, three times a day."
+      },
+      "tags": [
+        "health",
+        "mid",
+        "w16",
+        "learn"
+      ],
+      "sources": [
+        "https://www.cochrane.org/evidence/CD007471_how-effective-pelvic-floor-muscle-training-undertaken-during-pregnancy-or-after-birth-preventing-or",
+        "https://womenshealth.gov/a-z-topics/urinary-incontinence",
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises?dkrd=hispt0445",
+        "https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/",
+        "https://www.rightdecisions.scot.nhs.uk/patient-information-leaflets/primary-community-services/physiotherapy/pelvic-floor-exercises-during-pregnancy"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "孕期還沒漏尿的人做骨盆底肌訓練，孕晚期漏尿風險少多少？",
+            "en": "For pregnant women not yet leaking, how much does pelvic floor training cut the risk of leaking in late pregnancy?"
+          },
+          "a": {
+            "zh-Hant": "約少 62%（Cochrane 2020，6 項試驗、624 人）；產後 3–6 個月約少 29%。",
+            "en": "About 62% lower (Cochrane 2020, 6 trials, 624 women); about 29% lower at 3–6 months after birth."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼要趁還沒漏尿、在孕中期就開始，而不是等有症狀？",
+            "en": "Why start in the second trimester, before any leaking, instead of waiting for symptoms?"
+          },
+          "a": {
+            "zh-Hant": "預防效果的證據主要來自還沒漏尿、提早開始的人；已經漏的人在孕晚期看不出效果。而且把肌肉練強通常要 3–5 個月。",
+            "en": "The prevention evidence comes mainly from women who started early, before leaking; for those already leaking, no late-pregnancy benefit showed up. And strengthening the muscles generally takes 3–5 months."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼不能每次上廁所都「中途停尿」來練？",
+            "en": "Why shouldn't you practice by stopping your pee every time?"
+          },
+          "a": {
+            "zh-Hant": "膀胱常常沒排空可能提高膀胱感染風險，長期下來也可能讓骨盆底肌變弱。停尿只用來找肌肉。",
+            "en": "Regularly not emptying your bladder could raise the risk of a bladder infection and may weaken the pelvic floor over time. Use it only to find the muscles."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "做骨盆底肌運動時，最常犯的錯是什麼？",
+            "en": "What are the most common mistakes when doing pelvic floor exercises?"
+          },
+          "a": {
+            "zh-Hant": "憋氣，以及用肚子、屁股或大腿出力。應該照常呼吸，只動骨盆底肌。",
+            "en": "Holding your breath and tensing your stomach, buttocks or thighs. Breathe normally and move only the pelvic floor."
+          }
+        }
+      ]
     }
   ]
 }

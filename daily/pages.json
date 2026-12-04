@@ -1925,21 +1925,21 @@
         "en": "Up to 4 in 10 pregnant women leak urine: start pelvic floor exercises now, before it starts"
       },
       "summary": {
-        "zh-Hant": "長大的寶寶會壓在膀胱和骨盆底肌上。Cochrane 整理的試驗中，孕期還沒漏尿就開始練骨盆底肌的人，孕晚期漏尿風險少 62%、產後 3–6 個月少 29%；肌肉練強要好幾個月，所以孕中期是好時機。一回只要慢收、快收各 10 次，一天 3 回。",
-        "en": "A growing baby presses on the bladder and pelvic floor. In trials pooled by Cochrane, women who trained their pelvic floor before any leaking had a 62% lower risk of leaking in late pregnancy and 29% lower at 3–6 months after birth; strengthening takes months, so the second trimester is a good time to start. One round is up to 10 slow holds and 10 quick squeezes, three times a day."
+        "zh-Hant": "Cochrane 的研究顯示，原本沒有漏尿的孕婦接受骨盆底肌訓練，孕晚期漏尿相對風險少 62%，產後超過 3 至 6 個月少 29%。訓練應循序漸進，已有症狀或疼痛者先請醫療人員評估。",
+        "en": "Cochrane trials suggest that pelvic floor muscle training for pregnant women without leakage reduces relative risk by 62% in late pregnancy and 29% more than 3 to 6 months postpartum. Progress gradually and seek clinical assessment for existing symptoms or pain."
       },
       "tags": [
         "health",
         "mid",
-        "w16",
         "learn"
       ],
       "sources": [
         "https://www.cochrane.org/evidence/CD007471_how-effective-pelvic-floor-muscle-training-undertaken-during-pregnancy-or-after-birth-preventing-or",
         "https://womenshealth.gov/a-z-topics/urinary-incontinence",
-        "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises?dkrd=hispt0445",
+        "https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises",
         "https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/",
-        "https://www.rightdecisions.scot.nhs.uk/patient-information-leaflets/primary-community-services/physiotherapy/pelvic-floor-exercises-during-pregnancy"
+        "https://www.whittington.nhs.uk/mini-apps/leaflet/Default.asp?id=73",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
       ],
       "cards": [
         {
@@ -1948,18 +1948,18 @@
             "en": "For pregnant women not yet leaking, how much does pelvic floor training cut the risk of leaking in late pregnancy?"
           },
           "a": {
-            "zh-Hant": "約少 62%（Cochrane 2020，6 項試驗、624 人）；產後 3–6 個月約少 29%。",
-            "en": "About 62% lower (Cochrane 2020, 6 trials, 624 women); about 29% lower at 3–6 months after birth."
+            "zh-Hant": "相對風險約少 62%（Cochrane 2020，6 項試驗、624 人）；產後超過 3 至 6 個月約少 29%。不是絕對風險下降的百分點。",
+            "en": "Relative risk was about 62% lower (Cochrane 2020, 6 trials, 624 women) and 29% lower more than 3 to 6 months postpartum, not absolute percentage-point reductions."
           }
         },
         {
           "q": {
-            "zh-Hant": "為什麼要趁還沒漏尿、在孕中期就開始，而不是等有症狀？",
-            "en": "Why start in the second trimester, before any leaking, instead of waiting for symptoms?"
+            "zh-Hant": "為什麼孕期可以提早開始訓練，而不必等到漏尿？",
+            "en": "Why start training early in pregnancy rather than waiting for leakage?"
           },
           "a": {
-            "zh-Hant": "預防效果的證據主要來自還沒漏尿、提早開始的人；已經漏的人在孕晚期看不出效果。而且把肌肉練強通常要 3–5 個月。",
-            "en": "The prevention evidence comes mainly from women who started early, before leaking; for those already leaking, no late-pregnancy benefit showed up. And strengthening the muscles generally takes 3–5 months."
+            "zh-Hant": "預防效果的證據來自原本沒有漏尿的人；對已有症狀者的孕期治療效果仍不確定，應尋求評估。訓練效果可能需要數月。",
+            "en": "Prevention evidence comes from women without leakage. Treatment effects during pregnancy remain uncertain for those already symptomatic; seek assessment. Benefits can take months."
           }
         },
         {
@@ -1968,8 +1968,8 @@
             "en": "Why shouldn't you practice by stopping your pee every time?"
           },
           "a": {
-            "zh-Hant": "膀胱常常沒排空可能提高膀胱感染風險，長期下來也可能讓骨盆底肌變弱。停尿只用來找肌肉。",
-            "en": "Regularly not emptying your bladder could raise the risk of a bladder infection and may weaken the pelvic floor over time. Use it only to find the muscles."
+            "zh-Hant": "經常中途停尿可能造成排尿不完全，增加感染風險。用想像忍住尿或放屁來找肌肉即可。",
+            "en": "Repeatedly stopping midstream may prevent complete emptying and increase infection risk. Identify the muscles by imagining stopping urine or wind instead."
           }
         },
         {

@@ -1983,6 +1983,75 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "car-seat-before-birth",
+      "file": "daily/2026-12-05-car-seat-before-birth.html",
+      "title": {
+        "zh-Hant": "在紐約沒有車，也要先準備汽車座椅：寶寶從出院那一趟就該後向坐",
+        "en": "No car in New York? Your baby still rides rear-facing in a car seat, starting with the trip home from the hospital"
+      },
+      "summary": {
+        "zh-Hant": "AAP 建議嬰兒從出院回家第一趟就坐後向汽車座椅，盡量坐到座椅的身高體重上限；紐約州法律要求至少到 2 歲。和只繫安全帶相比，汽車座椅讓兒童車禍受傷風險少 71–82%。認證技師多半免費幫忙檢查安裝，最好在寶寶出生前去一次。",
+        "en": "AAP recommends that babies ride rear-facing from the first ride home and stay that way up to the seat's height or weight limit; New York law requires at least until age 2. Compared with a seat belt alone, car seats cut children's injury risk in a crash by 71–82%. Certified technicians check installations, usually for free; go once before the birth."
+      },
+      "tags": [
+        "resources",
+        "mid",
+        "w17",
+        "curated"
+      ],
+      "sources": [
+        "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+        "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats",
+        "https://www.cdc.gov/child-passenger-safety/prevention/index.html",
+        "https://trafficsafety.ny.gov/child-passenger-safety",
+        "https://portal.311.nyc.gov/article/?kanumber=KA-03372",
+        "https://www.nyc.gov/site/tlc/passengers/passenger-frequently-asked-questions.page"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "寶寶什麼時候開始坐後向汽車座椅？要坐到什麼時候？",
+            "en": "When does a baby start riding in a rear-facing car seat, and until when?"
+          },
+          "a": {
+            "zh-Hant": "從出院回家的第一趟開始，盡量坐到座椅廠商允許的最高身高或體重；多數可轉向座椅能後向坐到 2 歲以上。紐約州法律規定至少到 2 歲。",
+            "en": "From the first ride home from the hospital, for as long as possible, until the seat maker's highest height or weight limit; most convertible seats allow 2 years or more. New York law requires at least until age 2."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼後向坐比較安全？",
+            "en": "Why is riding rear-facing safer?"
+          },
+          "a": {
+            "zh-Hant": "撞擊時，後向座椅會承托並跟著寶寶一起移動，減少對脆弱頸部和脊髓的壓力。",
+            "en": "In a crash, the rear-facing seat cradles and moves with the baby, reducing stress on the fragile neck and spinal cord."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼後向座椅不能放在有安全氣囊的前座？",
+            "en": "Why can't a rear-facing seat go in a front seat with an airbag?"
+          },
+          "a": {
+            "zh-Hant": "氣囊彈開會撞上座椅，可能造成嚴重腦傷甚至死亡。要放後座，可以的話放中間。",
+            "en": "The airbag can inflate, strike the seat and cause serious brain injury or death. Put it in the back, in the middle when possible."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "和只繫安全帶相比，孩子坐汽車座椅能少多少受傷風險？",
+            "en": "Compared with a seat belt alone, how much does a car seat cut a child's injury risk in a crash?"
+          },
+          "a": {
+            "zh-Hant": "71–82%（CDC）。",
+            "en": "By 71–82% (CDC)."
+          }
+        }
+      ]
     }
   ]
 }

@@ -1993,13 +1993,12 @@
         "en": "No car in New York? Your baby still rides rear-facing in a car seat, starting with the trip home from the hospital"
       },
       "summary": {
-        "zh-Hant": "AAP 建議嬰兒從出院回家第一趟就坐後向汽車座椅，盡量坐到座椅的身高體重上限；紐約州法律要求至少到 2 歲。和只繫安全帶相比，汽車座椅讓兒童車禍受傷風險少 71–82%。認證技師多半免費幫忙檢查安裝，最好在寶寶出生前去一次。",
-        "en": "AAP recommends that babies ride rear-facing from the first ride home and stay that way up to the seat's height or weight limit; New York law requires at least until age 2. Compared with a seat belt alone, car seats cut children's injury risk in a crash by 71–82%. Certified technicians check installations, usually for free; go once before the birth."
+        "zh-Hant": "AAP 建議嬰兒從第一次乘車起就後向坐，直到座椅的身高或體重上限。紐約州一般私家車有未滿 2 歲後向乘坐的規定及例外；計程車的法律適用範圍不同，但每次乘車都應正確使用合適的座椅。出生前可請認證技師協助安裝。",
+        "en": "AAP recommends rear-facing from the first car ride until the seat's height or weight limit. New York's rear-facing rule for children under 2 in ordinary private cars has exceptions; taxis have different legal rules, but a properly used, suitable seat is recommended on every ride. Seek installation help from a certified technician before birth."
       },
       "tags": [
         "resources",
         "mid",
-        "w17",
         "curated"
       ],
       "sources": [
@@ -2008,7 +2007,10 @@
         "https://www.cdc.gov/child-passenger-safety/prevention/index.html",
         "https://trafficsafety.ny.gov/child-passenger-safety",
         "https://portal.311.nyc.gov/article/?kanumber=KA-03372",
-        "https://www.nyc.gov/site/tlc/passengers/passenger-frequently-asked-questions.page"
+        "https://www.nyc.gov/site/tlc/passengers/passenger-frequently-asked-questions.page",
+        "https://www.nysenate.gov/legislation/laws/VAT/1229-C",
+        "https://pubmed.ncbi.nlm.nih.gov/15094411/",
+        "https://pubmed.ncbi.nlm.nih.gov/17199069/"
       ],
       "cards": [
         {
@@ -2017,8 +2019,8 @@
             "en": "When does a baby start riding in a rear-facing car seat, and until when?"
           },
           "a": {
-            "zh-Hant": "從出院回家的第一趟開始，盡量坐到座椅廠商允許的最高身高或體重；多數可轉向座椅能後向坐到 2 歲以上。紐約州法律規定至少到 2 歲。",
-            "en": "From the first ride home from the hospital, for as long as possible, until the seat maker's highest height or weight limit; most convertible seats allow 2 years or more. New York law requires at least until age 2."
+            "zh-Hant": "第一次乘車就應後向坐；提籃式座椅用到上限後，換可轉向座椅繼續後向，直到後向身高或體重上限。紐約州一般私家車未滿 2 歲須後向，但超出廠商限制等情況有法定例外。",
+            "en": "Rear-face from the first car ride. After outgrowing an infant carrier, use a convertible seat rear-facing until its rear-facing height or weight limit. New York generally requires rear-facing under age 2 in private cars, subject to statutory exceptions."
           }
         },
         {
@@ -2037,18 +2039,18 @@
             "en": "Why can't a rear-facing seat go in a front seat with an airbag?"
           },
           "a": {
-            "zh-Hant": "氣囊彈開會撞上座椅，可能造成嚴重腦傷甚至死亡。要放後座，可以的話放中間。",
-            "en": "The airbag can inflate, strike the seat and cause serious brain injury or death. Put it in the back, in the middle when possible."
+            "zh-Hant": "氣囊彈開可能造成重傷或死亡。選後座能依兩份說明書牢固安裝的位置；中間裝不牢就選後座側邊。",
+            "en": "An inflating airbag can cause serious injury or death. Choose a rear seating position where the seat can be installed securely according to both manuals; use an outboard rear seat if the center does not work."
           }
         },
         {
           "q": {
-            "zh-Hant": "和只繫安全帶相比，孩子坐汽車座椅能少多少受傷風險？",
-            "en": "Compared with a seat belt alone, how much does a car seat cut a child's injury risk in a crash?"
+            "zh-Hant": "搭計程車時，即使法律有例外，嬰兒應怎麼乘車？",
+            "en": "How should an infant ride in a taxi even where the law has an exemption?"
           },
           "a": {
-            "zh-Hant": "71–82%（CDC）。",
-            "en": "By 71–82% (CDC)."
+            "zh-Hant": "每一趟都使用合適、正確安裝的後向座椅，不抱在成人腿上。出發前先確認車輛與座椅相容。",
+            "en": "Use a suitable, correctly installed rear-facing seat on every ride, not an adult's lap. Check vehicle and seat compatibility before traveling."
           }
         }
       ]

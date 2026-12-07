@@ -2132,6 +2132,86 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "braxton-hicks-practice-contractions",
+      "file": "daily/2026-12-07-braxton-hicks-practice-contractions.html",
+      "title": {
+        "zh-Hant": "肚子偶爾變硬變緊？多半是「練習宮縮」：學會跟早產訊號分清楚",
+        "en": "Belly suddenly tight and hard? It's usually \"practice contractions\": learn to tell them from preterm labor"
+      },
+      "summary": {
+        "zh-Hant": "練習宮縮（Braxton Hicks）孕早期過後就可能出現：時有時無、通常不痛，喝水、換姿勢、上廁所常會緩和。真正的產程宮縮會規律、越來越密、越強。未滿 37 週，一小時超過 5 次宮縮、宮縮規律又會痛，或有出血、流水、胎動變少，就要馬上聯絡醫師。",
+        "en": "Practice (Braxton Hicks) contractions can start any time after the first trimester: they come and go, are usually painless, and often ease with water, a change of position or an empty bladder. Labor contractions turn regular and get closer and stronger. Before 37 weeks, call your provider right away for more than 5 contractions in an hour, regular painful contractions, bleeding, leaking fluid or less fetal movement."
+      },
+      "tags": [
+        "education",
+        "health",
+        "mid",
+        "w17",
+        "learn"
+      ],
+      "sources": [
+        "https://medlineplus.gov/ency/patientinstructions/000508.htm",
+        "https://medlineplus.gov/ency/patientinstructions/000486.htm",
+        "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
+        "https://www.statpearls.com/point-of-care/18556",
+        "https://my.clevelandclinic.org/health/diseases/22965-braxton-hicks",
+        "https://www2.hse.ie/conditions/braxton-hicks/"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "練習宮縮和產程宮縮，最關鍵的差別是什麼？",
+            "en": "What's the key difference between practice and labor contractions?"
+          },
+          "a": {
+            "zh-Hant": "模式：練習宮縮時有時無、不會越來越強，換姿勢常會緩和；產程宮縮規律、越來越密、越長、越強，做什麼都不停。",
+            "en": "The pattern: practice contractions come and go, don't build, and often ease when you change position; labor contractions are regular and get closer, longer and stronger no matter what you do."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼喝水、換姿勢、上廁所能讓練習宮縮緩和？",
+            "en": "Why can drinking water, changing position or using the bathroom ease practice contractions?"
+          },
+          "a": {
+            "zh-Hant": "因為常見誘因就是缺水、膀胱脹滿、活動量太大（還有性行為之後），這些做法正好對應誘因。",
+            "en": "Because the common triggers are dehydration, a full bladder and being very active (and sex), and those steps address them."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "未滿 37 週，一小時內幾次宮縮就該馬上聯絡醫師？",
+            "en": "Before 37 weeks, how many contractions in an hour mean you should call right away?"
+          },
+          "a": {
+            "zh-Hant": "MedlinePlus：超過 5 次，或宮縮規律又會痛。英國 NHS 的寫法是 10 分鐘內 6 次以上。",
+            "en": "MedlinePlus: more than 5, or any contractions that are regular and painful. The NHS version is 6 or more in 10 minutes."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼疑似早產要盡早聯絡醫師，不要等等看？",
+            "en": "Why call early about possible preterm labor instead of waiting to see?"
+          },
+          "a": {
+            "zh-Hant": "及早治療是預防早產最好的方法；醫院可能用藥物抑制宮縮，並幫寶寶的肺部加速成熟。",
+            "en": "Early treatment is the best way to prevent preterm delivery; the hospital may give medicines to stop contractions and help the baby's lungs mature."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "練習宮縮最早什麼時候可能出現？",
+            "en": "How early can practice contractions show up?"
+          },
+          "a": {
+            "zh-Hant": "孕早期之後的任何時候都可能感覺到；一般認為子宮約 6 週就開始這樣收縮，只是多半要到孕中期或孕晚期才感覺得到。",
+            "en": "Any time after the first trimester; the uterus is thought to start them around 6 weeks, but they usually aren't felt until the second or third trimester."
+          }
+        }
+      ]
     }
   ]
 }

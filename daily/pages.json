@@ -2212,6 +2212,88 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "calcium-baby-bones",
+      "file": "daily/2026-12-08-calcium-baby-bones.html",
+      "title": {
+        "zh-Hant": "寶寶的骨頭這幾週開始變硬：鈣不必多吃，但每天要確實吃滿 1,000 毫克",
+        "en": "Your baby's bones start hardening now: you don't need extra calcium, but you do need the full 1,000 mg a day"
+      },
+      "summary": {
+        "zh-Hant": "寶寶的骨頭約在第 15 到 18 週開始變硬，約 8 成的鈣在孕晚期才存入。懷孕時腸道吸收鈣的效率會變兩倍，所以 19 歲以上孕婦的建議量仍是每天 1,000 毫克；吃不夠，身體會動用你骨頭裡的鈣。維生素 D 幫忙吸收，鈣片一次別超過 500 毫克。",
+        "en": "Your baby's bones begin to harden around weeks 15 to 18, and about 80% of their calcium is laid down in the third trimester. Pregnancy doubles how well your gut absorbs calcium, so the recommendation for women 19 and over stays at 1,000 mg a day; fall short and your body draws on your own bones. Vitamin D helps absorption, and supplements work best at 500 mg or less at a time."
+      },
+      "tags": [
+        "growth",
+        "health",
+        "mid",
+        "w17",
+        "learn"
+      ],
+      "sources": [
+        "https://medlineplus.gov/ency/article/002398.htm",
+        "https://pubmed.ncbi.nlm.nih.gov/26887676/",
+        "https://medlineplus.gov/ency/article/002412.htm",
+        "https://medlineplus.gov/ency/article/002405.htm",
+        "https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/",
+        "https://www.mayoclinic.org/calcium-required-for-pregnancy-or-nursing/art-20563374",
+        "https://www.who.int/tools/elena/interventions/calcium-pregnancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4785477"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "懷孕後，每天鈣的建議量要增加嗎？",
+            "en": "Does the recommended daily calcium go up in pregnancy?"
+          },
+          "a": {
+            "zh-Hant": "不用。19 到 50 歲孕婦每天 1,000 毫克，和懷孕前一樣；18 歲以下是 1,300 毫克。",
+            "en": "No. It's 1,000 mg a day for pregnant women aged 19 to 50, the same as before pregnancy; 1,300 mg for those 18 and under."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "寶寶需要那麼多鈣，為什麼媽媽不用多吃？",
+            "en": "Why don't you need more calcium when the baby needs so much?"
+          },
+          "a": {
+            "zh-Hant": "因為懷孕時腸道吸收鈣的效率會變成兩倍。",
+            "en": "Because in pregnancy your gut absorbs calcium twice as efficiently."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "寶寶大部分的鈣是什麼時候存進骨頭的？",
+            "en": "When does the baby lay down most of its calcium?"
+          },
+          "a": {
+            "zh-Hant": "孕晚期，約占 8 成；最後 6 週每天約 300 到 350 毫克。",
+            "en": "In the third trimester, about 80% of it; 300 to 350 mg a day in the last 6 weeks."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼菠菜不能當主要的鈣來源？",
+            "en": "Why isn't spinach a good main source of calcium?"
+          },
+          "a": {
+            "zh-Hant": "菠菜含草酸，會跟鈣結合，讓身體吸收不到。",
+            "en": "It contains oxalic acid, which binds calcium so the body can't absorb it."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "吃鈣片，一次最好不超過多少？",
+            "en": "What's the most calcium to take at one time?"
+          },
+          "a": {
+            "zh-Hant": "約 500 毫克；超過的話分次吃吸收較好。",
+            "en": "About 500 mg; split larger amounts for better absorption."
+          }
+        }
+      ]
     }
   ]
 }

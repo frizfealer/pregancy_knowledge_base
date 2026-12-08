@@ -2218,18 +2218,17 @@
       "slug": "calcium-baby-bones",
       "file": "daily/2026-12-08-calcium-baby-bones.html",
       "title": {
-        "zh-Hant": "寶寶的骨頭這幾週開始變硬：鈣不必多吃，但每天要確實吃滿 1,000 毫克",
-        "en": "Your baby's bones start hardening now: you don't need extra calcium, but you do need the full 1,000 mg a day"
+        "zh-Hant": "胎兒骨骼發育需要鈣：19–50 歲孕婦每天的建議總攝取量是 1,000 毫克",
+        "en": "Calcium for fetal bone development: the daily target is 1,000 mg for pregnant adults aged 19–50"
       },
       "summary": {
-        "zh-Hant": "寶寶的骨頭約在第 15 到 18 週開始變硬，約 8 成的鈣在孕晚期才存入。懷孕時腸道吸收鈣的效率會變兩倍，所以 19 歲以上孕婦的建議量仍是每天 1,000 毫克；吃不夠，身體會動用你骨頭裡的鈣。維生素 D 幫忙吸收，鈣片一次別超過 500 毫克。",
-        "en": "Your baby's bones begin to harden around weeks 15 to 18, and about 80% of their calcium is laid down in the third trimester. Pregnancy doubles how well your gut absorbs calcium, so the recommendation for women 19 and over stays at 1,000 mg a day; fall short and your body draws on your own bones. Vitamin D helps absorption, and supplements work best at 500 mg or less at a time."
+        "zh-Hant": "胎兒骨頭在孕中期逐漸變硬，約八成的骨骼鈣在孕晚期經胎盤轉移。孕期腸道吸收鈣的效率增加；19–50 歲孕婦每天建議總攝取 1,000 毫克，14–18 歲則為 1,300 毫克。補充劑的元素鈣每次約 500 毫克或更少時吸收較佳；高劑量補充須由醫師評估。",
+        "en": "Fetal bones harden gradually in the second trimester; around 80% of skeletal calcium crosses the placenta in the third trimester. Calcium absorption increases in pregnancy. The daily total intake target is 1,000 mg at ages 19–50 and 1,300 mg at ages 14–18. Supplemental elemental calcium is best absorbed in doses of about 500 mg or less; discuss high-dose supplementation with a clinician."
       },
       "tags": [
         "growth",
         "health",
         "mid",
-        "w17",
         "learn"
       ],
       "sources": [
@@ -2237,10 +2236,12 @@
         "https://pubmed.ncbi.nlm.nih.gov/26887676/",
         "https://medlineplus.gov/ency/article/002412.htm",
         "https://medlineplus.gov/ency/article/002405.htm",
-        "https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/",
-        "https://www.mayoclinic.org/calcium-required-for-pregnancy-or-nursing/art-20563374",
+        "https://www.fda.gov/food/consumers/advice-about-eating-fish",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK279173/?report=printable",
         "https://www.who.int/tools/elena/interventions/calcium-pregnancy",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4785477"
+        "https://www.cochrane.org/about-us/news/new-evidence-questions-benefit-calcium-supplements-pregnancy-preventing-pre-eclampsia",
+        "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/",
+        "https://www.who.int/news-room/articles-detail/guideline-development-group-calcium-supplementation-for-the-prevention-of-pre-eclampsia"
       ],
       "cards": [
         {
@@ -2249,8 +2250,8 @@
             "en": "Does the recommended daily calcium go up in pregnancy?"
           },
           "a": {
-            "zh-Hant": "不用。19 到 50 歲孕婦每天 1,000 毫克，和懷孕前一樣；18 歲以下是 1,300 毫克。",
-            "en": "No. It's 1,000 mg a day for pregnant women aged 19 to 50, the same as before pregnancy; 1,300 mg for those 18 and under."
+            "zh-Hant": "一般不用。19–50 歲孕婦每天總攝取量建議為 1,000 毫克，14–18 歲為 1,300 毫克。",
+            "en": "Generally no. The daily total intake target is 1,000 mg at ages 19–50 and 1,300 mg at ages 14–18."
           }
         },
         {
@@ -2259,8 +2260,8 @@
             "en": "Why don't you need more calcium when the baby needs so much?"
           },
           "a": {
-            "zh-Hant": "因為懷孕時腸道吸收鈣的效率會變成兩倍。",
-            "en": "Because in pregnancy your gut absorbs calcium twice as efficiently."
+            "zh-Hant": "孕期腸道吸收鈣的效率平均可增加至約兩倍。",
+            "en": "Intestinal calcium absorption can roughly double during pregnancy."
           }
         },
         {
@@ -2279,18 +2280,18 @@
             "en": "Why isn't spinach a good main source of calcium?"
           },
           "a": {
-            "zh-Hant": "菠菜含草酸，會跟鈣結合，讓身體吸收不到。",
-            "en": "It contains oxalic acid, which binds calcium so the body can't absorb it."
+            "zh-Hant": "菠菜含草酸，會與鈣結合，使可吸收的比例降低，但不是完全無法吸收。",
+            "en": "Spinach contains oxalate, which binds calcium and reduces the fraction absorbed; absorption is not zero."
           }
         },
         {
           "q": {
-            "zh-Hant": "吃鈣片，一次最好不超過多少？",
-            "en": "What's the most calcium to take at one time?"
+            "zh-Hant": "一般鈣補充劑每次多少元素鈣吸收較佳？",
+            "en": "What amount of elemental calcium per supplement dose is best absorbed?"
           },
           "a": {
-            "zh-Hant": "約 500 毫克；超過的話分次吃吸收較好。",
-            "en": "About 500 mg; split larger amounts for better absorption."
+            "zh-Hant": "約 500 毫克或更少；較大劑量通常可分次服用。",
+            "en": "About 500 mg or less; larger doses can usually be split."
           }
         }
       ]

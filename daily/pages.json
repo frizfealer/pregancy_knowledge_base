@@ -2294,6 +2294,91 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "nanny-employer-new-york",
+      "file": "daily/2026-12-09-nanny-employer-new-york.html",
+      "title": {
+        "zh-Hant": "請保母，你就成了雇主：在紐約超過 40 小時要付加班費，一年付到 3,000 美元就要報稅",
+        "en": "Hire a nanny and you become an employer: in New York, overtime starts after 40 hours, and taxes once pay reaches $3,000 a year"
+      },
+      "summary": {
+        "zh-Hant": "直接請保母，你就是雇主。紐約州規定至少付最低工資、超過 40 小時（住家保母 44 小時）付 1.5 倍、每週休一天、滿一年給 3 天有薪休息日、每週發薪附明細；2026 年付滿 3,000 美元要繳社會安全和醫療保險稅，雙方各 7.65%。申報工資也是保母將來退休和醫療保險的保障。",
+        "en": "Hire a nanny directly and you are the employer. New York requires at least minimum wage, time and a half after 40 hours (44 for live-in), a weekly day of rest, three paid days after a year, and weekly pay with a written statement; in 2026, paying $3,000 or more brings Social Security and Medicare taxes of 7.65% from each side. Reporting her wages also protects her future retirement and health coverage."
+      },
+      "tags": [
+        "resources",
+        "education",
+        "mid",
+        "w17",
+        "learn"
+      ],
+      "sources": [
+        "https://dol.ny.gov/facts-employers-domestic-workers",
+        "https://dol.ny.gov/domestic-workers-bill-rights",
+        "https://dol.ny.gov/domestic-workers-legislation-frequently-asked-questions",
+        "https://www.irs.gov/node/42041",
+        "https://www.irs.gov/taxtopics/tc756",
+        "https://www.ssa.gov/pubs/EN-05-10021.pdf",
+        "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/Domestic-Household-Employee-Rights.pdf",
+        "https://www.ny.gov/sites/default/files/atoms/files/PSL_FactSheet_DomesticWorkers.pdf",
+        "https://dol.ny.gov/minimum-wage",
+        "https://governor.ny.gov/new-york-state-minimum-wage-2027",
+        "https://www.nyc.gov/site/dca/workers/workersrights/paid-care-workers.page"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "在紐約，保母一週工作超過幾小時要付加班費？",
+            "en": "In New York, after how many hours a week does a nanny earn overtime?"
+          },
+          "a": {
+            "zh-Hant": "40 小時，住在雇主家的是 44 小時；加班費是 1.5 倍。",
+            "en": "40 hours, or 44 for a live-in nanny; overtime is time and a half."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "2026 年付給同一位保母多少錢，就要繳社會安全稅和醫療保險稅？",
+            "en": "In 2026, how much paid to one nanny triggers Social Security and Medicare taxes?"
+          },
+          "a": {
+            "zh-Hant": "3,000 美元以上；雙方各付 7.65%。",
+            "en": "$3,000 or more; 7.65% from each side."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "保母想領現金不報稅，為什麼申報其實對她有利？",
+            "en": "Why does reporting her wages help a nanny who'd rather be paid off the books?"
+          },
+          "a": {
+            "zh-Hant": "申報的工資才能讓她累積社會安全點數，將來才有退休、失能、遺屬給付和 Medicare 的資格；不申報可能不夠格或領得少。",
+            "en": "Reported wages earn her Social Security credits toward retirement, disability and survivors benefits and Medicare; without them she may not qualify or may get less."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "透過仲介找到的保母，什麼情況下雇主是你？",
+            "en": "When is a nanny you found through an agency your employee?"
+          },
+          "a": {
+            "zh-Hant": "你決定她做什麼、怎麼做的時候。只有仲介派人並管她怎麼做事，雇主才是仲介。",
+            "en": "When you control what she does and how. Only if the agency provides her and controls the work is the agency the employer."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "紐約州勞工部說，每週幾小時起要保傷殘／家庭假保險？勞工賠償呢？",
+            "en": "Per the NYS DOL, at how many weekly hours do disability/Paid Family Leave coverage and workers' comp kick in?"
+          },
+          "a": {
+            "zh-Hant": "傷殘／家庭假：20 小時以上；勞工賠償：至少 40 小時。住在你家的話兩種都要。",
+            "en": "Disability/PFL: 20 or more hours; workers' comp: at least 40 hours. Both apply if she lives in your home."
+          }
+        }
+      ]
     }
   ]
 }

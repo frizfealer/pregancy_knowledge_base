@@ -2379,6 +2379,89 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "holiday-food-listeria",
+      "file": "daily/2026-12-10-holiday-food-listeria.html",
+      "title": {
+        "zh-Hant": "節日冷盤照樣吃，先加熱到冒煙：李斯特菌在冰箱裡還會長，懷孕時感染機率是 10 倍",
+        "en": "Enjoy the holiday platter, heated until steaming: Listeria grows even in the fridge, and pregnancy makes infection 10 times as likely"
+      },
+      "summary": {
+        "zh-Hant": "懷孕時李斯特菌感染的機率是一般人的 10 倍，媽媽可能沒感覺，卻可能傳給寶寶。熟食冷肉、熱狗、薩拉米加熱到 165°F（74°C）或冒煙再吃，冷藏煙燻魚只放進熱菜；生乳起司、自製蛋酒和酒這一季先跳過。發燒又特別累、痠痛時，打給醫師並說明近兩個月吃過的召回食物。",
+        "en": "Pregnant women are 10 times more likely to get Listeria, and the mother may feel nothing while the baby is infected. Heat deli meats, hot dogs and salami to 165°F (74°C) or until steaming, eat refrigerated smoked fish only in a cooked dish, and skip raw-milk cheese, homemade eggnog and alcohol this season. With a fever and unusual tiredness or aches, call your provider and mention any recalled food from the past two months."
+      },
+      "tags": [
+        "health",
+        "education",
+        "mid",
+        "w17",
+        "learn"
+      ],
+      "sources": [
+        "https://www.cdc.gov/food-safety/foods/pregnant-women.html",
+        "https://www.cdc.gov/listeria/risk-factors/index.html",
+        "https://www.cdc.gov/listeria/signs-symptoms/index.html",
+        "https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be",
+        "https://www.fda.gov/food/people-risk-foodborne-illness/ready-eat-foods-food-safety-moms-be",
+        "https://www.foodsafety.gov/people-at-risk/pregnant-women",
+        "https://www.fda.gov/food/people-risk-foodborne-illness/dairy-and-eggs-food-safety-moms-be",
+        "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
+        "https://www.cdc.gov/alcohol-pregnancy/about/index.html"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "懷孕時得到李斯特菌感染的機率，大約是一般人的幾倍？",
+            "en": "How much more likely are pregnant women to get a Listeria infection?"
+          },
+          "a": {
+            "zh-Hant": "約 10 倍。",
+            "en": "About 10 times."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼把冷肉、起司冰在冰箱，還擋不住李斯特菌？",
+            "en": "Why doesn't refrigerating cold cuts and cheese stop Listeria?"
+          },
+          "a": {
+            "zh-Hant": "它在冰箱溫度下還能生長，大多數其他細菌不行；放得越久，長菌的機會越高。",
+            "en": "It can still grow at fridge temperatures, unlike most other germs, and the longer food is stored, the higher the chance it grows."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "熟食冷肉、熱狗、薩拉米要怎麼吃才安全？",
+            "en": "How do you make deli meat, hot dogs and salami safe?"
+          },
+          "a": {
+            "zh-Hant": "加熱到 165°F（74°C）或冒煙。",
+            "en": "Heat them to 165°F (74°C) or until steaming."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "媽媽常常沒什麼症狀，為什麼李斯特菌還是要特別防？",
+            "en": "Mothers often barely feel sick. So why guard against Listeria so carefully?"
+          },
+          "a": {
+            "zh-Hant": "它仍可能傳給寶寶；感染的孕婦約每 4 人就有 1 人失去胎兒或新生兒。",
+            "en": "It can still reach the baby; about 1 in 4 pregnant women who get sick lose the pregnancy or the newborn."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "懷孕時什麼情況要打給醫師，還要提哪件事？",
+            "en": "In pregnancy, when should you call your provider, and what should you mention?"
+          },
+          "a": {
+            "zh-Hant": "發燒、又比平常更累更痠痛時；說明過去兩個月內有沒有吃過被召回的食物。",
+            "en": "When you have a fever and feel more tired and achy than normal; say whether you ate any recalled food in the past two months."
+          }
+        }
+      ]
     }
   ]
 }

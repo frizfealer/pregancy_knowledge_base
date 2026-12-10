@@ -2385,18 +2385,17 @@
       "slug": "holiday-food-listeria",
       "file": "daily/2026-12-10-holiday-food-listeria.html",
       "title": {
-        "zh-Hant": "節日冷盤照樣吃，先加熱到冒煙：李斯特菌在冰箱裡還會長，懷孕時感染機率是 10 倍",
-        "en": "Enjoy the holiday platter, heated until steaming: Listeria grows even in the fridge, and pregnancy makes infection 10 times as likely"
+        "zh-Hant": "節日冷盤怎麼吃？冷肉要充分加熱，孕期李斯特菌感染風險約高 10 倍",
+        "en": "Holiday food safety: reheat deli meats; pregnancy raises Listeria risk about tenfold"
       },
       "summary": {
-        "zh-Hant": "懷孕時李斯特菌感染的機率是一般人的 10 倍，媽媽可能沒感覺，卻可能傳給寶寶。熟食冷肉、熱狗、薩拉米加熱到 165°F（74°C）或冒煙再吃，冷藏煙燻魚只放進熱菜；生乳起司、自製蛋酒和酒這一季先跳過。發燒又特別累、痠痛時，打給醫師並說明近兩個月吃過的召回食物。",
-        "en": "Pregnant women are 10 times more likely to get Listeria, and the mother may feel nothing while the baby is infected. Heat deli meats, hot dogs and salami to 165°F (74°C) or until steaming, eat refrigerated smoked fish only in a cooked dish, and skip raw-milk cheese, homemade eggnog and alcohol this season. With a fever and unusual tiredness or aches, call your provider and mention any recalled food from the past two months."
+        "zh-Hant": "冷肉、熱狗及乾式香腸充分加熱至中心 165°F（約 74°C）或整體熱到冒蒸氣。選殺菌硬起司，避開 queso fresco 類鮮起司、生乳及酒精。孕期發燒達 38°C 立即就醫；疑似暴露後有症狀也應聯絡產科。",
+        "en": "Heat deli meats, hot dogs and dry sausages throughout to 165°F (about 74°C) or steaming hot. Choose pasteurized hard cheeses and avoid queso fresco-type cheese, raw milk and alcohol. Seek immediate care for fever of 100.4°F (38°C) or higher; contact obstetric care if symptoms follow possible exposure."
       },
       "tags": [
         "health",
         "education",
         "mid",
-        "w17",
         "learn"
       ],
       "sources": [
@@ -2408,7 +2407,10 @@
         "https://www.foodsafety.gov/people-at-risk/pregnant-women",
         "https://www.fda.gov/food/people-risk-foodborne-illness/dairy-and-eggs-food-safety-moms-be",
         "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
-        "https://www.cdc.gov/alcohol-pregnancy/about/index.html"
+        "https://www.cdc.gov/alcohol-pregnancy/about/index.html",
+        "https://www.smfm.org/listeria",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+        "https://www.cdc.gov/listeria/hcp/clinical-care/"
       ],
       "cards": [
         {
@@ -2437,8 +2439,8 @@
             "en": "How do you make deli meat, hot dogs and salami safe?"
           },
           "a": {
-            "zh-Hant": "加熱到 165°F（74°C）或冒煙。",
-            "en": "Heat them to 165°F (74°C) or until steaming."
+            "zh-Hant": "充分加熱至中心 165°F（約 74°C）或整體熱到冒蒸氣。",
+            "en": "Heat throughout to 165°F (about 74°C) or steaming hot."
           }
         },
         {
@@ -2457,8 +2459,8 @@
             "en": "In pregnancy, when should you call your provider, and what should you mention?"
           },
           "a": {
-            "zh-Hant": "發燒、又比平常更累更痠痛時；說明過去兩個月內有沒有吃過被召回的食物。",
-            "en": "When you have a fever and feel more tired and achy than normal; say whether you ate any recalled food in the past two months."
+            "zh-Hant": "發燒達 38°C 立即就醫；疑似暴露後有症狀即使無發燒也聯絡產科，說明近期召回食物。",
+            "en": "Seek immediate care for fever of 100.4°F (38°C) or higher; contact obstetric care for symptoms after possible exposure even without fever, and mention recent recalled foods."
           }
         }
       ]

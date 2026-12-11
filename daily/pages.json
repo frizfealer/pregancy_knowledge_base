@@ -2300,32 +2300,37 @@
       "slug": "nanny-employer-new-york",
       "file": "daily/2026-12-09-nanny-employer-new-york.html",
       "title": {
-        "zh-Hant": "請保母，你就成了雇主：在紐約超過 40 小時要付加班費，一年付到 3,000 美元就要報稅",
-        "en": "Hire a nanny and you become an employer: in New York, overtime starts after 40 hours, and taxes once pay reaches $3,000 a year"
+        "zh-Hant": "請保母，你就成了雇主：紐約加班費與家務雇主的稅務門檻",
+        "en": "Hire a nanny and you become an employer: New York overtime and household employment taxes"
       },
       "summary": {
-        "zh-Hant": "直接請保母，你就是雇主。紐約州規定至少付最低工資、超過 40 小時（住家保母 44 小時）付 1.5 倍、每週休一天、滿一年給 3 天有薪休息日、每週發薪附明細；2026 年付滿 3,000 美元要繳社會安全和醫療保險稅，雙方各 7.65%。申報工資也是保母將來退休和醫療保險的保障。",
-        "en": "Hire a nanny directly and you are the employer. New York requires at least minimum wage, time and a half after 40 hours (44 for live-in), a weekly day of rest, three paid days after a year, and weekly pay with a written statement; in 2026, paying $3,000 or more brings Social Security and Medicare taxes of 7.65% from each side. Reporting her wages also protects her future retirement and health coverage."
+        "zh-Hant": "直接僱用保母通常須遵守最低工資、加班、休息、發薪與保險規定。符合條件的現金工資，2026 年達 3,000 美元、2027 年達 3,100 美元時須繳社會安全與 Medicare 稅；一般雙方各 7.65%。其他稅務義務可能更早適用。",
+        "en": "Directly hiring a nanny generally brings minimum wage, overtime, rest, payroll and insurance duties. Qualifying cash wages of $3,000 in 2026 or $3,100 in 2027 trigger Social Security and Medicare taxes, generally 7.65% per side. Other tax obligations may apply earlier."
       },
       "tags": [
         "resources",
         "education",
         "mid",
-        "w17",
         "learn"
       ],
       "sources": [
         "https://dol.ny.gov/facts-employers-domestic-workers",
         "https://dol.ny.gov/domestic-workers-bill-rights",
         "https://dol.ny.gov/domestic-workers-legislation-frequently-asked-questions",
-        "https://www.irs.gov/node/42041",
+        "https://www.irs.gov/publications/p926",
         "https://www.irs.gov/taxtopics/tc756",
         "https://www.ssa.gov/pubs/EN-05-10021.pdf",
         "https://www.nyc.gov/assets/dca/downloads/pdf/businesses/Domestic-Household-Employee-Rights.pdf",
         "https://www.ny.gov/sites/default/files/atoms/files/PSL_FactSheet_DomesticWorkers.pdf",
         "https://dol.ny.gov/minimum-wage",
         "https://governor.ny.gov/new-york-state-minimum-wage-2027",
-        "https://www.nyc.gov/site/dca/workers/workersrights/paid-care-workers.page"
+        "https://www.nyc.gov/site/dca/workers/workersrights/paid-care-workers.page",
+        "https://www.wcb.ny.gov/content/main/coverage-requirements.jsp",
+        "https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive",
+        "https://www.ssa.gov/OACT/cola/CovThresh.html",
+        "https://www.nyc.gov/site/dca/about/paid-sick-leave-FAQs.page",
+        "https://dhr.ny.gov/system/files/documents/2025/12/section-4653-complaint.pdf",
+        "https://www.ssa.gov/faqs/en/questions/KA-02459.html"
       ],
       "cards": [
         {
@@ -2340,12 +2345,12 @@
         },
         {
           "q": {
-            "zh-Hant": "2026 年付給同一位保母多少錢，就要繳社會安全稅和醫療保險稅？",
-            "en": "In 2026, how much paid to one nanny triggers Social Security and Medicare taxes?"
+            "zh-Hant": "同一位保母的 FICA 年度現金工資門檻是多少？",
+            "en": "What is the annual FICA cash-wage threshold for one nanny?"
           },
           "a": {
-            "zh-Hant": "3,000 美元以上；雙方各付 7.65%。",
-            "en": "$3,000 or more; 7.65% from each side."
+            "zh-Hant": "2026 年 3,000 美元；2027 年 3,100 美元。一般雙方各 7.65%，按全年符合條件的工資計算。",
+            "en": "$3,000 in 2026; $3,100 in 2027. Generally 7.65% each, on covered wages for the entire year."
           }
         },
         {
@@ -2364,18 +2369,18 @@
             "en": "When is a nanny you found through an agency your employee?"
           },
           "a": {
-            "zh-Hant": "你決定她做什麼、怎麼做的時候。只有仲介派人並管她怎麼做事，雇主才是仲介。",
-            "en": "When you control what she does and how. Only if the agency provides her and controls the work is the agency the employer."
+            "zh-Hant": "IRS 看你是否控制工作內容與方式；其他勞動法可能認定家庭與仲介共同雇用。",
+            "en": "The IRS looks at control over what and how work is done; other labor laws may recognize joint employment."
           }
         },
         {
           "q": {
-            "zh-Hant": "紐約州勞工部說，每週幾小時起要保傷殘／家庭假保險？勞工賠償呢？",
-            "en": "Per the NYS DOL, at how many weekly hours do disability/Paid Family Leave coverage and workers' comp kick in?"
+            "zh-Hant": "依紐約州 WCB，家務員工保險的工時門檻為何？",
+            "en": "What are the NYS WCB domestic-worker insurance thresholds?"
           },
           "a": {
-            "zh-Hant": "傷殘／家庭假：20 小時以上；勞工賠償：至少 40 小時。住在你家的話兩種都要。",
-            "en": "Disability/PFL: 20 or more hours; workers' comp: at least 40 hours. Both apply if she lives in your home."
+            "zh-Hant": "同一雇主：傷殘／家庭假每週至少 20 小時且一年至少 30 天；勞工賠償每週至少 40 小時。住家安排向 WCB 確認。",
+            "en": "Same employer: disability/PFL at 20+ hours/week and 30+ days/year; workers' comp at 40+ hours/week. Confirm live-in arrangements with WCB."
           }
         }
       ]

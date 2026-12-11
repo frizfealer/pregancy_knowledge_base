@@ -2062,23 +2062,26 @@
         "en": "Pregnancy isn't a time to sit still: aim for 150 minutes a week, at a pace where you can talk but not sing"
       },
       "summary": {
-        "zh-Hant": "健康孕婦每週至少 150 分鐘中等強度有氧，再加 2 天肌力訓練；快走就算數，沒運動習慣的人也能從每天 10 分鐘開始。隨機試驗中，只做運動的孕婦，妊娠糖尿病、妊娠高血壓和子癇前症的勝算都低了約 4 成。過了孕早期別躺著運動，出現警訊就停下並打給醫師。",
-        "en": "Healthy pregnant women should get at least 150 minutes a week of moderate aerobic activity plus strength work on 2 days; brisk walking counts, and beginners can start with 10 minutes a day. In randomized trials, exercise alone lowered the odds of gestational diabetes, gestational hypertension and preeclampsia by about 40%. After the first trimester, don't exercise flat on your back, and stop and call your doctor if warning signs appear."
+        "zh-Hant": "沒有運動禁忌的孕婦，每週以至少 150 分鐘中等強度有氧及 2 天肌力訓練為目標；新手可循序增加。研究顯示運動可能降低妊娠糖尿病及妊娠高血壓疾病的勝算，但不保證個人效果。孕早期後避免平躺運動；有警訊應停止並立即求助。",
+        "en": "For pregnancies without exercise contraindications, aim for at least 150 minutes of moderate aerobic activity and 2 days of strengthening per week, building up gradually. Exercise may lower the odds of gestational diabetes and hypertensive disorders, but individual benefits vary. Avoid flat-on-back exercise after the first trimester; stop and seek prompt medical help for warning signs."
       },
       "tags": [
         "health",
         "mind",
         "mid",
-        "w17",
         "learn"
       ],
       "sources": [
         "https://www.cdc.gov/physical-activity-basics/guidelines/healthy-pregnant-or-postpartum-women.html",
         "https://www.nhs.uk/pregnancy/keeping-well/exercise/",
-        "https://odphp.health.gov/myhealthfinder/topics/pregnancy/nutrition-and-physical-activity/stay-active-during-pregnancy-quick-tips",
+        "https://odphp.health.gov/myhealthfinder/pregnancy/nutrition-and-physical-activity/stay-active-during-pregnancy-quick-tips",
         "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/staying-healthy-and-safe",
         "https://pubmed.ncbi.nlm.nih.gov/30337463/",
-        "https://odphp.health.gov/sites/default/files/2019-09/14_F-8_Women_Who_are_Pregnant_or_Postpartum.pdf"
+        "https://odphp.health.gov/sites/default/files/2019-09/14_F-8_Women_Who_are_Pregnant_or_Postpartum.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/32217980/",
+        "https://publications.smfm.org/publications/326-society-for-maternal-fetal-medicine-consult-series-50/",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+        "https://www.medlineplus.gov/ency/patientinstructions/000583.htm"
       ],
       "cards": [
         {
@@ -2087,8 +2090,8 @@
             "en": "How much exercise is recommended per week in pregnancy?"
           },
           "a": {
-            "zh-Hant": "至少 150 分鐘中等強度有氧（例如 5 天、每天 30 分鐘），再加每週至少 2 天肌力訓練。",
-            "en": "At least 150 minutes of moderate aerobic activity (for example 30 minutes on 5 days), plus muscle strengthening on at least 2 days."
+            "zh-Hant": "沒有運動禁忌時，每週以至少 150 分鐘中等強度有氧及至少 2 天肌力訓練為目標，循序增加。",
+            "en": "Without exercise contraindications, aim for at least 150 minutes of moderate aerobic activity and at least two days of strengthening per week; build up gradually."
           }
         },
         {
@@ -2097,8 +2100,8 @@
             "en": "How can you tell you're at moderate intensity?"
           },
           "a": {
-            "zh-Hant": "說話測試：能說話，但唱不了歌。喘到說不出話就是做過頭了。",
-            "en": "The talk test: you can talk but not sing. If you can't talk, you're overdoing it."
+            "zh-Hant": "說話測試：能說話，但唱不了歌。若喘到不能說話，應放慢以維持中等強度。",
+            "en": "The talk test: you can talk but not sing. If you cannot talk, slow down to stay at moderate intensity."
           }
         },
         {
@@ -2107,8 +2110,8 @@
             "en": "Why avoid exercising flat on your back after the first trimester?"
           },
           "a": {
-            "zh-Hant": "子宮可能壓到一條重要的靜脈，減少流向寶寶的血流，也可能讓你頭暈。可以用枕頭把上半身墊高。",
-            "en": "The uterus can press on an important vein and limit blood flow to the baby, and it can make you dizzy. Prop yourself up with a pillow."
+            "zh-Hant": "子宮可能壓迫大靜脈，影響血液回流並使人頭暈。可用枕頭墊高上身或改姿勢。",
+            "en": "The uterus may compress a major vein, affect circulation and cause dizziness. Elevate your upper body or change position."
           }
         },
         {
@@ -2117,8 +2120,8 @@
             "en": "In randomized trials, how much did exercise alone lower the odds of gestational diabetes?"
           },
           "a": {
-            "zh-Hant": "約 38%（勝算比 0.62；2018 年統合分析，106 項研究、27 萬多人）。",
-            "en": "By about 38% (odds ratio 0.62; a 2018 meta-analysis of 106 studies with over 270,000 people)."
+            "zh-Hant": "勝算約降低 38%（OR 0.62，95% CI 0.52–0.75；該隨機試驗分析 6,934 人），不是絕對風險降低 38%。",
+            "en": "About 38% lower odds (OR 0.62, 95% CI 0.52–0.75; 6,934 participants in that randomized-trial analysis), not a 38% absolute risk reduction."
           }
         },
         {
@@ -2127,8 +2130,8 @@
             "en": "Which signs mean stop exercising and call the doctor?"
           },
           "a": {
-            "zh-Hant": "頭暈、頭痛、胸痛、小腿痛或腫、腹痛、視線模糊、陰道流液或出血、胎動變少、宮縮。",
-            "en": "Dizziness, headache, chest pain, calf pain or swelling, abdominal pain, blurred vision, vaginal fluid or bleeding, less fetal movement, contractions."
+            "zh-Hant": "頭暈、頭痛、胸痛、腿痛腫、腹痛、視力變化、陰道流液或出血、胎動較平常少或宮縮。立即停止並聯絡產科；嚴重胸痛或嚴重／持續呼吸困難等急症撥 911。",
+            "en": "Dizziness, headache, chest pain, calf pain or swelling, abdominal pain, vision changes, vaginal fluid or bleeding, reduced fetal movement or contractions. Stop and contact maternity care promptly; call 911 for emergencies such as severe chest pain or severe/persistent breathing difficulty."
           }
         }
       ]

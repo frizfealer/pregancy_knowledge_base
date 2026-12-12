@@ -2550,28 +2550,32 @@
       "slug": "fetal-lungs-surfactant",
       "file": "daily/2026-12-12-fetal-lungs-surfactant.html",
       "title": {
-        "zh-Hant": "寶寶在肚子裡用不到肺，所以肺慢慢準備：撐住氣囊的物質，約 32 週才夠用",
-        "en": "Your baby won't use its lungs until birth, so they get ready slowly: the substance that keeps air sacs open isn't plentiful until about 32 weeks"
+        "zh-Hant": "出生前靠胎盤供氧：寶寶的肺如何為第一口氣做準備？",
+        "en": "Before birth, the placenta supplies oxygen: how do the lungs prepare for the first breath?"
       },
       "summary": {
-        "zh-Hant": "出生前由胎盤供氧，肺是為出生那口氣準備的。表面活性劑讓氣囊不塌，約 24 週開始製造、約 32 週才夠量，所以早產兒最常卡在呼吸。可能早產時打一個療程的類固醇，能讓呼吸窘迫風險低約 29%。",
-        "en": "Before birth the placenta supplies oxygen; the lungs are preparing for the first breath. Surfactant keeps the air sacs open; production starts around 24 weeks and is plentiful only by about 32, which is why early babies struggle to breathe. A course of steroids before an early birth lowers the risk of breathing distress by about 29%."
+        "zh-Hant": "胎兒肺部逐步發育，表面活性劑降低氣囊的表面張力，避免塌陷；沒有單一孕週能保證肺已成熟。符合條件的早產高風險孕婦接受產前類固醇，可降低新生兒呼吸窘迫的風險。",
+        "en": "The fetal lungs develop gradually. Surfactant lowers surface tension and helps keep air sacs open; no single gestational week guarantees lung maturity. Antenatal corticosteroids reduce neonatal respiratory distress when appropriately used in pregnancies at high risk of preterm delivery."
       },
       "tags": [
         "growth",
         "education",
         "mid",
-        "w18",
         "learn"
       ],
       "sources": [
         "https://medlineplus.gov/ency/article/002398.htm",
-        "https://www.ncbi.nlm.nih.gov/books/NBK544372/",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK544372/",
         "https://www.heart.org/en/health-topics/congenital-heart-defects/symptoms--diagnosis-of-congenital-heart-defects/fetal-circulation",
         "https://medlineplus.gov/ency/article/001563.htm",
-        "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094626",
-        "https://www.cuh.nhs.uk/patient-information/preterm-birth-and-antenatal-corticosteroids-making-an-informed-choice/"
+        "https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/symptoms",
+        "https://www.cochrane.org/evidence/CD004454_what-are-benefits-and-risks-giving-corticosteroids-pregnant-women-risk-premature-birth",
+        "https://www.cuh.nhs.uk/patient-information/preterm-birth-and-antenatal-corticosteroids-making-an-informed-choice/",
+        "https://publications.smfm.org/publications/269-acog-committee-opinion-765-avoidance-of-nonmedically-indicated/",
+        "https://publications.smfm.org/publications/427-society-for-maternal-fetal-medicine-consult-series-58/",
+        "https://pubmed.ncbi.nlm.nih.gov/28742678/",
+        "https://publications.smfm.org/publications/393-acog-smfm-practice-advisory-use-of-antenatal-corticosteroids/",
+        "https://www.cdc.gov/nchs/pressroom/releases/20260409.html"
       ],
       "cards": [
         {
@@ -2596,12 +2600,12 @@
         },
         {
           "q": {
-            "zh-Hant": "表面活性劑做什麼？大約幾週才夠量？",
-            "en": "What does surfactant do, and when is there enough?"
+            "zh-Hant": "表面活性劑做什麼？能用固定孕週判定肺成熟嗎？",
+            "en": "What does surfactant do, and can a fixed week establish lung maturity?"
           },
           "a": {
-            "zh-Hant": "幫氣囊充氣、不讓它塌掉；約 24 週開始製造（MedlinePlus 寫 27–30 週），約 32 週才夠量。",
-            "en": "It helps the air sacs fill and keeps them from collapsing; production starts around 24 weeks (MedlinePlus says 27–30), with enough by about 32 weeks."
+            "zh-Hant": "降低表面張力，減少氣囊塌陷。產量隨孕期增加，但不能以固定孕週保證肺成熟。",
+            "en": "It lowers surface tension and helps keep air sacs open. Production increases over pregnancy, but no fixed week guarantees lung maturity."
           }
         },
         {
@@ -2610,8 +2614,8 @@
             "en": "How much do steroid shots before an early birth lower the risk of RDS?"
           },
           "a": {
-            "zh-Hant": "約 29%（風險比 0.71），來自 2020 年 Cochrane 回顧，這項結果涵蓋 26 項試驗、11,183 名新生兒。",
-            "en": "About 29% (risk ratio 0.71), from a 2020 Cochrane review; this result covers 26 trials and 11,183 newborns."
+            "zh-Hant": "2020 年 Cochrane 回顧中，相對風險降低約 29%（RR 0.71；95% CI 0.65–0.78），平均絕對風險降低 4.3 個百分點；26 項試驗、11,183 名嬰兒。",
+            "en": "In the 2020 Cochrane review, relative risk fell about 29% (RR 0.71; 95% CI 0.65–0.78), an average absolute reduction of 4.3 percentage points; 26 trials, 11,183 infants."
           }
         }
       ]

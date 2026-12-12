@@ -2544,6 +2544,77 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "fetal-lungs-surfactant",
+      "file": "daily/2026-12-12-fetal-lungs-surfactant.html",
+      "title": {
+        "zh-Hant": "寶寶在肚子裡用不到肺，所以肺慢慢準備：撐住氣囊的物質，約 32 週才夠用",
+        "en": "Your baby won't use its lungs until birth, so they get ready slowly: the substance that keeps air sacs open isn't plentiful until about 32 weeks"
+      },
+      "summary": {
+        "zh-Hant": "出生前由胎盤供氧，肺是為出生那口氣準備的。表面活性劑讓氣囊不塌，約 24 週開始製造、約 32 週才夠量，所以早產兒最常卡在呼吸。可能早產時打一個療程的類固醇，能讓呼吸窘迫風險低約 29%。",
+        "en": "Before birth the placenta supplies oxygen; the lungs are preparing for the first breath. Surfactant keeps the air sacs open; production starts around 24 weeks and is plentiful only by about 32, which is why early babies struggle to breathe. A course of steroids before an early birth lowers the risk of breathing distress by about 29%."
+      },
+      "tags": [
+        "growth",
+        "education",
+        "mid",
+        "w18",
+        "learn"
+      ],
+      "sources": [
+        "https://medlineplus.gov/ency/article/002398.htm",
+        "https://www.ncbi.nlm.nih.gov/books/NBK544372/",
+        "https://www.heart.org/en/health-topics/congenital-heart-defects/symptoms--diagnosis-of-congenital-heart-defects/fetal-circulation",
+        "https://medlineplus.gov/ency/article/001563.htm",
+        "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094626",
+        "https://www.cuh.nhs.uk/patient-information/preterm-birth-and-antenatal-corticosteroids-making-an-informed-choice/"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "出生前，寶寶的氧氣從哪裡來？",
+            "en": "Before birth, where does the baby's oxygen come from?"
+          },
+          "a": {
+            "zh-Hant": "從胎盤經臍帶靜脈送來；肺還不交換氧氣，大部分血液繞過肺。",
+            "en": "From the placenta, through the umbilical vein; the lungs don't exchange oxygen yet, and most blood bypasses them."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "肺用不到，為什麼還長得起來？",
+            "en": "Why do the lungs grow if they aren't used?"
+          },
+          "a": {
+            "zh-Hant": "呼吸動作推動肺裡的液體，撐開氣道並釋放生長因子；液體太少，肺會長得不夠。",
+            "en": "Breathing movements push lung fluid outward, stretching the airways and releasing growth factors; with too little fluid, the lungs stay underdeveloped."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "表面活性劑做什麼？大約幾週才夠量？",
+            "en": "What does surfactant do, and when is there enough?"
+          },
+          "a": {
+            "zh-Hant": "幫氣囊充氣、不讓它塌掉；約 24 週開始製造（MedlinePlus 寫 27–30 週），約 32 週才夠量。",
+            "en": "It helps the air sacs fill and keeps them from collapsing; production starts around 24 weeks (MedlinePlus says 27–30), with enough by about 32 weeks."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "可能早產時打的類固醇，大約能降低多少 RDS 風險？",
+            "en": "How much do steroid shots before an early birth lower the risk of RDS?"
+          },
+          "a": {
+            "zh-Hant": "約 29%（風險比 0.71），來自 2020 年 Cochrane 回顧，這項結果涵蓋 26 項試驗、11,183 名新生兒。",
+            "en": "About 29% (risk ratio 0.71), from a 2020 Cochrane review; this result covers 26 trials and 11,183 newborns."
+          }
+        }
+      ]
     }
   ]
 }

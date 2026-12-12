@@ -2468,79 +2468,82 @@
       "slug": "fear-of-childbirth",
       "file": "daily/2026-12-11-fear-of-childbirth.html",
       "title": {
-        "zh-Hant": "怕生產怕到不敢想？大約每 7 位孕婦就有 1 位，趁孕中期說出口，還來得及處理",
-        "en": "Dreading the birth? About 1 in 7 pregnant women have a severe fear of it, and raising it mid-pregnancy leaves time to work on it"
+        "zh-Hant": "怕生產怕到影響生活？全球研究估計約每 6 位孕婦有 1 位，及早求助",
+        "en": "Fear of childbirth taking over daily life? Global studies estimate about 1 in 6; seek support early"
       },
       "summary": {
-        "zh-Hant": "嚴重的生產恐懼（tokophobia）在合併研究中約佔孕婦的 14%。生產方式通常在約 32 週決定，所以現在就告訴產檢醫師。光排定剖腹產不會讓孕期焦慮變少；衛教、認知行為治療等支持在試驗中讓剖腹產比例從 40% 降到 28%。",
-        "en": "Severe fear of childbirth (tokophobia) affects about 14% of pregnant women in pooled studies. Birth plans are usually settled around 32 weeks, so tell your OB now. Booking a C-section alone doesn't lower anxiety in pregnancy; in trials, education and CBT-type support cut cesarean rates from 40% to 28%."
+        "zh-Hant": "2026 年研究估計嚴重生產恐懼約佔 16.5%，但各研究差異很大。任何孕期都可以求助；心理支持可能減輕恐懼，生產方式應與醫療團隊共同決定。",
+        "en": "A 2026 review estimates severe childbirth fear at 16.5%, with large differences across studies. Seek help at any stage; psychological support may reduce fear, and birth options should be discussed with your care team."
       },
       "tags": [
         "mind",
         "health",
         "mid",
-        "w17",
         "learn"
       ],
       "sources": [
-        "https://cora.ucc.ie/items/6cd00851-c9c3-4794-8fc4-0079d742f46d",
+        "https://pubmed.ncbi.nlm.nih.gov/41483192/",
         "https://performanceandimprovement.nhs.wales/functions/strategic-programme-for-mental-health/perinatal-mental-health/support-and-advice-leaflets/pnmh-support-leaflets/leaflet-12-what-is-tokophobia/",
         "https://www.ulh.nhs.uk/patients/patient-information-library/fear-of-childbirth/",
-        "https://www.tommys.org/tokophobia",
-        "https://www.tommys.org/pregnancy-information/labour-birth/labour-and-birth-frequently-asked-questions/it-normal-be-so",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477251",
+        "https://pubmed.ncbi.nlm.nih.gov/30575678/",
+        "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
+        "https://link.springer.com/article/10.1186/s12884-017-1371-z",
         "https://www.sabp.nhs.uk/our-services/addressing-fear-loss-and-trauma-afloat/tokophobia",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8261458"
+        "https://www.cochrane.org/evidence/CD013321_non-pharmacological-interventions-fear-childbirth-tocophobia-pregnancy",
+        "https://pubmed.ncbi.nlm.nih.gov/28369672/",
+        "https://www.cdc.gov/hearher/hcp/overview/other.html",
+        "https://www.nyc.gov/site/doh/health/health-topics/988.page",
+        "https://pubmed.ncbi.nlm.nih.gov/40144029/"
       ],
       "cards": [
         {
           "q": {
             "zh-Hant": "嚴重的生產恐懼大約影響多少孕婦？",
-            "en": "Roughly how many pregnant women have a severe fear of birth?"
+            "en": "Roughly how many pregnant women have severe fear of childbirth?"
           },
           "a": {
-            "zh-Hant": "合併估計約 14%，約每 7 人 1 人；各研究從 3.7% 到 43% 不等。",
-            "en": "About 14%, or roughly 1 in 7, in a pooled estimate; individual studies ranged from 3.7% to 43%."
+            "zh-Hant": "2026 年合併估計為 16.5%，約每 6 人 1 人；研究間差異很大，不能當成個人風險。",
+            "en": "The 2026 pooled estimate was 16.5%, roughly 1 in 6; studies varied widely, so this is not an individual risk."
           }
         },
         {
           "q": {
-            "zh-Hant": "為什麼孕中期就該把恐懼說出來？",
-            "en": "Why raise the fear in mid-pregnancy rather than later?"
+            "zh-Hant": "為什麼不必等到孕晚期才求助？",
+            "en": "Why seek help rather than wait until late pregnancy?"
           },
           "a": {
-            "zh-Hant": "生產方式通常在約 32 週決定，諮商、課程和生產計畫都需要時間準備。",
-            "en": "The mode of birth is usually decided around 32 weeks, and counseling, classes and a birth plan all take time."
+            "zh-Hant": "任何孕期都能開始接受評估與支持；諮商及生產計畫需要時間，沒有固定的 32 週決策期限。",
+            "en": "Assessment and support can start at any stage; counseling and birth planning take time, with no universal 32-week deadline."
           }
         },
         {
           "q": {
-            "zh-Hant": "排定剖腹產，能讓孕期的焦慮消失嗎？",
-            "en": "Does booking a C-section make anxiety during pregnancy go away?"
+            "zh-Hant": "排定剖腹產，能保證孕期焦慮消失嗎？",
+            "en": "Does scheduling a cesarean guarantee relief from anxiety?"
           },
           "a": {
-            "zh-Hant": "研究沒有看到這個效果：預期能剖腹並沒有降低產前的焦慮或憂鬱分數。",
-            "en": "Studies didn't find that: the prospect of a cesarean didn't lower anxiety or depression scores before birth."
+            "zh-Hant": "不能保證。少量觀察研究未發現產前焦慮下降；應尊重個人意願，與醫師討論心理支持及生產方式的利弊。",
+            "en": "No guarantee. Limited observational evidence did not find lower prenatal anxiety; discuss psychological support and birth options with your clinician, respecting patient preferences."
           }
         },
         {
           "q": {
-            "zh-Hant": "非藥物的支持（衛教、認知行為治療等）在試驗中改變了什麼？",
-            "en": "In trials, what did non-drug support (education, CBT and so on) change?"
+            "zh-Hant": "非藥物支持在試驗中有什麼效果？",
+            "en": "What did non-drug support achieve in trials?"
           },
           "a": {
-            "zh-Hant": "恐懼分數只小降（0–165 分量表約 7 分），但剖腹產比例 28% 對 40%。",
-            "en": "Fear scores fell only slightly (about 7 points on a 0–165 scale), but cesarean rates were 28% versus 40%."
+            "zh-Hant": "2021 年回顧的恐懼量表平均降低約 7 分（低確定性），剖腹產估計比例為 28% 對 40%（中等確定性）；不是個人必然結果。",
+            "en": "A 2021 review found about a 7-point reduction in fear scores (low certainty) and estimated cesarean rates of 28% versus 40% (moderate certainty); individual outcomes vary."
           }
         },
         {
           "q": {
-            "zh-Hant": "「續發性」生產恐懼是什麼？",
-            "en": "What is \"secondary\" fear of childbirth?"
+            "zh-Hant": "如果產後心理困擾嚴重，需要等滿一個月嗎？",
+            "en": "Must someone with severe postpartum distress wait a month for help?"
           },
           "a": {
-            "zh-Hant": "在上一次生產之後才出現的恐懼，是最常見的類型，被視為與生產有關的創傷後壓力症。",
-            "en": "Fear that starts after a previous birth; it's the most common type and is regarded as a form of birth-related PTSD."
+            "zh-Hant": "不必。立即聯絡醫療團隊；有傷害自己或寶寶的念頭應立即就醫，有迫切危險撥 911。",
+            "en": "No. Contact the care team promptly; thoughts of harming oneself or the baby require immediate medical care, and imminent danger warrants 911."
           }
         }
       ]

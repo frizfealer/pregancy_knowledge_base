@@ -2621,29 +2621,30 @@
       "slug": "glucose-test-why-everyone",
       "file": "daily/2026-12-13-glucose-test-why-everyone.html",
       "title": {
-        "zh-Hant": "那杯超甜的糖水，為什麼每位孕婦都要喝：妊娠糖尿病通常沒有症狀",
-        "en": "Why every pregnant person gets the very sweet glucose drink: gestational diabetes usually has no symptoms"
+        "zh-Hant": "那杯超甜的糖水，為什麼孕期要驗：妊娠糖尿病通常沒有症狀",
+        "en": "Why glucose testing is routine in pregnancy: gestational diabetes usually has no symptoms"
       },
       "summary": {
-        "zh-Hant": "美國建議所有孕婦在 24 週以後篩檢妊娠糖尿病，多數在 24–28 週。常用的兩步法第一步不必空腹，喝糖水 1 小時後抽血。及早發現並治療，寶寶過大的機率約減半。",
-        "en": "U.S. guidance is to screen every pregnant person for gestational diabetes at 24 weeks or later, usually at 24–28 weeks. The common first step needs no fasting: a sweet drink, then a blood draw an hour later. Finding and treating it roughly halves the chance of an oversized baby."
+        "zh-Hant": "美國建議未確診糖尿病的孕婦通常在 24–28 週接受篩檢。常用兩步法第一步不必空腹；達到診所門檻通常需進一步檢查。研究顯示治療與巨嬰風險降低約 47% 有關。",
+        "en": "Routine U.S. screening is usually at 24–28 weeks for those without diagnosed diabetes. The common first step is nonfasting; reaching the clinic cutoff usually leads to further testing. Treatment was associated with roughly 47% lower macrosomia risk in trials."
       },
       "tags": [
         "health",
         "education",
         "mid",
-        "w18",
         "learn"
       ],
       "sources": [
-        "https://uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-screening",
-        "https://cdc.gov/diabetes/about/gestational-diabetes.html",
-        "https://cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-screening",
+        "https://www.cdc.gov/diabetes/about/gestational-diabetes.html/",
+        "https://www.cdc.gov/maternal-infant-health/pregnancy-diabetes/index.html",
         "https://medlineplus.gov/ency/article/007562.htm",
         "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/symptoms-causes",
         "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/definition-facts",
         "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/management-treatment",
-        "https://www.nhs.uk/conditions/gestational-diabetes/"
+        "https://www.nhs.uk/conditions/gestational-diabetes/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181/"
       ],
       "cards": [
         {
@@ -2662,8 +2663,8 @@
             "en": "Why is screening at 24–28 weeks instead of earlier?"
           },
           "a": {
-            "zh-Hant": "懷孕荷爾蒙造成的胰島素阻抗到孕期後半段才變明顯，妊娠糖尿病通常在 24 週左右出現；24 週前篩檢的利弊，證據還不足。",
-            "en": "Insulin resistance from pregnancy hormones builds in the second half of pregnancy, and gestational diabetes usually develops around week 24; evidence on screening before 24 weeks is insufficient."
+            "zh-Hant": "懷孕荷爾蒙造成的胰島素阻抗到孕期後半段才變明顯；常規篩檢多在 24–28 週。早期檢查未診斷的糖尿病與常規篩檢不同，早期陰性通常仍需再驗。",
+            "en": "Insulin resistance increases as pregnancy progresses; routine screening is usually at 24–28 weeks. Early testing for previously undiagnosed diabetes is different; a negative early test generally still requires routine screening."
           }
         },
         {
@@ -2672,8 +2673,8 @@
             "en": "Do you need to fast for step 1 of the two-step test?"
           },
           "a": {
-            "zh-Hant": "不用。喝 50 公克糖水，1 小時後抽一次血；高於 140 mg/dL 才做第二步。",
-            "en": "No. You drink 50 g of glucose and have blood drawn an hour later; only a result above 140 mg/dL leads to step 2."
+            "zh-Hant": "不用。喝含 50 公克葡萄糖的飲品，1 小時後抽血；診所可採 130、135 或 140 mg/dL 為陽性門檻，達門檻通常需進一步檢查。",
+            "en": "No. Drink 50 g of glucose and have blood drawn an hour later. Clinics may use 130, 135 or 140 mg/dL as the positive cutoff; reaching it usually leads to diagnostic testing."
           }
         },
         {
@@ -2682,8 +2683,8 @@
             "en": "How much does treating gestational diabetes help?"
           },
           "a": {
-            "zh-Hant": "USPSTF 整理的試驗中，跟沒治療相比，寶寶過大的比率約減半（0.53 倍），肩難產 0.42 倍；但子癇前症沒有降低。",
-            "en": "In trials reviewed by the USPSTF, compared with no treatment, oversized babies were about halved (0.53 times) and shoulder dystocia was 0.42 times as common; preeclampsia was not reduced."
+            "zh-Hant": "USPSTF 回顧：治療與巨嬰風險降低約 47%（RR 0.53）、肩難產風險降低約 58%（RR 0.42）有關；未證實降低子癇前症。",
+            "en": "USPSTF review: treatment was associated with roughly 47% lower macrosomia risk (RR 0.53) and 58% lower shoulder dystocia risk (RR 0.42); a reduction in preeclampsia was not demonstrated."
           }
         },
         {
@@ -2692,8 +2693,8 @@
             "en": "Once the baby is born, is gestational diabetes over?"
           },
           "a": {
-            "zh-Hant": "通常產後就消失，但約一半的人之後會得第 2 型糖尿病；CDC 建議產後 4–12 週再驗，之後每 1–3 年驗一次。",
-            "en": "It usually goes away, but about half go on to develop type 2 diabetes; CDC advises a test 4–12 weeks after birth, then every 1–3 years."
+            "zh-Hant": "多數產後改善，但約一半日後會得第 2 型糖尿病。產後 4–12 週按 ADA 建議做空腹 75 公克耐受試驗，之後每 1–3 年追蹤。",
+            "en": "It usually resolves, but about half eventually develop type 2 diabetes. ADA recommends a fasting 75 g tolerance test at 4–12 weeks postpartum and follow-up every 1–3 years."
           }
         }
       ]

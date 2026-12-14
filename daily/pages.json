@@ -2697,6 +2697,87 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "iron-in-pregnancy",
+      "file": "daily/2026-12-14-iron-in-pregnancy.html",
+      "title": {
+        "zh-Hant": "孕婦維他命是軟糖的話，翻到背面看一下：很多軟糖不含鐵，而孕期每天要 27 毫克",
+        "en": "If your prenatal vitamin is a gummy, check the label: many gummies have no iron, and pregnancy calls for 27 mg a day"
+      },
+      "summary": {
+        "zh-Hant": "懷孕時血漿和紅血球大幅增加，鐵的建議量從每天 18 毫克升到 27 毫克。缺鐵越到孕晚期越常見，美國資料中超過四分之一；多數孕婦維他命含鐵，但軟糖型常常沒有。鐵也有每天 45 毫克的上限，補多少照驗血結果決定。",
+        "en": "Pregnancy expands your plasma and red blood cells, raising recommended iron from 18 mg to 27 mg a day. Shortfalls grow through pregnancy, to more than a quarter by the third trimester in U.S. data; most prenatal vitamins contain iron, but gummies often don't. Iron also has a 45 mg daily upper limit, so let blood results guide how much you take."
+      },
+      "tags": [
+        "health",
+        "mid",
+        "w18",
+        "learn"
+      ],
+      "sources": [
+        "https://ods.od.nih.gov/factsheets/pregnancy-healthprofessional/",
+        "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+        "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation",
+        "https://www.cdc.gov/mmwr/volumes/71/wr/mm7125a1.htm",
+        "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+        "https://www.nhs.uk/pregnancy/your-pregnancy-care/antenatal-checks-and-tests/",
+        "https://medlineplus.gov/ency/article/000584.htm",
+        "https://medlineplus.gov/ency/patientinstructions/000584.htm"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "懷孕時每天建議攝取多少鐵？平常呢？",
+            "en": "How much iron a day is recommended in pregnancy, and normally?"
+          },
+          "a": {
+            "zh-Hant": "懷孕 27 毫克；19–50 歲女性平常 18 毫克。",
+            "en": "27 mg in pregnancy; 18 mg normally for women aged 19–50."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼懷孕時需要更多鐵？",
+            "en": "Why does pregnancy need more iron?"
+          },
+          "a": {
+            "zh-Hant": "血漿和紅血球的量大幅增加，胎兒和胎盤也需要鐵；鐵是製造運送氧氣的血紅素的原料。",
+            "en": "Plasma volume and red blood cell mass expand, and the fetus and placenta need iron; iron is what you make oxygen-carrying hemoglobin from."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼不是補越多鐵越好？",
+            "en": "Why isn't more iron always better?"
+          },
+          "a": {
+            "zh-Hant": "孕期上限是每天 45 毫克；對不缺鐵的人，常規補鐵的利弊還不確定，有些研究顯示「太少太多都不好」；高劑量也容易噁心、便秘。",
+            "en": "The pregnancy upper limit is 45 mg a day; for people who aren't low, the benefits and harms of routine iron are uncertain, with some studies showing risk at both ends; high doses also tend to cause nausea and constipation."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "吃鐵劑或含鐵維他命時，什麼幫助吸收、什麼妨礙？",
+            "en": "When taking iron, what helps absorption and what gets in the way?"
+          },
+          "a": {
+            "zh-Hant": "幫助：維生素 C（如柳橙汁）。妨礙：鈣片（錯開時間）、茶、咖啡、牛奶。",
+            "en": "Helps: vitamin C (such as orange juice). Gets in the way: calcium supplements (take at a different time), tea, coffee and milk."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "哪一個孕期最容易缺鐵？",
+            "en": "In which trimester is iron deficiency most common?"
+          },
+          "a": {
+            "zh-Hant": "孕晚期：美國資料中約 28%，孕早期只有約 7%。",
+            "en": "The third: about 28% in U.S. data, versus about 7% in the first."
+          }
+        }
+      ]
     }
   ]
 }

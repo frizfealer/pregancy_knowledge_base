@@ -2788,28 +2788,31 @@
         "en": "Your partner will be there, so why a doula? They do different jobs, and some New Yorkers can get one free"
       },
       "summary": {
-        "zh-Hant": "陪產員是受過訓練、全程陪你待產的人，不做醫療。研究中有人全程陪伴的產婦，剖腹產和負面的生產經驗都比較少，但證據等級低。紐約的 Medicaid 和市政府計畫可以免費提供；其他人先問保險和 HSA/FSA。",
-        "en": "A doula is a trained, non-medical person who stays with you through labor. In trials, women with continuous support had fewer cesareans and fewer bad birth experiences, though the evidence is rated low quality. New York Medicaid and a city program cover one at no cost; everyone else should ask their insurer and check HSA/FSA funds."
+        "zh-Hant": "陪產員提供非醫療的情緒及實際支持。研究顯示持續陪伴可能改善生產經驗及降低剖腹產風險，但效果因情境而異；符合資格者可使用紐約 Medicaid 或市府免費計畫。",
+        "en": "A doula offers nonmedical emotional and practical support. Continuous support may improve birth experiences and reduce cesarean risk, but effects vary by setting. Eligible New Yorkers can access Medicaid or city-funded services at no cost."
       },
       "tags": [
         "resources",
         "mind",
         "mid",
-        "w18",
         "learn"
       ],
       "sources": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6483123",
+        "https://www.cochrane.org/evidence/CD003766_continuous-support-women-during-childbirth",
         "https://my.clevelandclinic.org/health/articles/23075-doula",
         "https://betterhealth.vic.gov.au/health/servicesandsupport/doula",
         "https://www.nyc.gov/assets/doh/downloads/pdf/csi/doula-report-2026.pdf",
         "https://www.nyc.gov/site/doh/health/health-topics/citywide-doula-initiative.page",
         "https://www.nyc.gov/health/doula",
-        "https://healthweb-back.health.ny.gov/health_care/medicaid/program/doula/index",
-        "https://nysenate.gov/legislation/laws/PBH/2500-M",
-        "https://health.ny.gov/professionals/hospital_administrator/letters/2023/docs/dal_23-11.pdf",
+        "https://www.health.ny.gov/health_care/medicaid/program/doula/index",
+        "https://www.nysenate.gov/legislation/laws/PBH/2500-M",
+        "https://www.health.ny.gov/professionals/hospital_administrator/letters/2023/docs/dal_23-11.pdf#page=1",
         "https://www.nysenate.gov/legislation/bills/2025/A5140",
-        "https://www.uhc.com/news-articles/newsroom/doula-offering-news-release?stream=top"
+        "https://www.uhc.com/news-articles/newsroom/doula-offering-news-release?stream=top",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13574363/",
+        "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2847989",
+        "https://www.nysenate.gov/legislation/bills/2025/S6494",
+        "https://www.health.ny.gov/health_care/medicaid/program/doula/doula_standing_order.htm"
       ],
       "cards": [
         {
@@ -2828,8 +2831,8 @@
             "en": "If your partner will be there, why might a doula still help?"
           },
           "a": {
-            "zh-Hant": "伴侶通常沒有陪產經驗，自己當下也需要支持。有研究發現，陪產員在場帶著做時，產婦從伴侶得到的支持反而更多。",
-            "en": "Partners usually have little experience of labor and often need support themselves. One study found women got more support from their partners when a doula was there to guide them."
+            "zh-Hant": "伴侶自己也可能需要支持；陪產員可提供舒緩方法及情緒支持，協助伴侶參與，不取代親友。",
+            "en": "Partners may need support too; a doula can offer comfort and emotional support and help partners participate rather than replace them."
           }
         },
         {
@@ -2838,8 +2841,8 @@
             "en": "How much does continuous labor support change cesareans, and how solid is that?"
           },
           "a": {
-            "zh-Hant": "24 個試驗、15,347 人：每 1,000 人從 146 次降到 109 次（約少 25%）。證據等級低；在常規提供硬脊膜外麻醉的醫院，差距小得多，也可能沒有差別。",
-            "en": "Across 24 trials and 15,347 women: from 146 to 109 per 1,000 (about 25% lower). The evidence is rated low quality; where epidurals are routinely available, the gap was much smaller and could be zero."
+            "zh-Hant": "2017 年 Cochrane 回顧：24 個試驗、15,347 人，剖腹產相對風險 0.75（95% 信賴區間 0.64–0.88），證據確定性低。這是各類持續陪伴的結果，不是額外聘請陪產員的保證。",
+            "en": "The 2017 Cochrane review: 24 trials, 15,347 women, cesarean risk ratio 0.75 (95% CI 0.64–0.88), low certainty. This concerns continuous support of various types, not a guaranteed benefit of hiring an additional doula."
           }
         },
         {
@@ -2848,8 +2851,8 @@
             "en": "What are two ways to get a doula at no cost in New York?"
           },
           "a": {
-            "zh-Hant": "有 Medicaid：最多 8 次訪視加生產陪伴。或紐約市 Citywide Doula Initiative：要同時符合居住地等條件，且收入符合 Medicaid 資格，電話 844-653-6852。",
-            "en": "With Medicaid: up to 8 visits plus support at the birth. Or NYC's Citywide Doula Initiative, if you meet its neighborhood (or shelter, foster home or pregnant teen) rule and are income-eligible for Medicaid: 844-653-6852."
+            "zh-Hant": "紐約 Medicaid：每次懷孕最多 8 次訪視加生產陪伴，懷孕結束後 12 個月內仍可使用。或 NYC Citywide Doula Initiative：須符合 Medicaid 收入資格，且住在指定社區、收容所或寄養家庭，或為紐約市懷孕青少年；844-653-6852。",
+            "en": "New York Medicaid: up to 8 visits per pregnancy plus birth support, through 12 months after pregnancy ends. Or NYC Citywide Doula Initiative: Medicaid income eligibility plus a designated neighborhood, shelter or foster home, or pregnant teen in NYC; 844-653-6852."
           }
         },
         {
@@ -2858,8 +2861,8 @@
             "en": "Can a New York hospital refuse to let your doula in?"
           },
           "a": {
-            "zh-Hant": "州法規定不得拒絕你指定的陪產員，但緊急狀況或可能影響安全時例外。實務上檢傷區和手術室常進不去，要先問醫院。",
-            "en": "State law says it can't deny your designated doula, except in emergencies or when access could compromise safety. In practice, triage and the operating room are common sticking points, so ask ahead."
+            "zh-Hant": "州法保障分娩或產後住院時指定的陪產員，緊急狀況或安全受影響時例外。先詢問醫院檢傷區、手術室及陪伴人數政策。",
+            "en": "State law protects access to a designated doula during delivery or inpatient postpartum care, with emergency and safety exceptions. Ask about triage, operating room and support-person policies."
           }
         }
       ]

@@ -2778,6 +2778,91 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "slug": "doula-with-a-partner",
+      "file": "daily/2026-12-15-doula-with-a-partner.html",
+      "title": {
+        "zh-Hant": "伴侶會陪產，還需要陪產員（doula）嗎？兩者做的事不一樣，而且在紐約有人可以免費請到",
+        "en": "Your partner will be there, so why a doula? They do different jobs, and some New Yorkers can get one free"
+      },
+      "summary": {
+        "zh-Hant": "陪產員是受過訓練、全程陪你待產的人，不做醫療。研究中有人全程陪伴的產婦，剖腹產和負面的生產經驗都比較少，但證據等級低。紐約的 Medicaid 和市政府計畫可以免費提供；其他人先問保險和 HSA/FSA。",
+        "en": "A doula is a trained, non-medical person who stays with you through labor. In trials, women with continuous support had fewer cesareans and fewer bad birth experiences, though the evidence is rated low quality. New York Medicaid and a city program cover one at no cost; everyone else should ask their insurer and check HSA/FSA funds."
+      },
+      "tags": [
+        "resources",
+        "mind",
+        "mid",
+        "w18",
+        "learn"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6483123",
+        "https://my.clevelandclinic.org/health/articles/23075-doula",
+        "https://betterhealth.vic.gov.au/health/servicesandsupport/doula",
+        "https://www.nyc.gov/assets/doh/downloads/pdf/csi/doula-report-2026.pdf",
+        "https://www.nyc.gov/site/doh/health/health-topics/citywide-doula-initiative.page",
+        "https://www.nyc.gov/health/doula",
+        "https://healthweb-back.health.ny.gov/health_care/medicaid/program/doula/index",
+        "https://nysenate.gov/legislation/laws/PBH/2500-M",
+        "https://health.ny.gov/professionals/hospital_administrator/letters/2023/docs/dal_23-11.pdf",
+        "https://www.nysenate.gov/legislation/bills/2025/A5140",
+        "https://www.uhc.com/news-articles/newsroom/doula-offering-news-release?stream=top"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "陪產員（doula）能做、不能做什麼？",
+            "en": "What does a doula do, and not do?"
+          },
+          "a": {
+            "zh-Hant": "能做：情緒支持、呼吸和姿勢等舒緩方法、幫你和醫療團隊溝通。不能做：醫療建議、內診、聽胎心音、接生。",
+            "en": "Does: emotional support, comfort techniques such as breathing and positions, help communicating with your care team. Doesn't: give medical advice, do vaginal exams, listen to the baby's heartbeat or deliver the baby."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "伴侶已經會陪產，為什麼還可能需要陪產員？",
+            "en": "If your partner will be there, why might a doula still help?"
+          },
+          "a": {
+            "zh-Hant": "伴侶通常沒有陪產經驗，自己當下也需要支持。有研究發現，陪產員在場帶著做時，產婦從伴侶得到的支持反而更多。",
+            "en": "Partners usually have little experience of labor and often need support themselves. One study found women got more support from their partners when a doula was there to guide them."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "有人全程陪伴待產，剖腹產差多少？這個證據有多可靠？",
+            "en": "How much does continuous labor support change cesareans, and how solid is that?"
+          },
+          "a": {
+            "zh-Hant": "24 個試驗、15,347 人：每 1,000 人從 146 次降到 109 次（約少 25%）。證據等級低；在常規提供硬脊膜外麻醉的醫院，差距小得多，也可能沒有差別。",
+            "en": "Across 24 trials and 15,347 women: from 146 to 109 per 1,000 (about 25% lower). The evidence is rated low quality; where epidurals are routinely available, the gap was much smaller and could be zero."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "在紐約，哪兩條路可以不花錢請到陪產員？",
+            "en": "What are two ways to get a doula at no cost in New York?"
+          },
+          "a": {
+            "zh-Hant": "有 Medicaid：最多 8 次訪視加生產陪伴。或紐約市 Citywide Doula Initiative：要同時符合居住地等條件，且收入符合 Medicaid 資格，電話 844-653-6852。",
+            "en": "With Medicaid: up to 8 visits plus support at the birth. Or NYC's Citywide Doula Initiative, if you meet its neighborhood (or shelter, foster home or pregnant teen) rule and are income-eligible for Medicaid: 844-653-6852."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "紐約的醫院可以不讓你的陪產員進來嗎？",
+            "en": "Can a New York hospital refuse to let your doula in?"
+          },
+          "a": {
+            "zh-Hant": "州法規定不得拒絕你指定的陪產員，但緊急狀況或可能影響安全時例外。實務上檢傷區和手術室常進不去，要先問醫院。",
+            "en": "State law says it can't deny your designated doula, except in emergencies or when access could compromise safety. In practice, triage and the operating room are common sticking points, so ask ahead."
+          }
+        }
+      ]
     }
   ]
 }

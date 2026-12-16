@@ -2869,32 +2869,34 @@
       "slug": "low-lying-placenta",
       "file": "daily/2026-12-16-low-lying-placenta.html",
       "title": {
-        "zh-Hant": "超音波說胎盤太低，先別緊張：10 次懷孕有 9 次，胎盤到 32 週左右就會離開子宮頸口",
-        "en": "Told your placenta is low at the 20-week scan? In 9 out of 10 pregnancies it has moved clear by about 32 weeks"
+        "zh-Hant": "孕中期發現胎盤偏低？多數會在孕晚期改善，但要按時複查",
+        "en": "A low placenta at the mid-pregnancy scan? Most resolve, but follow-up matters"
       },
       "summary": {
-        "zh-Hant": "胎盤低，是指邊緣離子宮頸口不到 2 公分，或蓋住了它。子宮長大時，胎盤通常會跟著往上離開；本來就蓋住的，留在低處的機會比較高。你要做的是：問清楚「離多遠、有沒有蓋住」、排好孕晚期的複查，有出血就立刻聯絡醫師。",
-        "en": "A low placenta sits within 2 cm of the cervix or covers it. As the womb grows, the placenta is usually carried up and away; one that starts out covering the cervix is more likely to stay low. Your part: ask how far away it is and whether it covers the cervix, book the later scan, and call right away about any bleeding."
+        "zh-Hant": "低位胎盤是指胎盤邊緣離子宮頸內口不足 20 毫米且未覆蓋；部分或完全覆蓋稱為前置胎盤。多數孕中期發現的低位胎盤會改善，但須按時複查。已知胎盤偏低者若出血、宮縮或疼痛，立即聯絡產科；大量出血等急症打 911。",
+        "en": "A low-lying placenta is less than 20 mm from the internal cervical opening without covering it; partial or complete coverage is placenta previa. Most low placentas detected mid-pregnancy resolve, but follow-up matters. Contact obstetric triage promptly for bleeding, contractions or pain; call 911 for heavy bleeding or another emergency."
       },
       "tags": [
         "growth",
         "health",
         "mid",
-        "w18",
         "learn"
       ],
       "sources": [
         "https://www.nhs.uk/pregnancy/labour-and-birth/placenta-complications/",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC7702149",
-        "https://www.royalberkshire.nhs.uk/media/pikesx2l/low-placenta-at-20-week-scan.pdf",
+        "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/placenta-praevia-placenta-accreta-and-vasa-praevia/",
         "https://medlineplus.gov/ency/article/000900.htm",
         "https://www.cuh.nhs.uk/patient-information/placenta-praevia-low-lying-placenta/",
-        "https://radiopaedia.org/articles/placental-trophotropism",
-        "https://researchexperts.utmb.edu/en/publications/impact-of-pelvic-rest-recommendations-on-follow-up-and-resolution/",
-        "https://www.ncbi.nlm.nih.gov/books/NBK459355/",
-        "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormalities-of-pregnancy/placenta-previa",
+        "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70239",
+        "https://pubmed.ncbi.nlm.nih.gov/36928922/",
+        "https://publications.smfm.org/publications/215-society-for-maternal-fetal-medicine-consult-series-37/",
+        "https://publications.smfm.org/publications/579-society-for-maternal-fetal-medicine-consult-series-44/",
         "https://medlineplus.gov/ency/patientinstructions/000627.htm",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10282105"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10282105",
+        "https://publications.smfm.org/publications/326-society-for-maternal-fetal-medicine-consult-series-50/",
+        "https://pubmed.ncbi.nlm.nih.gov/43051544/",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK539818/?report=classic"
       ],
       "cards": [
         {
@@ -2903,8 +2905,8 @@
             "en": "What's the difference between a low-lying placenta and placenta previa?"
           },
           "a": {
-            "zh-Hant": "低位：邊緣離子宮頸口不到 2 公分，但沒蓋住。前置胎盤：蓋住子宮頸口。",
-            "en": "Low-lying: the edge is within 2 cm of the cervix but doesn't cover it. Previa: it covers the cervix."
+            "zh-Hant": "低位：未覆蓋子宮頸內口且距離不足 20 毫米；前置胎盤：部分或完全覆蓋內口。",
+            "en": "Low-lying: less than 20 mm from the internal opening without covering it. Previa: partial or complete coverage."
           }
         },
         {
@@ -2913,8 +2915,8 @@
             "en": "The placenta is attached to the womb, so why does it seem to move up?"
           },
           "a": {
-            "zh-Hant": "子宮長大時，胎盤附著的那一段子宮壁通常會往上伸展，把胎盤帶離子宮頸。",
-            "en": "As the womb grows, the part of the wall it's attached to usually stretches upward, carrying the placenta away from the cervix."
+            "zh-Hant": "子宮擴張改變胎盤與子宮頸內口的相對位置；胎盤邊緣的生長及萎縮也可能參與。",
+            "en": "Uterine expansion changes the relative position; placental margin growth and regression may also contribute."
           }
         },
         {
@@ -2933,8 +2935,8 @@
             "en": "If most move on their own, why rescan later?"
           },
           "a": {
-            "zh-Hant": "因為少數沒移開的，子宮頸打開時胎盤會剝離、造成出血；蓋住時寶寶也無法經陰道出生，要提前安排剖腹產。",
-            "en": "Because in the few that stay, the placenta can separate and bleed as the cervix opens; if it covers the cervix, the baby can't be born vaginally and a cesarean has to be planned."
+            "zh-Hant": "持續前置胎盤可能造成嚴重出血；覆蓋內口時通常需要剖腹產，複查也可協助評估其他風險。",
+            "en": "Persistent previa can cause severe bleeding and generally requires cesarean when covering the opening. Follow-up also helps assess other risks."
           }
         },
         {
@@ -2943,8 +2945,8 @@
             "en": "Your placenta is low and you bleed, but it doesn't hurt. Can you wait and see?"
           },
           "a": {
-            "zh-Hant": "不行，立刻聯絡醫師；前置胎盤的出血常常不痛。出血量大就去急診或打 911。",
-            "en": "No. Call your provider right away; bleeding from previa is often painless. If it's heavy, go to the ER or call 911."
+            "zh-Hant": "不行，立即聯絡產科或分娩醫院。大量出血、昏厥或其他急症立即打 911。",
+            "en": "No. Contact obstetric triage or the birth hospital immediately. Call 911 for heavy bleeding, fainting or another emergency."
           }
         }
       ]

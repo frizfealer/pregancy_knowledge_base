@@ -2948,6 +2948,83 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "split-baby-work-before-birth",
+      "file": "daily/2026-12-17-split-baby-work-before-birth.html",
+      "title": {
+        "zh-Hant": "產前家事各做一半，寶寶 9 個月大時，媽媽每週多做約 12 小時：分工最好現在就談",
+        "en": "They split the housework evenly. Nine months after the baby, she did about 12 more hours a week. Talk about it now"
+      },
+      "summary": {
+        "zh-Hant": "這是美國一項研究裡，家事加上照顧寶寶的時間差距。另有研究發現，媽媽照顧寶寶的份量比產前預期的多時，對感情的滿意度較低。現在就把「誰想、誰做」一件件講清楚，產後再定期調整。",
+        "en": "That gap, in housework plus child care, comes from one U.S. study. Another found that mothers who did more baby care than they expected were less satisfied with the relationship. Go through who plans and who does each job now, then adjust after the birth."
+      },
+      "tags": [
+        "mind",
+        "mid",
+        "w18",
+        "learn"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4584401",
+        "https://www.nhs.uk/conditions/baby/support-and-services/relationships-after-having-a-baby/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9350520",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8660929",
+        "https://pure.psu.edu/en/publications/division-of-baby-care-in-heterosexual-and-lesbian-parents-expecta/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2834188",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11761833/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5365149",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351206",
+        "https://www.health.nsw.gov.au:443/kidsfamilies/MCFhealth/Documents/having-a-baby/hab-relationship-in-pregnancy.pdf",
+        "https://www.hse.ie/babies-children/parenting-advice/health-mental-wellbeing/looking-after-your-relationship/",
+        "https://healthychildren.org/English/ages-stages/baby/Pages/A-Special-Message-to-Fathers.aspx",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922533",
+        "https://www.nyc.gov/site/doh/health/health-topics/pregnancy-during-healthy-pregnancy-domestic-violence.page"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "產後分工的問題，為什麼不只是「誰做得多」？",
+            "en": "Why isn't the problem after birth simply who does more?"
+          },
+          "a": {
+            "zh-Hant": "因為和期待的落差也有關係：研究中，媽媽照顧寶寶的份量比產前預期的多時，對感情的滿意度較低。",
+            "en": "Because the gap from what you expected matters too: in one study, mothers who did more baby care than they expected were less satisfied with the relationship."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "分工時，為什麼要把「想」和「做」分開談？",
+            "en": "Why talk about planning and doing separately?"
+          },
+          "a": {
+            "zh-Hant": "因為「想」（注意到、決定、交代）很容易漏算。一項調查裡，322 位媽媽自己估計，這部分約 73% 由她們負責，動手的部分約 64%。",
+            "en": "Because planning (noticing, deciding, delegating) is easy to leave out. In a study of 322 mothers, they estimated doing about 73% of the planning and about 64% of the hands-on work."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "寶寶喝母乳，伴侶夜裡還能分擔什麼？",
+            "en": "If the baby is breastfed, what can a partner do at night?"
+          },
+          "a": {
+            "zh-Hant": "換尿布、搖抱和安撫；用奶瓶餵的時候，也可以輪班餵。",
+            "en": "Diaper changes, rocking and calming, and taking a feeding shift whenever the baby is bottle-fed."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "產前談好分工，就保證產後沒問題嗎？",
+            "en": "Does agreeing on the split before birth guarantee things go well?"
+          },
+          "a": {
+            "zh-Hant": "不保證。一項 399 對伴侶的課程試驗改善了溝通，卻沒有改善對分工的滿意度，所以產後還要定期重談。",
+            "en": "No. A class tested with 399 couples improved communication but not satisfaction with the split, so keep revisiting it after the birth."
+          }
+        }
+      ]
     }
   ]
 }

@@ -3035,14 +3035,13 @@
         "en": "A choking baby doesn't get the Heimlich: take a class in infant CPR before the birth"
       },
       "summary": {
-        "zh-Hant": "一歲以下嬰兒噎到，要拍背 5 下、壓胸 5 下輪流做；嬰兒的心跳停止多半是先不能呼吸，所以 CPR 要加人工呼吸。紐約消防局的免費課只教只壓胸的 CPR、沒提到嬰兒，要另外找有教嬰兒的課，並且上完再練。",
-        "en": "For a choking baby under 1, alternate 5 back blows and 5 chest thrusts. A baby's heart usually stops after their breathing does, so infant CPR includes rescue breaths. The FDNY's free class teaches Hands-Only CPR and doesn't cover infants, so find a class that does, and practice again afterward."
+        "zh-Hant": "未滿一歲嬰兒嚴重噎到時立即求救，交替拍背 5 下與單手掌根胸部推擠 5 下；失去反應立即開始 CPR。嬰兒 CPR 優先包含人工呼吸。找有嬰兒急救實作、採用最新指引的課程。",
+        "en": "For severe choking under age 1, call for help promptly and alternate 5 back blows with 5 chest thrusts using the heel of one hand; start CPR if unresponsive. Infant CPR ideally includes breaths. Choose hands-on training using current guidelines."
       },
       "tags": [
         "resources",
         "education",
         "mid",
-        "w18",
         "curated"
       ],
       "sources": [
@@ -3054,9 +3053,10 @@
         "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-resuscitate-a-child/",
         "https://www.nyc.gov/site/doh/health/health-topics/cpr.page",
         "https://www.nyc.gov/site/fdny/education/cpr/be-911-cpr-program.page",
-        "https://www.92ny.org/class/baby-toddler-cpr",
+        "https://www.92ny.org/class/pediatric-cpr-aed-first-aid",
         "https://researchexperts.utmb.edu/en/publications/retention-and-use-of-cardiopulmonary-resuscitation-skills-in-pare/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2666859/"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2666859/",
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"
       ],
       "cards": [
         {
@@ -3065,8 +3065,8 @@
             "en": "A baby under 1 is choking and can't cough or cry. What do you do?"
           },
           "a": {
-            "zh-Hant": "讓寶寶趴在前臂上、頭低於身體，拍背 5 下；再翻過來壓胸 5 下，輪流重複。不用壓肚子的哈姆立克法。",
-            "en": "Face down on your forearm with the head low, 5 back blows; then face up, 5 chest thrusts; keep alternating. No abdominal thrusts."
+            "zh-Hant": "立即打 911，交替拍背 5 下與單手掌根胸部推擠 5 下，直到異物排出或失去反應；失去反應立即 CPR。不可腹部推擠。",
+            "en": "Call 911 promptly. Alternate 5 back blows with 5 chest thrusts using the heel of one hand until cleared or unresponsive; start CPR if unresponsive. No abdominal thrusts."
           }
         },
         {
@@ -3075,8 +3075,8 @@
             "en": "Adults can get hands-only CPR. Why does infant CPR include breaths?"
           },
           "a": {
-            "zh-Hant": "因為嬰兒的心臟通常是健康的，心跳停止多半是因為先不能呼吸。",
-            "en": "Because babies usually have healthy hearts; their heart often stops because they can't breathe."
+            "zh-Hant": "呼吸問題是嬰幼兒心跳停止的主要原因；優先胸外按壓加人工呼吸，若做不到吹氣仍應立即按壓。",
+            "en": "Respiratory problems are a major cause of pediatric cardiac arrest. Prefer compressions with breaths; if unable to give breaths, still start compressions."
           }
         },
         {
@@ -3085,8 +3085,8 @@
             "en": "Is the FDNY's free 30-minute CPR class enough for caring for a baby?"
           },
           "a": {
-            "zh-Hant": "不夠。它教的是只壓胸的 CPR，沒有提到嬰兒；要另外上有教嬰兒 CPR 和噎到處理的課。",
-            "en": "No. It teaches Hands-Only CPR and doesn't cover infants; take a class that teaches infant CPR and choking."
+            "zh-Hant": "不夠。公開課綱只列只壓胸 CPR 與 AED，應另找包含嬰兒人工呼吸與噎到處置的實作課。",
+            "en": "No. The public syllabus lists hands-only CPR and AED use; find hands-on infant rescue-breath and choking training."
           }
         },
         {

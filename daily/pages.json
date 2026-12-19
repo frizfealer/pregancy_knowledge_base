@@ -3100,6 +3100,75 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "heartburn-antacid-iron",
+      "file": "daily/2026-12-19-heartburn-antacid-iron.html",
+      "title": {
+        "zh-Hant": "孕期胃灼熱越到後期越常見：制酸劑別跟鐵劑一起吞，晚餐離睡覺留 3 小時",
+        "en": "Pregnancy heartburn gets more common as you go: keep antacids 2 hours from your iron pill, and dinner 3 hours from bed"
+      },
+      "summary": {
+        "zh-Hant": "有些研究中，孕婦有胃灼熱的比例從孕早期 22% 升到孕晚期 60–72%，原因是黃體素讓胃口的括約肌放鬆、子宮往上擠。先少量多餐、睡前 3 小時不吃、墊高頭肩；用制酸劑要先告訴藥師你懷孕，並跟鐵劑、葉酸隔開 2 小時。肋骨下方痛加上頭痛或視力模糊，可能是子癇前症，要立刻就醫。",
+        "en": "In some studies, heartburn rises from 22% of pregnant women in the first trimester to 60–72% in the third, because progesterone relaxes the valve at the top of the stomach and the womb pushes up. Start with small meals, nothing in the 3 hours before bed and your head and shoulders raised; if you use an antacid, tell the pharmacist you're pregnant and keep it 2 hours from iron or folic acid. Pain under the ribs with a headache or blurred vision could be pre-eclampsia: get help right away."
+      },
+      "tags": [
+        "health",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/indigestion-and-heartburn/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562453",
+        "https://my.clevelandclinic.org/health/articles/heartburn-during-pregnancy",
+        "https://hopkinsmedicine.org/health/conditions-and-diseases/staying-healthy-during-pregnancy/pregnancy-and-heartburn",
+        "https://healthcare.utah.edu/healthfeed/2026/08/pregnancy-heartburn-why-it-happens-and-why-it-has-nothing-do-your-babys-hair",
+        "https://www.nhs.uk/conditions/pre-eclampsia/symptoms"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "制酸劑和鐵劑、葉酸要隔多久吃？為什麼？",
+            "en": "How far apart should an antacid and iron or folic acid be? Why?"
+          },
+          "a": {
+            "zh-Hant": "至少 2 小時，因為制酸劑會讓鐵和葉酸吸收不進去。",
+            "en": "At least 2 hours, because antacids can stop iron and folic acid from being absorbed."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼懷孕容易胃灼熱？",
+            "en": "Why does pregnancy cause heartburn?"
+          },
+          "a": {
+            "zh-Hant": "黃體素讓食道和胃之間的括約肌放鬆、胃變慢；子宮變大也會往上擠到胃。",
+            "en": "Progesterone relaxes the sphincter between the esophagus and stomach and slows the stomach; the growing womb also pushes up on the stomach."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "胸口灼熱跟「肋骨下方痛加上頭痛、視力模糊」，差在哪？",
+            "en": "Chest burning versus pain under the ribs with a headache or blurred vision: what's the difference?"
+          },
+          "a": {
+            "zh-Hant": "只有胸口灼熱，多半是胃灼熱；後者可能是子癇前症，要立刻聯絡醫師。",
+            "en": "Chest burning alone is likely heartburn; the second could be pre-eclampsia, so contact your doctor right away."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "一項 156 位孕婦的試驗中，制酸劑跟安慰劑比，緩解的比例各是多少？",
+            "en": "In a trial of 156 pregnant women, what share got relief with an antacid versus a placebo?"
+          },
+          "a": {
+            "zh-Hant": "93% 比 66%。有效，但這方面的證據品質被評為「低」。",
+            "en": "93% versus 66%. They help, though the evidence is rated low quality."
+          }
+        }
+      ]
     }
   ]
 }

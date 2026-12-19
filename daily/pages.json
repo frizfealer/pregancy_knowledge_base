@@ -3110,22 +3110,26 @@
         "en": "Pregnancy heartburn gets more common as you go: keep antacids 2 hours from your iron pill, and dinner 3 hours from bed"
       },
       "summary": {
-        "zh-Hant": "有些研究中，孕婦有胃灼熱的比例從孕早期 22% 升到孕晚期 60–72%，原因是黃體素讓胃口的括約肌放鬆、子宮往上擠。先少量多餐、睡前 3 小時不吃、墊高頭肩；用制酸劑要先告訴藥師你懷孕，並跟鐵劑、葉酸隔開 2 小時。肋骨下方痛加上頭痛或視力模糊，可能是子癇前症，要立刻就醫。",
-        "en": "In some studies, heartburn rises from 22% of pregnant women in the first trimester to 60–72% in the third, because progesterone relaxes the valve at the top of the stomach and the womb pushes up. Start with small meals, nothing in the 3 hours before bed and your head and shoulders raised; if you use an antacid, tell the pharmacist you're pregnant and keep it 2 hours from iron or folic acid. Pain under the ribs with a headache or blurred vision could be pre-eclampsia: get help right away."
+        "zh-Hant": "孕期胃食道逆流相關症狀很常見，2025 年全球統合分析估計孕早、中、晚期分別約 26%、33%、56%。可先少量多餐、睡前約 3 小時避免進食及墊高頭肩；制酸劑須確認孕期適用，並與鐵劑、葉酸至少相隔 2 小時。若肋骨下方痛、用藥仍不改善的胃灼熱或新胸痛等警訊出現，不必等其他症狀，應立即就醫。",
+        "en": "GERD symptoms are common in pregnancy: a 2025 global meta-analysis estimated prevalence of about 26%, 33% and 56% by trimester. Try smaller meals, avoiding food for about 3 hours before bed and raising the head and shoulders. Check that antacids are suitable in pregnancy and separate them from iron or folic acid by at least 2 hours. Seek immediate medical evaluation for warning signs such as pain beneath the ribs, heartburn not relieved by medicine or new chest pain; do not wait for other symptoms."
       },
       "tags": [
         "health",
         "mid",
-        "w19",
         "learn"
       ],
       "sources": [
-        "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/indigestion-and-heartburn/",
+        "https://www.nhs.uk/pregnancy/common-symptoms/indigestion-and-heartburn/",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4562453",
-        "https://my.clevelandclinic.org/health/articles/heartburn-during-pregnancy",
-        "https://hopkinsmedicine.org/health/conditions-and-diseases/staying-healthy-during-pregnancy/pregnancy-and-heartburn",
+        "https://my.clevelandclinic.org/health/diseases/12011-heartburn-during-pregnancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9439837/",
         "https://healthcare.utah.edu/healthfeed/2026/08/pregnancy-heartburn-why-it-happens-and-why-it-has-nothing-do-your-babys-hair",
-        "https://www.nhs.uk/conditions/pre-eclampsia/symptoms"
+        "https://www.nhs.uk/conditions/pre-eclampsia/",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/",
+        "https://link.springer.com/article/10.1186/s12884-025-08569-x",
+        "https://medlineplus.gov/ency/article/007478.htm",
+        "https://medlineplus.gov/ency/article/003133.htm",
+        "https://medlineplus.gov/ency/article/000898.htm"
       ],
       "cards": [
         {
@@ -3134,8 +3138,8 @@
             "en": "How far apart should an antacid and iron or folic acid be? Why?"
           },
           "a": {
-            "zh-Hant": "至少 2 小時，因為制酸劑會讓鐵和葉酸吸收不進去。",
-            "en": "At least 2 hours, because antacids can stop iron and folic acid from being absorbed."
+            "zh-Hant": "至少 2 小時，以減少對鐵和葉酸吸收的干擾；其他藥物的間隔問藥師。",
+            "en": "At least 2 hours to reduce interference with iron and folic acid absorption; check other drug intervals with a pharmacist."
           }
         },
         {
@@ -3144,18 +3148,18 @@
             "en": "Why does pregnancy cause heartburn?"
           },
           "a": {
-            "zh-Hant": "黃體素讓食道和胃之間的括約肌放鬆、胃變慢；子宮變大也會往上擠到胃。",
-            "en": "Progesterone relaxes the sphincter between the esophagus and stomach and slows the stomach; the growing womb also pushes up on the stomach."
+            "zh-Hant": "孕期荷爾蒙變化會使下食道括約肌放鬆，子宮變大也可能增加胃部壓力。",
+            "en": "Hormonal changes can relax the lower esophageal sphincter, and the growing uterus may increase pressure on the stomach."
           }
         },
         {
           "q": {
-            "zh-Hant": "胸口灼熱跟「肋骨下方痛加上頭痛、視力模糊」，差在哪？",
-            "en": "Chest burning versus pain under the ribs with a headache or blurred vision: what's the difference?"
+            "zh-Hant": "孕期出現肋骨下方痛、用藥仍不改善的胃灼熱或新胸痛，要等其他症狀嗎？",
+            "en": "Should you wait for other symptoms if you have pain under the ribs, heartburn not relieved by medicine, or new chest pain in pregnancy?"
           },
           "a": {
-            "zh-Hant": "只有胸口灼熱，多半是胃灼熱；後者可能是子癇前症，要立刻聯絡醫師。",
-            "en": "Chest burning alone is likely heartburn; the second could be pre-eclampsia, so contact your doctor right away."
+            "zh-Hant": "不必等。立即接受醫療評估；嚴重胸痛、呼吸困難或昏厥等急症撥打 911。",
+            "en": "No. Seek immediate medical evaluation; call 911 for emergencies such as severe chest pain, trouble breathing or fainting."
           }
         },
         {
@@ -3164,8 +3168,8 @@
             "en": "In a trial of 156 pregnant women, what share got relief with an antacid versus a placebo?"
           },
           "a": {
-            "zh-Hant": "93% 比 66%。有效，但這方面的證據品質被評為「低」。",
-            "en": "93% versus 66%. They help, though the evidence is rated low quality."
+            "zh-Hant": "93% 比 66%，差約 27 個百分點。證據確定性低，不能代表所有制酸劑。",
+            "en": "93% versus 66%, about 27 percentage points difference. Evidence certainty is low and does not generalize to all antacids."
           }
         }
       ]

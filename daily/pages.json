@@ -3169,6 +3169,78 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "vitamin-k-shot-at-birth",
+      "file": "daily/2026-12-20-vitamin-k-shot-at-birth.html",
+      "title": {
+        "zh-Hant": "出生 6 小時內那一針維生素 K：沒打的寶寶，嚴重出血的機率高 81 倍",
+        "en": "The vitamin K shot in the first 6 hours: babies who skip it are 81 times more likely to have severe bleeding"
+      },
+      "summary": {
+        "zh-Hant": "新生兒天生缺維生素 K，可能在出生後半年內突然出血，晚發型約一半出血到腦部，而且多半沒有警訊。出生後在大腿打一針 1 毫克就能預防；可以先肌膚接觸、餵奶，6 小時內再打。口服在美國效果較差也未獲核准，媽媽自己補也不夠。",
+        "en": "Newborns are born short of vitamin K and can bleed suddenly in their first 6 months; about half of late cases bleed into the brain, usually without warning. One 1 mg shot in the thigh prevents it, and it can wait until after skin-to-skin and a first feed, within 6 hours. Oral drops work less well and aren't approved in the U.S., and a mother's supplements aren't enough."
+      },
+      "tags": [
+        "education",
+        "health",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://www.cdc.gov/vitamin-k-deficiency/about/index.html",
+        "https://www.cdc.gov/vitamin-k-deficiency/faq/index.html",
+        "https://www.cdc.gov/vitamin-k-deficiency/hcp/fact-sheet",
+        "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Where-We-Stand-Administration-of-Vitamin-K.aspx",
+        "https://healthweb-back.health.ny.gov/community/infants_children/vitamin_k/",
+        "https://www.nih.gov/news-events/nih-research-matters/protective-vitamin-shots-newborns-decline",
+        "https://guysandstthomas.nhs.uk/health-information/vitamin-k-and-your-newborn-baby",
+        "https://www.cdc.gov/vitamin-k-deficiency/fact-sheet/index.html"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "新生兒為什麼天生缺維生素 K？",
+            "en": "Why are newborns short of vitamin K?"
+          },
+          "a": {
+            "zh-Hant": "它很難穿過胎盤、腸道還沒有會製造它的細菌、母乳裡含量也低。",
+            "en": "Little crosses the placenta, the gut doesn't yet have the bacteria that make it, and breast milk is low in it."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "全母乳的媽媽自己補維生素 K，寶寶還要打針嗎？",
+            "en": "If a breastfeeding mother takes vitamin K, does the baby still need the shot?"
+          },
+          "a": {
+            "zh-Hant": "要。補充劑只能讓母乳的含量稍微增加，不足以保護寶寶。",
+            "en": "Yes. Supplements raise breast milk levels only slightly, not enough to protect the baby."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "美國為什麼用打針而不是口服？",
+            "en": "Why does the U.S. use a shot rather than oral drops?"
+          },
+          "a": {
+            "zh-Hant": "新生兒吸收口服的效果差，口服劑型也沒有核准用於新生兒；打針的維生素 K 會在 2–3 個月內慢慢釋放，一針就夠。",
+            "en": "Newborns absorb the oral form poorly and it isn't approved for newborns; the injected vitamin K is released slowly over 2–3 months, so one shot is enough."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "沒打這一針，嚴重出血的機率高幾倍？晚發型最危險的地方是？",
+            "en": "How much more likely is severe bleeding without the shot, and what makes late VKDB so dangerous?"
+          },
+          "a": {
+            "zh-Hant": "81 倍。晚發型約一半會腦出血，而且多半沒有事先的警訊。",
+            "en": "81 times. About half of late cases bleed into the brain, usually with no warning signs."
+          }
+        }
+      ]
     }
   ]
 }

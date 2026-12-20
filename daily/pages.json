@@ -3175,18 +3175,17 @@
       "slug": "vitamin-k-shot-at-birth",
       "file": "daily/2026-12-20-vitamin-k-shot-at-birth.html",
       "title": {
-        "zh-Hant": "出生 6 小時內那一針維生素 K：沒打的寶寶，嚴重出血的機率高 81 倍",
-        "en": "The vitamin K shot in the first 6 hours: babies who skip it are 81 times more likely to have severe bleeding"
+        "zh-Hant": "出生 6 小時內的維生素 K 注射：未注射者的晚發型缺乏性出血風險約高 81 倍",
+        "en": "Vitamin K within 6 hours of birth: late deficiency bleeding risk is about 81 times as high without the shot"
       },
       "summary": {
-        "zh-Hant": "新生兒天生缺維生素 K，可能在出生後半年內突然出血，晚發型約一半出血到腦部，而且多半沒有警訊。出生後在大腿打一針 1 毫克就能預防；可以先肌膚接觸、餵奶，6 小時內再打。口服在美國效果較差也未獲核准，媽媽自己補也不夠。",
-        "en": "Newborns are born short of vitamin K and can bleed suddenly in their first 6 months; about half of late cases bleed into the brain, usually without warning. One 1 mg shot in the thigh prevents it, and it can wait until after skin-to-skin and a first feed, within 6 hours. Oral drops work less well and aren't approved in the U.S., and a mother's supplements aren't enough."
+        "zh-Hant": "新生兒維生素 K 儲存量低，出生後半年內可能發生缺乏性出血；晚發型約 30–60% 有腦內出血。出生後 6 小時內一次肌肉注射可大幅降低風險，劑量依出生體重與臨床情況而定。口服保護力較低，媽媽補充也不能取代注射。",
+        "en": "Newborns have low vitamin K stores and can develop deficiency bleeding in the first 6 months; 30–60% of late cases involve brain bleeding. A single intramuscular dose within 6 hours greatly lowers risk; dosing depends on birth weight and clinical circumstances. Oral vitamin K is less protective, and maternal supplements cannot replace the shot."
       },
       "tags": [
         "education",
         "health",
         "mid",
-        "w19",
         "learn"
       ],
       "sources": [
@@ -3196,8 +3195,11 @@
         "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Where-We-Stand-Administration-of-Vitamin-K.aspx",
         "https://healthweb-back.health.ny.gov/community/infants_children/vitamin_k/",
         "https://www.nih.gov/news-events/nih-research-matters/protective-vitamin-shots-newborns-decline",
-        "https://guysandstthomas.nhs.uk/health-information/vitamin-k-and-your-newborn-baby",
-        "https://www.cdc.gov/vitamin-k-deficiency/fact-sheet/index.html"
+        "https://www.healthychildren.org/English/news/Pages/Newborns-Need-Vitamin-K-Shortly-After-Birth-to-Prevent-Bleeding-Disease.aspx?form=XCXCUUZZ",
+        "https://www.cdc.gov/vitamin-k-deficiency/fact-sheet/index.html",
+        "https://www.healthychildren.org/english/health-issues/injuries-emergencies/pages/when-to-call-emergency-medical-services-ems.aspx",
+        "https://www.law.cornell.edu/regulations/new-york/10-NYCRR-12.3",
+        "https://jamanetwork.com/journals/jama/fullarticle/2842444"
       ],
       "cards": [
         {
@@ -3232,12 +3234,12 @@
         },
         {
           "q": {
-            "zh-Hant": "沒打這一針，嚴重出血的機率高幾倍？晚發型最危險的地方是？",
-            "en": "How much more likely is severe bleeding without the shot, and what makes late VKDB so dangerous?"
+            "zh-Hant": "沒打這一針，晚發型 VKDB 的風險約是已注射者的幾倍？最危險的地方是？",
+            "en": "How much higher is the risk of late VKDB without the shot, and what makes it dangerous?"
           },
           "a": {
-            "zh-Hant": "81 倍。晚發型約一半會腦出血，而且多半沒有事先的警訊。",
-            "en": "81 times. About half of late cases bleed into the brain, usually with no warning signs."
+            "zh-Hant": "約 81 倍（相對風險）。晚發型約 30–60% 有腦內出血，而且多半沒有事先的警訊。",
+            "en": "About 81 times the risk (relative risk). Brain bleeding occurs in 30–60% of late cases, often without warning."
           }
         }
       ]

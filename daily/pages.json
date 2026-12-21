@@ -3241,6 +3241,95 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "cord-blood-banking",
+      "file": "daily/2026-12-21-cord-blood-banking.html",
+      "title": {
+        "zh-Hant": "私人臍帶血庫常要先付 1,500–4,000 美元，但估計每幾千份才有 1 份真的用上",
+        "en": "Private cord blood banks often charge $1,500–$4,000 up front, but an estimated 1 in several thousand stored units gets used"
+      },
+      "summary": {
+        "zh-Hant": "孩子自己的臍帶血，多半治不了自己的白血病或遺傳病，所以美國兒科學會建議優先捐公共庫；家裡已有人得了能用臍帶血治療的病，才有明確理由自己存。想捐要在孕 28–34 週聯絡，臍帶也別等超過 60 秒才夾。",
+        "en": "A child's own cord blood usually can't treat their own leukemia or inherited disease, so the American Academy of Pediatrics prefers public donation; storing it makes clear sense when a relative already has a disease it can treat. To donate, contact a bank at weeks 28–34, and don't delay clamping past 60 seconds."
+      },
+      "tags": [
+        "resources",
+        "education",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6091883",
+        "https://healthychildren.org/English/ages-stages/prenatal/decisions-to-make/Pages/Should-We-Store-Our-Newborns-Cord-Blood.aspx",
+        "https://www.nmdp.org/get-involved/join-the-registry/donate-cord-blood/cord-blood-donation-process",
+        "https://bloodstemcell.hrsa.gov/donor-information/donate-cord-blood/options-umbilical-cord-blood-banking-donation/donating-umbilical-cord-blood-public-bank",
+        "https://www.fda.gov/BiologicsBloodVaccines/ResourcesforYou/Consumers/ucm236044.htm",
+        "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes",
+        "https://www.cochrane.org/CD004074/PREG_effect-timing-umbilical-cord-clamping-term-infants",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544813",
+        "https://pubmed.ncbi.nlm.nih.gov/29574750/",
+        "https://parentsguidecordblood.org/en/public-banking",
+        "https://healthweb-back.health.ny.gov/professionals/patients/donation/umbilical_cord_blood/frequently_asked_questions.htm",
+        "https://parentsguidecordblood.org/en/faqs/what-deadline-register-cord-blood-donation-and-why-there-deadline",
+        "https://www.health.ny.gov/professionals/patients/donation/umbilical_cord_blood/licensed_banks.htm",
+        "https://www.columbiadoctors.org/file/132109/download?token=XZ-bP5Fd",
+        "https://healthychildren.org/English/news/Pages/AAP-Encourages-Use-of-Public-Cord-Blood-Banks.aspx"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "孩子得了白血病，為什麼通常不能用自己存的臍帶血？",
+            "en": "Why can't a child with leukemia usually use their own stored cord blood?"
+          },
+          "a": {
+            "zh-Hant": "因為那份臍帶血裡已經有癌前細胞。",
+            "en": "Because that cord blood already contains premalignant cells."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "公共庫和私人庫的臍帶血，哪一種比較常用於治療？差多少？",
+            "en": "Which is used more often for treatment, publicly or privately banked cord blood? By how much?"
+          },
+          "a": {
+            "zh-Hant": "公共庫，送出供臨床使用的份數是私人庫的 30 倍。私人庫存的，估計幾千份才用上 1 份。",
+            "en": "Public: 30 times as many units have been released for clinical use. An estimated 1 in several thousand privately stored units is used."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "什麼情況下，替家人存臍帶血才有明確理由？",
+            "en": "When is there a clear reason to store cord blood for family?"
+          },
+          "a": {
+            "zh-Hant": "家裡已有人得了能用臍帶血治療的病，例如配對相符的哥哥姊姊。這叫指定捐贈。",
+            "en": "When a relative, such as a matching older sibling, already has a disease cord blood can treat. This is called directed donation."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "想捐臍帶血，臍帶最晚等幾秒夾？為什麼？",
+            "en": "If you want to donate, how long can clamping wait, and why?"
+          },
+          "a": {
+            "zh-Hant": "60 秒以內。再久，更多血已經流回寶寶身上，袋子裡的量和細胞數就不夠。",
+            "en": "Up to 60 seconds. Beyond that, more blood has gone back to the baby and the unit has too little volume and too few cells."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "想捐給公共庫，什麼時候要聯絡？",
+            "en": "When should you contact a public bank to donate?"
+          },
+          "a": {
+            "zh-Hant": "孕 28–34 週之間。",
+            "en": "Between weeks 28 and 34 of pregnancy."
+          }
+        }
+      ]
     }
   ]
 }

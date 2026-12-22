@@ -3336,80 +3336,85 @@
       "slug": "meconium-first-poop",
       "file": "daily/2026-12-22-meconium-first-poop.html",
       "title": {
-        "zh-Hant": "寶寶這幾週學會吞羊水，第一次便便就在肚子裡慢慢囤：出生 24 小時還沒排，要請醫護看看",
-        "en": "Your baby can now swallow amniotic fluid, and that's where the first poop comes from: none within 24 hours of birth means a check"
+        "zh-Hant": "寶寶的第一次便便在出生前就已形成：出生 24 小時還沒排，要請醫護看看",
+        "en": "Meconium forms before birth: tell the care team if your baby has not passed stool by 24 hours"
       },
       "summary": {
-        "zh-Hant": "胎便由吞下的羊水、脫落細胞和胎毛組成，出生前就在腸子裡形成。破水時羊水有顏色或臭味要立刻告訴醫護，因為約 5% 的寶寶會吸入胎便；出生後 99% 的健康足月寶寶在 24 小時內排出第一次便便。",
-        "en": "Meconium forms in the gut before birth from swallowed amniotic fluid, shed cells and fine hair. Report coloured or smelly waters right away, since about 5% of babies born through meconium-stained fluid breathe it in; 99% of healthy term babies pass their first stool within 24 hours."
+        "zh-Hant": "胎便由水、脫落細胞、胎毛與消化道分泌物等組成。疑似破水時，不論羊水顏色都要立即聯絡產科。羊水有胎便的寶寶中，約 5% 發生胎便吸入症候群；大多數足月寶寶在出生 24 小時內排出第一次便便。",
+        "en": "Meconium contains water, shed cells, fine hair and digestive secretions. If you think your waters have broken, contact your maternity team immediately regardless of color. About 5% of babies born through meconium-stained fluid develop meconium aspiration syndrome; most term newborns pass their first stool within 24 hours."
       },
       "tags": [
         "growth",
         "education",
         "mid",
-        "w19",
         "learn"
       ],
       "sources": [
         "https://medlineplus.gov/ency/article/002398.htm",
         "https://my.clevelandclinic.org/health/body/24102-meconium",
         "https://www.aboutkidshealth.ca/meconium-and-meconium-related-conditions",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10291742",
+        "https://www.em-consulte.com/article/1588546/meconium-stained-amniotic-fluid",
         "https://medlineplus.gov/ency/article/001596.htm",
-        "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/",
-        "https://healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Babys-First-Bowel-Movements.aspx",
-        "https://www.aafp.org/pubs/afp/issues/1999/1101/p2043.html",
-        "https://medlineplus.gov/ency/article/001140.htm"
+        "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
+        "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
+        "https://www.aafp.org/afp/1999/1101/p2043",
+        "https://medlineplus.gov/ency/article/001140.htm",
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation/",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+        "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+        "https://www.healthychildren.org/English/tips-tools/Symptom-Checker/Pages/symptomviewer.aspx?symptom=Newborn+Illness+-+How+to+Recognize",
+        "https://www.healthychildren.org/English/ages-stages/baby/Pages/Common-Conditions-in-Newborns.aspx",
+        "https://www.aap.org/en/patient-care/newborn-infant-and-early-childhood-nutrition/newborn-and-infant-health-assessment-and-promotion/first-office-visit-3-5-days/?form=donate"
       ],
       "cards": [
         {
           "q": {
             "zh-Hant": "寶寶還沒吃東西，胎便是由什麼組成的？",
-            "en": "The baby hasn't eaten yet, so what is meconium made of?"
+            "en": "What is meconium made of before the first feed?"
           },
           "a": {
-            "zh-Hant": "七到八成是水，其餘是吞下羊水帶進來的脫落皮膚細胞、胎毛、胎脂，加上消化道分泌物；綠色來自膽汁色素。",
-            "en": "About 70–80% water, plus shed skin cells, lanugo and vernix swallowed with the amniotic fluid, and digestive secretions; bile pigments make it green."
+            "zh-Hant": "水、脫落細胞、胎毛、黏液等在腸道累積，形成深綠至黑色的黏稠胎便。",
+            "en": "Water, shed cells, fine hair, mucus and other material accumulate in the gut, forming thick dark green to black meconium."
           }
         },
         {
           "q": {
-            "zh-Hant": "羊水有胎便很常見，為什麼破水時看到有顏色還要立刻說？",
-            "en": "Meconium in the fluid is common, so why report coloured waters right away?"
+            "zh-Hant": "疑似破水時，羊水清澈也要聯絡產科嗎？",
+            "en": "Should you contact your maternity team if your waters break even when the fluid is clear?"
           },
           "a": {
-            "zh-Hant": "因為其中約 5% 的寶寶會把胎便吸進肺裡（胎便吸入症候群），可能呼吸困難。",
-            "en": "Because about 5% of those babies breathe meconium into their lungs (meconium aspiration syndrome), which can make breathing hard."
+            "zh-Hant": "要，立即聯絡，不等陣痛；若羊水綠褐色、有臭味、出血或胎動減少，更要立即告知醫護。",
+            "en": "Yes. Contact the maternity team immediately, without waiting for contractions; report green or brown fluid, foul odor, bleeding or reduced fetal movement."
           }
         },
         {
           "q": {
-            "zh-Hant": "健康足月寶寶多久內會排出第一次便便？",
-            "en": "How soon do healthy full-term babies pass their first stool?"
+            "zh-Hant": "足月寶寶出生 24 小時還沒有排胎便，怎麼辦？",
+            "en": "What if a term newborn has not passed meconium by 24 hours?"
           },
           "a": {
-            "zh-Hant": "99% 在 24 小時內，全部在 48 小時內。24 小時還沒排，要讓醫護檢查有沒有腸道阻塞。",
-            "en": "99% within 24 hours, all within 48 hours. None by 24 hours means the baby should be checked for a bowel blockage."
+            "zh-Hant": "立即告知醫護評估；不必等到 48 小時。早產兒可能排得較晚，由醫護個別判斷。即使已排胎便，仍不能完全排除腸道疾病。",
+            "en": "Notify the care team for assessment immediately; do not wait until 48 hours. Preterm infants may pass stool later and need individualized assessment. Passing meconium does not rule out bowel disease."
           }
         },
         {
           "q": {
-            "zh-Hant": "為什麼現在不再對羊水有胎便的新生兒例行抽吸口鼻？",
-            "en": "Why don't teams routinely suction babies born through meconium-stained fluid anymore?"
+            "zh-Hant": "為什麼不例行抽吸胎便？什麼時候才考慮抽吸？",
+            "en": "Why is routine meconium suction avoided, and when might suction be considered?"
           },
           "a": {
-            "zh-Hant": "因為研究沒有證明例行抽吸或插管有好處。",
-            "en": "Because routine suctioning or intubation hasn't been shown to help."
+            "zh-Hant": "例行抽吸沒有證實益處，可能延誤通氣；醫療團隊在通氣時有氣道阻塞證據才考慮抽吸，必要時插管。",
+            "en": "Routine suction has no proven benefit and may delay ventilation. Clinicians consider suction when there is evidence of airway obstruction during ventilation, with intubation if indicated."
           }
         },
         {
           "q": {
-            "zh-Hant": "哪兩種便便顏色要給小兒科醫師看？",
-            "en": "Which two stool colors should a pediatrician see?"
+            "zh-Hant": "哪三類便便顏色要請小兒科醫師評估？",
+            "en": "Which three stool colors warrant pediatric assessment?"
           },
           "a": {
-            "zh-Hant": "白色或陶土色（可能是肝臟問題），以及紅色或帶血。",
-            "en": "White or clay-colored (possible liver disease), and red or bloody."
+            "zh-Hant": "白色或灰白陶土色、紅色或帶血，以及正常胎便期結束後再出現的黑色柏油樣便便。",
+            "en": "White or pale clay-colored stool, red or bloody stool, and black tarry stool after normal meconium has cleared."
           }
         }
       ]

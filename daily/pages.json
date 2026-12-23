@@ -3419,50 +3419,52 @@
       "slug": "intrusive-thoughts-baby-harm",
       "file": "daily/2026-12-23-intrusive-thoughts-baby-harm.html",
       "title": {
-        "zh-Hant": "腦中突然閃過寶寶出事的畫面？新手媽媽幾乎人人都有過：有念頭不等於會去做",
-        "en": "A sudden image of your baby getting hurt? Nearly every new mother has them, and a thought is not an act"
+        "zh-Hant": "腦中突然閃過寶寶受傷的畫面？不想要的念頭很常見，但要知道何時求助",
+        "en": "A sudden image of your baby getting hurt? Unwanted thoughts are common, but know when to seek help"
       },
       "summary": {
-        "zh-Hant": "一項追蹤 763 位孕婦的研究中，產後 95.8% 有過寶寶意外受傷的念頭、53.9% 有過故意傷害的念頭，多數到 6 個月已淡去。念頭本身不危險；若讓你一直檢查或躲開寶寶，可能是可治療的週產期強迫症。",
-        "en": "In a study of 763 women, 95.8% had thoughts of their baby being accidentally harmed after birth and 53.9% thoughts of harming it on purpose; most faded by 6 months. The thoughts aren't dangerous, but if they drive constant checking or avoiding the baby, that can be perinatal OCD, which is treatable."
+        "zh-Hant": "加拿大一項招募 763 位孕婦的研究估計，產後 95.8% 曾有寶寶意外受傷的不自主念頭，53.9% 曾有不想要的故意傷害念頭。念頭不等於意圖；若出現這類念頭，請及早聯絡醫護評估。週產期強迫症可以治療，精神病症狀或立即危險則須緊急處理。",
+        "en": "A Canadian study recruiting 763 pregnant women estimated that 95.8% experienced unwanted thoughts of accidental infant harm postpartum and 53.9% experienced unwanted thoughts of intentional harm. Thoughts are not intent; contact a clinician promptly for assessment. Perinatal OCD is treatable, while psychotic symptoms or imminent danger require emergency care."
       },
       "tags": [
         "mind",
         "education",
         "mid",
-        "w19",
         "learn"
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/39145681/",
         "https://pubmed.ncbi.nlm.nih.gov/34033273/",
-        "https://www.rcpsych.ac.uk/mental-health/mental-illnesses-and-mental-health-problems/perinatal-ocd",
+        "https://www.rcpsych.ac.uk/patients-and-carers/mental-illnesses-and-mental-health-problems/perinatal-ocd",
         "https://performanceandimprovement.nhs.wales/functions/strategic-programme-for-mental-health/perinatal-mental-health/support-and-advice-leaflets/pnmh-support-leaflets/leaflet-6-perinatal-ocd/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635574",
+        "https://pubmed.ncbi.nlm.nih.gov/28137316/",
         "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
         "https://iocdf.org/perinatal-ocd/for-clinical-providers/perinatal-ocd-overview/",
         "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
-        "https://www.derbyshirehealthcareft.nhs.uk/services/mental-health-and-emotional-wellbeing/perinatal/patients/perinatal-conditions/worrying-and-intrusive-thoughts"
+        "https://www.derbyshirehealthcareft.nhs.uk/services/mental-health-and-emotional-wellbeing/perinatal/community/treatment-options/worrying-intrusive-thoughts",
+        "https://pubmed.ncbi.nlm.nih.gov/35235718/",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+        "https://www.nimh.nih.gov/health/publications/perinatal-depression?os=vbkn42___"
       ],
       "cards": [
         {
           "q": {
-            "zh-Hant": "763 位新手媽媽中，大約多少比例有過「寶寶意外受傷」的闖入性念頭？",
-            "en": "Of 763 new mothers, what share had intrusive thoughts of the baby being accidentally harmed?"
+            "zh-Hant": "加拿大研究估計，產後有過寶寶意外受傷的不自主念頭的比例是多少？",
+            "en": "What was the estimated prevalence of unwanted accidental-infant-harm thoughts in the Canadian study?"
           },
           "a": {
-            "zh-Hant": "95.8%；有「故意傷害寶寶」念頭的是 53.9%。多數到產後 6 個月已減少或消失。",
-            "en": "95.8%; 53.9% had thoughts of harming the baby on purpose. For most, they faded or stopped by 6 months."
+            "zh-Hant": "95.8%；不想要的故意傷害念頭為 53.9%。研究招募 763 人，但摘要未列實際分析分母。",
+            "en": "95.8%; unwanted intentional-harm thoughts were estimated at 53.9%. The study recruited 763 women, but the abstract does not give the analysis denominator."
           }
         },
         {
           "q": {
-            "zh-Hant": "有強迫症的媽媽怕傷害寶寶，為什麼專家說她們不是寶寶的危險？",
-            "en": "Mothers with OCD fear harming their baby, so why do experts say they aren't a risk?"
+            "zh-Hant": "不想要的傷害念頭是否等於傷害意圖？什麼時候需要緊急求助？",
+            "en": "Are unwanted harm thoughts the same as intent, and when is emergency help needed?"
           },
           "a": {
-            "zh-Hant": "因為有念頭不等於會去做，而且沒有強迫症患者照著這類念頭去做的紀錄。",
-            "en": "Because having a thought isn't doing it, and there are no recorded cases of people with OCD acting on these thoughts."
+            "zh-Hant": "不等於；研究未發現單有這類念頭增加風險，但應立即聯絡醫護評估。有實際傷害意圖、無法確保安全或精神病症狀，立即打 911 或到急診。",
+            "en": "No; research found no increased risk from these thoughts alone, but contact a clinician immediately for assessment. Actual intent, inability to ensure safety or psychotic symptoms require 911 or emergency care."
           }
         },
         {
@@ -3471,8 +3473,8 @@
             "en": "Why does pushing a thought away make it come back more often?"
           },
           "a": {
-            "zh-Hant": "因為越把念頭看得重要、越去推開或注意它，它越卡住、越常出現。",
-            "en": "Because giving it weight, pushing it away or paying it attention keeps it stuck and makes it come more often."
+            "zh-Hant": "反覆壓制或賦予念頭過多意義，可能讓念頭持續；不表示應忽略真正的安全問題。",
+            "en": "Repeated suppression or assigning excessive meaning to thoughts may perpetuate them; this does not mean ignoring real safety concerns."
           }
         },
         {
@@ -3481,8 +3483,8 @@
             "en": "Which type of CBT effectively reduces OCD compulsions?"
           },
           "a": {
-            "zh-Hant": "暴露與反應預防（ERP），一種認知行為治療：在引導下面對念頭，但不做檢查或躲避。",
-            "en": "Exposure and response prevention (ERP), a type of CBT: facing the thoughts with guidance without checking or avoiding."
+            "zh-Hant": "暴露與反應預防（ERP）：在專業、安全的引導下逐步面對觸發情境，減少不必要的強迫行為。",
+            "en": "Exposure and response prevention (ERP): gradually facing triggers with professional guidance in a safe setting while reducing unnecessary compulsions."
           }
         }
       ]

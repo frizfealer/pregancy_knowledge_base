@@ -3413,6 +3413,79 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "intrusive-thoughts-baby-harm",
+      "file": "daily/2026-12-23-intrusive-thoughts-baby-harm.html",
+      "title": {
+        "zh-Hant": "腦中突然閃過寶寶出事的畫面？新手媽媽幾乎人人都有過：有念頭不等於會去做",
+        "en": "A sudden image of your baby getting hurt? Nearly every new mother has them, and a thought is not an act"
+      },
+      "summary": {
+        "zh-Hant": "一項追蹤 763 位孕婦的研究中，產後 95.8% 有過寶寶意外受傷的念頭、53.9% 有過故意傷害的念頭，多數到 6 個月已淡去。念頭本身不危險；若讓你一直檢查或躲開寶寶，可能是可治療的週產期強迫症。",
+        "en": "In a study of 763 women, 95.8% had thoughts of their baby being accidentally harmed after birth and 53.9% thoughts of harming it on purpose; most faded by 6 months. The thoughts aren't dangerous, but if they drive constant checking or avoiding the baby, that can be perinatal OCD, which is treatable."
+      },
+      "tags": [
+        "mind",
+        "education",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39145681/",
+        "https://pubmed.ncbi.nlm.nih.gov/34033273/",
+        "https://www.rcpsych.ac.uk/mental-health/mental-illnesses-and-mental-health-problems/perinatal-ocd",
+        "https://performanceandimprovement.nhs.wales/functions/strategic-programme-for-mental-health/perinatal-mental-health/support-and-advice-leaflets/pnmh-support-leaflets/leaflet-6-perinatal-ocd/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635574",
+        "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+        "https://iocdf.org/perinatal-ocd/for-clinical-providers/perinatal-ocd-overview/",
+        "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
+        "https://www.derbyshirehealthcareft.nhs.uk/services/mental-health-and-emotional-wellbeing/perinatal/patients/perinatal-conditions/worrying-and-intrusive-thoughts"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "763 位新手媽媽中，大約多少比例有過「寶寶意外受傷」的闖入性念頭？",
+            "en": "Of 763 new mothers, what share had intrusive thoughts of the baby being accidentally harmed?"
+          },
+          "a": {
+            "zh-Hant": "95.8%；有「故意傷害寶寶」念頭的是 53.9%。多數到產後 6 個月已減少或消失。",
+            "en": "95.8%; 53.9% had thoughts of harming the baby on purpose. For most, they faded or stopped by 6 months."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "有強迫症的媽媽怕傷害寶寶，為什麼專家說她們不是寶寶的危險？",
+            "en": "Mothers with OCD fear harming their baby, so why do experts say they aren't a risk?"
+          },
+          "a": {
+            "zh-Hant": "因為有念頭不等於會去做，而且沒有強迫症患者照著這類念頭去做的紀錄。",
+            "en": "Because having a thought isn't doing it, and there are no recorded cases of people with OCD acting on these thoughts."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼硬把念頭推開，反而讓它更常出現？",
+            "en": "Why does pushing a thought away make it come back more often?"
+          },
+          "a": {
+            "zh-Hant": "因為越把念頭看得重要、越去推開或注意它，它越卡住、越常出現。",
+            "en": "Because giving it weight, pushing it away or paying it attention keeps it stuck and makes it come more often."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "哪一種認知行為治療，能有效減少強迫行為？",
+            "en": "Which type of CBT effectively reduces OCD compulsions?"
+          },
+          "a": {
+            "zh-Hant": "暴露與反應預防（ERP），一種認知行為治療：在引導下面對念頭，但不做檢查或躲避。",
+            "en": "Exposure and response prevention (ERP), a type of CBT: facing the thoughts with guidance without checking or avoiding."
+          }
+        }
+      ]
     }
   ]
 }

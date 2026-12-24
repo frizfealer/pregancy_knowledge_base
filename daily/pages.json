@@ -3492,27 +3492,29 @@
       "slug": "round-ligament-pain",
       "file": "daily/2026-12-24-round-ligament-pain.html",
       "title": {
-        "zh-Hant": "打噴嚏、翻身時下腹一側突然刺痛？多半是圓韌帶在拉長：滿 20 週後別自己吃布洛芬止痛",
-        "en": "A sharp jab low on one side when you sneeze or roll over? Usually a stretching ligament, and from 20 weeks, don't take ibuprofen on your own"
+        "zh-Hant": "打噴嚏、翻身時下腹突然刺痛？可能是圓韌帶痛：何時就醫、20 週起為何別自行吃布洛芬",
+        "en": "A sharp jab when you sneeze or roll over? It may be round ligament pain: when to seek care and why to avoid self-treating with ibuprofen from 20 weeks"
       },
       "summary": {
-        "zh-Hant": "子宮兩側各有一條約 10–12 公分的圓韌帶，孕中期（14–27 週）隨子宮長大而拉長，突然動作就可能刺痛，對你和寶寶無害。先彎髖再咳嗽、慢慢起身可減少拉扯；FDA 建議約 20 週起避免布洛芬等 NSAIDs，因為可能傷寶寶腎臟、讓羊水變少。",
-        "en": "Each side of the uterus has a round ligament about 10–12 cm long that stretches as the uterus grows in weeks 14–27; sudden moves can make it jab, harmlessly. Bending your hips before a cough and getting up slowly help. FDA advises avoiding NSAIDs like ibuprofen from about 20 weeks because they can harm the baby's kidneys and lower amniotic fluid."
+        "zh-Hant": "孕中期子宮長大可能拉扯圓韌帶，引起短暫下腹或鼠蹊部刺痛；不能單憑症狀自行診斷。劇烈、持續或伴隨出血等警訊的腹痛應立即就醫。FDA 建議約 20 週起避免自行使用布洛芬等 NSAIDs；醫師指示用於特定孕期適應症的 81 mg 低劑量阿斯匹靈例外。",
+        "en": "As the uterus grows in the second trimester, round ligament stretching can cause brief lower abdominal or groin pain; symptoms alone do not establish a diagnosis. Seek immediate care for severe or persistent pain or warning signs such as bleeding. FDA advises avoiding self-treatment with NSAIDs like ibuprofen from about 20 weeks; clinician-directed 81 mg aspirin for certain pregnancy indications is an exception."
       },
       "tags": [
         "health",
         "education",
         "mid",
-        "w19",
         "learn"
       ],
       "sources": [
         "https://www.hse.ie/conditions/round-ligament-pain-pregnancy/",
-        "https://www.pregnancybirthbaby.org.au/round-ligament-pain",
-        "https://www.ncbi.nlm.nih.gov/books/NBK499970/",
-        "https://my.clevelandclinic.org/health/diseases/21642-round-ligament-pain",
-        "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/stomach-pain/",
-        "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+        "https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/round-ligament-pain",
+        "https://www.medlineplus.gov/ency/patientinstructions/000580.htm",
+        "https://my.clevelandclinic.org/health/symptoms/21642-round-ligament-pain",
+        "https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain/",
+        "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/",
+        "https://www.smfm.org/professionals/publications-clinical-guidelines/2021/acog-smfm-practice-advisory-low-dose-aspirin-use-prevention-preeclampsia-and-related-morbidity",
+        "https://www.nyc.gov/site/doh/health/health-topics/pregnancy-help.page"
       ],
       "cards": [
         {
@@ -3531,8 +3533,8 @@
             "en": "From about which week does FDA advise avoiding NSAIDs like ibuprofen, and why?"
           },
           "a": {
-            "zh-Hant": "約 20 週。這時羊水大多由寶寶的腎臟製造，NSAIDs 可能造成胎兒腎臟問題、使羊水過少。",
-            "en": "About 20 weeks. By then the baby's kidneys make most of the amniotic fluid, and NSAIDs can cause kidney problems in the baby and low amniotic fluid."
+            "zh-Hant": "約 20 週。NSAIDs 可能影響胎兒腎功能、導致羊水過少；醫師指示用於特定孕期適應症的 81 mg 低劑量阿斯匹靈是例外，不要自行停用。",
+            "en": "About 20 weeks. NSAIDs may affect fetal kidney function and cause low amniotic fluid; clinician-directed 81 mg aspirin for certain pregnancy indications is an exception. Do not stop it on your own."
           }
         },
         {
@@ -3551,8 +3553,8 @@
             "en": "Per NHS, how long can belly pain last despite rest before you should call?"
           },
           "a": {
-            "zh-Hant": "30–60 分鐘。伴隨出血、規律變緊、下背痛、流水或排尿問題，則要馬上打。",
-            "en": "30–60 minutes. With bleeding, regular tightenings, lower back pain, leaking fluid or urinary symptoms, call right away."
+            "zh-Hant": "只有輕微且無其他警訊的疼痛才可短暫觀察；休息 30–60 分鐘未緩解就立即聯絡產科。劇烈疼痛、出血、規律宮縮、下背痛、漏液或排尿問題不應等待。",
+            "en": "Only mild pain without other warning signs warrants brief observation; contact your pregnancy care team immediately if rest for 30–60 minutes does not help. Do not wait with severe pain, bleeding, regular contractions, lower back pain, leaking fluid or urinary symptoms."
           }
         }
       ]

@@ -3486,6 +3486,76 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "round-ligament-pain",
+      "file": "daily/2026-12-24-round-ligament-pain.html",
+      "title": {
+        "zh-Hant": "打噴嚏、翻身時下腹一側突然刺痛？多半是圓韌帶在拉長：滿 20 週後別自己吃布洛芬止痛",
+        "en": "A sharp jab low on one side when you sneeze or roll over? Usually a stretching ligament, and from 20 weeks, don't take ibuprofen on your own"
+      },
+      "summary": {
+        "zh-Hant": "子宮兩側各有一條約 10–12 公分的圓韌帶，孕中期（14–27 週）隨子宮長大而拉長，突然動作就可能刺痛，對你和寶寶無害。先彎髖再咳嗽、慢慢起身可減少拉扯；FDA 建議約 20 週起避免布洛芬等 NSAIDs，因為可能傷寶寶腎臟、讓羊水變少。",
+        "en": "Each side of the uterus has a round ligament about 10–12 cm long that stretches as the uterus grows in weeks 14–27; sudden moves can make it jab, harmlessly. Bending your hips before a cough and getting up slowly help. FDA advises avoiding NSAIDs like ibuprofen from about 20 weeks because they can harm the baby's kidneys and lower amniotic fluid."
+      },
+      "tags": [
+        "health",
+        "education",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://www.hse.ie/conditions/round-ligament-pain-pregnancy/",
+        "https://www.pregnancybirthbaby.org.au/round-ligament-pain",
+        "https://www.ncbi.nlm.nih.gov/books/NBK499970/",
+        "https://my.clevelandclinic.org/health/diseases/21642-round-ligament-pain",
+        "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/stomach-pain/",
+        "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "為什麼打噴嚏或突然站起來時，下腹一側會刺痛一下？",
+            "en": "Why does a sneeze or quick stand cause a jab low on one side?"
+          },
+          "a": {
+            "zh-Hant": "圓韌帶隨子宮變長、變粗，但它慢慢伸縮，突然的動作讓它被猛拉。",
+            "en": "The round ligaments lengthen and thicken as the uterus grows, but they tighten and loosen slowly, so a sudden move yanks them."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "FDA 建議懷孕約幾週起避免布洛芬等 NSAIDs？為什麼？",
+            "en": "From about which week does FDA advise avoiding NSAIDs like ibuprofen, and why?"
+          },
+          "a": {
+            "zh-Hant": "約 20 週。這時羊水大多由寶寶的腎臟製造，NSAIDs 可能造成胎兒腎臟問題、使羊水過少。",
+            "en": "About 20 weeks. By then the baby's kidneys make most of the amniotic fluid, and NSAIDs can cause kidney problems in the baby and low amniotic fluid."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "咳嗽、打噴嚏、大笑之前，可以先做什麼？",
+            "en": "What can you do just before a cough, sneeze or laugh?"
+          },
+          "a": {
+            "zh-Hant": "先把髖部彎起來、身體往前傾，托住肚子。",
+            "en": "Bend your hips, lean forward and support your belly."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "肚子痛時，休息多久還不緩解就該打電話（NHS）？",
+            "en": "Per NHS, how long can belly pain last despite rest before you should call?"
+          },
+          "a": {
+            "zh-Hant": "30–60 分鐘。伴隨出血、規律變緊、下背痛、流水或排尿問題，則要馬上打。",
+            "en": "30–60 minutes. With bleeding, regular tightenings, lower back pain, leaking fluid or urinary symptoms, call right away."
+          }
+        }
+      ]
     }
   ]
 }

@@ -3556,6 +3556,87 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "colostrum-mid-pregnancy",
+      "file": "daily/2026-12-25-colostrum-mid-pregnancy.html",
+      "title": {
+        "zh-Hant": "寶寶的第一口奶，孕中期就開始準備：初乳一次只要一茶匙，漏不漏都正常",
+        "en": "Your baby's first milk starts mid-pregnancy: colostrum comes a teaspoon at a time, and leaking or not are both normal"
+      },
+      "summary": {
+        "zh-Hant": "初乳約從懷孕 16 週起製造（另一說 12–18 週），濃稠偏黃、富含抗體，主要任務是防感染。新生兒胃很小，頭幾天每次約一茶匙就夠，24 小時餵 8–12 次。孕期沒漏不代表之後沒奶；產前擠初乳要等 36–37 週，並先問醫護。",
+        "en": "Colostrum is made from about week 16 of pregnancy (or weeks 12–18 by another source). It's thick, yellowish and rich in antibodies, and its main job is preventing infection. A newborn's stomach is tiny, so about a teaspoon per feed, 8–12 feeds a day, is enough early on. Not leaking now doesn't mean low supply later; expressing before birth waits until 36–37 weeks and a talk with your care team."
+      },
+      "tags": [
+        "growth",
+        "education",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://www.hse.ie/pregnancy-birth/baby-development-pregnancy-stages/stages/breast-changes/",
+        "https://my.clevelandclinic.org/health/body/22434-colostrum",
+        "https://www.cuh.nhs.uk/patient-information/antenatal-hand-expression-of-breast-milk-guidance/",
+        "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Colostrum-Your-Babys-First-Meal.aspx",
+        "https://www.nhs.uk/conditions/pregnancy-and-baby/breastfeeding-first-days",
+        "https://www2.hse.ie/wellbeing/child-health/your-first-breast-milk-or-colostrum.html",
+        "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "懷孕大約從第幾週開始製造初乳？",
+            "en": "From about which week of pregnancy is colostrum made?"
+          },
+          "a": {
+            "zh-Hant": "HSE 和 Cambridge University Hospitals：約 16 週；Cleveland Clinic：12–18 週之間。",
+            "en": "About week 16 (HSE, Cambridge University Hospitals); between weeks 12 and 18 (Cleveland Clinic)."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "只有一茶匙，為什麼寶寶夠喝？",
+            "en": "Why is a teaspoon enough?"
+          },
+          "a": {
+            "zh-Hant": "初乳很濃，提供頭幾天所需的營養和水分；新生兒的胃很小，約一顆彈珠大。",
+            "en": "Colostrum is concentrated and provides the nutrients and fluid needed early on, and a newborn's stomach is tiny, about the size of a marble."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "初乳最主要的好處是什麼？",
+            "en": "What's colostrum's main benefit?"
+          },
+          "a": {
+            "zh-Hant": "預防感染：含大量抗體，還有輕瀉作用幫寶寶排出胎便。",
+            "en": "Preventing infection: it's rich in antibodies, and its laxative effect helps the baby pass meconium."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "孕期沒漏初乳，代表之後奶會不夠嗎？",
+            "en": "Does not leaking in pregnancy mean low supply later?"
+          },
+          "a": {
+            "zh-Hant": "不會。孕期擠不出來不代表生完沒奶，幾乎所有女性都能製造足夠的奶。",
+            "en": "No. Not getting colostrum out in pregnancy doesn't mean no milk later; nearly all women make enough."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "產前擠初乳最早幾週？要先做什麼？",
+            "en": "When is the earliest to express colostrum before birth, and what first?"
+          },
+          "a": {
+            "zh-Hant": "約 36–37 週起，而且要先問醫護；有早產風險、子宮頸短、出血或胎盤低時不建議。",
+            "en": "From about 36–37 weeks, and only after asking your care team; not advised with preterm-labor risk, a short cervix, bleeding or a low-lying placenta."
+          }
+        }
+      ]
     }
   ]
 }

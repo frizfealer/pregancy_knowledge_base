@@ -3562,18 +3562,17 @@
       "slug": "colostrum-mid-pregnancy",
       "file": "daily/2026-12-25-colostrum-mid-pregnancy.html",
       "title": {
-        "zh-Hant": "寶寶的第一口奶，孕中期就開始準備：初乳一次只要一茶匙，漏不漏都正常",
-        "en": "Your baby's first milk starts mid-pregnancy: colostrum comes a teaspoon at a time, and leaking or not are both normal"
+        "zh-Hant": "寶寶的第一口奶，孕中期就開始準備：初乳量少很正常，但要確認寶寶喝夠",
+        "en": "Your baby's first milk starts mid-pregnancy: small amounts are normal, but check intake"
       },
       "summary": {
-        "zh-Hant": "初乳約從懷孕 16 週起製造（另一說 12–18 週），濃稠偏黃、富含抗體，主要任務是防感染。新生兒胃很小，頭幾天每次約一茶匙就夠，24 小時餵 8–12 次。孕期沒漏不代表之後沒奶；產前擠初乳要等 36–37 週，並先問醫護。",
-        "en": "Colostrum is made from about week 16 of pregnancy (or weeks 12–18 by another source). It's thick, yellowish and rich in antibodies, and its main job is preventing infection. A newborn's stomach is tiny, so about a teaspoon per feed, 8–12 feeds a day, is enough early on. Not leaking now doesn't mean low supply later; expressing before birth waits until 36–37 weeks and a talk with your care team."
+        "zh-Hant": "初乳約從懷孕 16 週開始製造，提供營養與免疫保護。健康足月兒第一天每次平均攝取約 2–10 mL，之後逐日增加，不是一茶匙的上限。孕期沒漏不代表奶量不足；產前手擠並非必要，若考慮從 36–37 週開始須先請產科評估。",
+        "en": "Colostrum begins around week 16 and offers nutrition and immune protection. Healthy term infants typically take small amounts (reported average range 2–10 mL per feed on day one), increasing with age; a teaspoon is not a cap. Leaking does not predict supply. Antenatal hand expression is optional and requires obstetric assessment before starting around 36–37 weeks."
       },
       "tags": [
         "growth",
         "education",
         "mid",
-        "w19",
         "learn"
       ],
       "sources": [
@@ -3581,9 +3580,12 @@
         "https://my.clevelandclinic.org/health/body/22434-colostrum",
         "https://www.cuh.nhs.uk/patient-information/antenatal-hand-expression-of-breast-milk-guidance/",
         "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/pages/Colostrum-Your-Babys-First-Meal.aspx",
-        "https://www.nhs.uk/conditions/pregnancy-and-baby/breastfeeding-first-days",
-        "https://www2.hse.ie/wellbeing/child-health/your-first-breast-milk-or-colostrum.html",
-        "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html"
+        "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+        "https://www.hse.ie/babies-children/breastfeeding/a-good-start/your-first-breast-milk-or-colostrum/",
+        "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+        "https://www.aap.org/en/patient-care/breastfeeding/frequently-asked-questions/?form=donate",
+        "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+        "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fbreastfeeding%2Fbreastfeeding-special-circumstances%2Fmaternal-or-infant-illnesses%2Fjaundice.html"
       ],
       "cards": [
         {
@@ -3598,12 +3600,12 @@
         },
         {
           "q": {
-            "zh-Hant": "只有一茶匙，為什麼寶寶夠喝？",
-            "en": "Why is a teaspoon enough?"
+            "zh-Hant": "一茶匙是每次餵奶的上限嗎？",
+            "en": "Is one teaspoon the maximum per feed?"
           },
           "a": {
-            "zh-Hant": "初乳很濃，提供頭幾天所需的營養和水分；新生兒的胃很小，約一顆彈珠大。",
-            "en": "Colostrum is concentrated and provides the nutrients and fluid needed early on, and a newborn's stomach is tiny, about the size of a marble."
+            "zh-Hant": "不是。健康足月兒第一天平均攝取範圍為每次 2–10 mL，48–72 小時為 15–30 mL；看吞嚥、尿布與體重，疑慮立即求助。",
+            "en": "No. Average reported intake for healthy term infants is 2–10 mL per feed on day one and 15–30 mL at 48–72 hours. Check swallowing, diapers and weight; seek help promptly if concerned."
           }
         },
         {
@@ -3622,8 +3624,8 @@
             "en": "Does not leaking in pregnancy mean low supply later?"
           },
           "a": {
-            "zh-Hant": "不會。孕期擠不出來不代表生完沒奶，幾乎所有女性都能製造足夠的奶。",
-            "en": "No. Not getting colostrum out in pregnancy doesn't mean no milk later; nearly all women make enough."
+            "zh-Hant": "不能用孕期漏奶或擠出的量預測產後奶量。若產後攝取不足或含乳困難，儘早求助。",
+            "en": "Antenatal leaking or expressed volume does not predict later supply. Seek help promptly if intake or latch is inadequate after birth."
           }
         },
         {
@@ -3632,8 +3634,8 @@
             "en": "When is the earliest to express colostrum before birth, and what first?"
           },
           "a": {
-            "zh-Hant": "約 36–37 週起，而且要先問醫護；有早產風險、子宮頸短、出血或胎盤低時不建議。",
-            "en": "From about 36–37 weeks, and only after asking your care team; not advised with preterm-labor risk, a short cervix, bleeding or a low-lying placenta."
+            "zh-Hant": "並非人人需要；約 36–37 週由產科評估後才手擠，不使用吸乳器；有早產風險、出血或低位胎盤等不建議。",
+            "en": "Optional; only hand express around 36–37 weeks after obstetric assessment, never with a pump antenatally. Avoid with preterm risk, bleeding or low-lying placenta, among other risks."
           }
         }
       ]

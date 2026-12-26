@@ -3637,6 +3637,78 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "slug": "postpartum-support-plan",
+      "file": "daily/2026-12-26-postpartum-support-plan.html",
+      "title": {
+        "zh-Hant": "產後誰來幫忙，現在就先排好：身邊有 2 個以上能依靠的人，憂鬱症狀較少",
+        "en": "Line up postpartum help now: new mothers with two or more people to lean on have fewer depressive symptoms"
+      },
+      "summary": {
+        "zh-Hant": "新生兒約每 2–3 小時醒一次，HHS 建議夜裡輪班、請親友陪寶寶讓你補眠、幫忙做飯整理和跑腿。缺乏支持和睡眠不足都是產後憂鬱的風險因子。紐約市部分地區的第一次當父母者，可以申請免費新生兒家訪。",
+        "en": "Newborns wake about every 2–3 hours. HHS suggests sharing nights, having someone watch the baby while you nap, and asking for help with meals, tidying and errands. Lack of support and lack of sleep are both risk factors for postpartum depression. First-time parents in parts of NYC can get free newborn home visits."
+      },
+      "tags": [
+        "mind",
+        "resources",
+        "mid",
+        "w19",
+        "learn"
+      ],
+      "sources": [
+        "https://www.hhs.gov/healthcare/maternal-health/newborn-supply-kit/support-for-you/index.html",
+        "https://www.nichd.nih.gov/sites/default/files/inline-files/MMH_Not_Just_Postpartum.pdf",
+        "https://ncbi.nlm.nih.gov/books/NBK519070/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5116682",
+        "https://www.nhs.uk/start-for-life/baby/your-mental-health/",
+        "https://www.nhs.uk/start-for-life/pregnancy/mental-health-and-pregnancy/",
+        "https://www.nyc.gov/site/doh/health/health-topics/pregnancy-newborn-visiting.page",
+        "https://www.nyc.gov/site/doh/health/health-topics/new-family-home-visits.page"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "新生兒大約多久醒來一次，要喝奶、換尿布？",
+            "en": "About how often does a newborn wake to be fed and changed?"
+          },
+          "a": {
+            "zh-Hant": "大約每 2–3 小時（HHS）。",
+            "en": "About every 2–3 hours (HHS)."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼產後有人幫忙，跟心情有關？",
+            "en": "Why does postpartum help matter for mood?"
+          },
+          "a": {
+            "zh-Hant": "缺乏社會支持和睡眠不足都是產後憂鬱或情緒低落的風險因子；身邊能依靠的人有 2 位以上的女性，憂鬱症狀較少。",
+            "en": "Lack of social support and lack of sleep are both risk factors for postpartum depression or the blues, and women with 2 or more people to lean on have fewer depressive symptoms."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "產後情緒低落通常何時出現、多久消退？什麼情況該說出來？",
+            "en": "When do the baby blues usually start and end, and when should you speak up?"
+          },
+          "a": {
+            "zh-Hant": "產後 2–3 天內出現，2 週內消退。超過兩週、很嚴重或越來越糟，要告訴信任的人和醫護。",
+            "en": "They start within 2–3 days and fade within 2 weeks. If it lasts longer than two weeks, is severe or gets worse, tell someone you trust and your provider."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "紐約市的免費新生兒家訪，誰能參加？沒人聯絡怎麼辦？",
+            "en": "Who can get NYC's free newborn home visits, and what if no one calls?"
+          },
+          "a": {
+            "zh-Hant": "住在特定郵遞區號的第一次當父母者，或住特定社區公共住宅、接受 ACS 協助、住收容所且寶寶 0–3 個月的家庭。生完沒人聯絡就打 311。",
+            "en": "First-time parents in listed ZIP codes, or families with a baby 0–3 months in certain public housing, getting ACS help, or in a shelter. If no one contacts you after the birth, call 311."
+          }
+        }
+      ]
     }
   ]
 }

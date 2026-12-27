@@ -3709,6 +3709,86 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "preeclampsia-blood-pressure-checks",
+      "file": "daily/2026-12-27-preeclampsia-blood-pressure-checks.html",
+      "title": {
+        "zh-Hant": "每次產檢都量血壓、驗尿，是在抓一種常常沒症狀的病：子癇前症多在 20 週後出現",
+        "en": "Why every prenatal visit checks your blood pressure: preeclampsia usually starts after 20 weeks, often with no symptoms"
+      },
+      "summary": {
+        "zh-Hant": "子癇前症是懷孕引起的高血壓，CDC 估計約 2%–8% 的懷孕會發生，通常在 20 週後出現，早期多半沒有感覺，所以要靠產檢的血壓和尿液檢查。產後 6 週內也可能發生；頭痛不退、視力改變、上腹痛要馬上聯絡醫護。",
+        "en": "Preeclampsia is pregnancy-related high blood pressure that the CDC puts at about 2%–8% of pregnancies. It usually starts after 20 weeks and often can't be felt early, so prenatal blood pressure and urine checks catch it. It can also appear up to 6 weeks after birth; a headache that won't go away, vision changes or upper belly pain mean call right away."
+      },
+      "tags": [
+        "health",
+        "education",
+        "mid",
+        "w20",
+        "learn"
+      ],
+      "sources": [
+        "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html",
+        "https://medlineplus.gov/ency/article/000898.htm",
+        "https://www.nhs.uk/conditions/pre-eclampsia/",
+        "https://womenshealth.gov/nwbpaw/pregnancy-and-postpartum-blood-pressure-considerations",
+        "https://www.cdc.gov/mmwr/volumes/71/wr/mm7117a1.htm",
+        "https://womenshealth.gov/blog/5-things-know-about-hypertension-pregnancy"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "子癇前症通常在懷孕幾週後出現？產後最晚多久還可能發生？",
+            "en": "After which week does preeclampsia usually appear, and how long after birth can it still develop?"
+          },
+          "a": {
+            "zh-Hant": "通常在 20 週後；產後多半在 48 小時內，但最晚可到產後 6 週（CDC）。",
+            "en": "Usually after 20 weeks; after birth, most often within 48 hours, but up to 6 weeks later (CDC)."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "感覺很好，為什麼每次產檢還要量血壓、驗尿？",
+            "en": "If you feel fine, why check blood pressure and urine at every visit?"
+          },
+          "a": {
+            "zh-Hant": "因為最早的徵兆是高血壓和尿蛋白，自己通常感覺不到；有些人完全沒有症狀。",
+            "en": "Because the earliest signs are high blood pressure and protein in the urine, which you usually can't feel; some women have no symptoms at all."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "孕期血壓多少算高？多少是緊急狀況？",
+            "en": "What blood pressure counts as high in pregnancy, and what is an emergency?"
+          },
+          "a": {
+            "zh-Hant": "兩次測量、間隔至少 4 小時，都在 140/90 或以上算高；160/110 或以上要立即就醫。",
+            "en": "140/90 or higher on two readings at least 4 hours apart is high; 160/110 or higher needs care right away."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "哪些症狀要馬上聯絡醫護？",
+            "en": "Which symptoms mean call your provider right away?"
+          },
+          "a": {
+            "zh-Hant": "頭痛不退、視力模糊或看到黑點閃光、右側肋骨下方上腹痛、噁心嘔吐或呼吸困難、臉手突然腫或體重突然增加。",
+            "en": "A headache that won't go away, blurry vision or spots, upper belly pain below the right ribs, nausea, vomiting or trouble breathing, sudden swelling of the face or hands, or sudden weight gain."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼高風險孕婦可能被建議吃低劑量阿斯匹靈？可以自己開始吃嗎？",
+            "en": "Why might a higher-risk pregnancy get low-dose aspirin, and can you start it yourself?"
+          },
+          "a": {
+            "zh-Hant": "在適當時間開始（約 12 週起），能幫助降低子癇前症的風險；但要先跟醫師討論，不要自己開始吃。",
+            "en": "Started at the right time (from about 12 weeks), it can help lower the risk of preeclampsia; but talk to your doctor first rather than starting it yourself."
+          }
+        }
+      ]
     }
   ]
 }

@@ -3715,18 +3715,17 @@
       "slug": "preeclampsia-blood-pressure-checks",
       "file": "daily/2026-12-27-preeclampsia-blood-pressure-checks.html",
       "title": {
-        "zh-Hant": "每次產檢都量血壓、驗尿，是在抓一種常常沒症狀的病：子癇前症多在 20 週後出現",
-        "en": "Why every prenatal visit checks your blood pressure: preeclampsia usually starts after 20 weeks, often with no symptoms"
+        "zh-Hant": "每次產檢為什麼都量血壓？子癇前症常沒有症狀，尿蛋白正常也不能排除",
+        "en": "Why every prenatal visit checks blood pressure: preeclampsia can be silent even without proteinuria"
       },
       "summary": {
-        "zh-Hant": "子癇前症是懷孕引起的高血壓，CDC 估計約 2%–8% 的懷孕會發生，通常在 20 週後出現，早期多半沒有感覺，所以要靠產檢的血壓和尿液檢查。產後 6 週內也可能發生；頭痛不退、視力改變、上腹痛要馬上聯絡醫護。",
-        "en": "Preeclampsia is pregnancy-related high blood pressure that the CDC puts at about 2%–8% of pregnancies. It usually starts after 20 weeks and often can't be felt early, so prenatal blood pressure and urine checks catch it. It can also appear up to 6 weeks after birth; a headache that won't go away, vision changes or upper belly pain mean call right away."
+        "zh-Hant": "子癇前症通常在懷孕 20 週後出現，涉及新發高血壓與尿蛋白或其他器官功能異常；CDC 估計約 2%–8% 的懷孕會發生。美國建議每次產檢量血壓，必要時驗尿及抽血。產後也可能發生；持續頭痛、視力改變或上腹痛應立即就醫。",
+        "en": "Preeclampsia usually develops after 20 weeks, with new hypertension and proteinuria or other organ dysfunction; CDC estimates 2%–8% of pregnancies. U.S. screening checks blood pressure at each prenatal visit, with urine and blood tests as indicated. It can also occur postpartum; persistent headache, vision changes or upper abdominal pain warrant immediate care."
       },
       "tags": [
         "health",
         "education",
         "mid",
-        "w20",
         "learn"
       ],
       "sources": [
@@ -3735,7 +3734,11 @@
         "https://www.nhs.uk/conditions/pre-eclampsia/",
         "https://womenshealth.gov/nwbpaw/pregnancy-and-postpartum-blood-pressure-considerations",
         "https://www.cdc.gov/mmwr/volumes/71/wr/mm7117a1.htm",
-        "https://womenshealth.gov/blog/5-things-know-about-hypertension-pregnancy"
+        "https://womenshealth.gov/blog/5-things-know-about-hypertension-pregnancy",
+        "https://uspstf.ahrq.gov/uspstf/recommendation/hypertensive-disorders-pregnancy-screening",
+        "https://www.smfm.org/professionals/publications-clinical-guidelines/2021/acog-smfm-practice-advisory-low-dose-aspirin-use-prevention-preeclampsia-and-related-morbidity",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/",
+        "https://healthweb-back.health.ny.gov/community/pregnancy/complications/"
       ],
       "cards": [
         {
@@ -3750,12 +3753,12 @@
         },
         {
           "q": {
-            "zh-Hant": "感覺很好，為什麼每次產檢還要量血壓、驗尿？",
-            "en": "If you feel fine, why check blood pressure and urine at every visit?"
+            "zh-Hant": "感覺很好，為什麼每次產檢還要量血壓？",
+            "en": "If you feel fine, why check blood pressure at every visit?"
           },
           "a": {
-            "zh-Hant": "因為最早的徵兆是高血壓和尿蛋白，自己通常感覺不到；有些人完全沒有症狀。",
-            "en": "Because the earliest signs are high blood pressure and protein in the urine, which you usually can't feel; some women have no symptoms at all."
+            "zh-Hant": "高血壓可能沒有症狀；必要時驗尿、抽血。尿蛋白正常不能排除子癇前症。",
+            "en": "High blood pressure can be silent; urine and blood tests are used as indicated. Normal urine protein does not rule out preeclampsia."
           }
         },
         {
@@ -3764,8 +3767,8 @@
             "en": "What blood pressure counts as high in pregnancy, and what is an emergency?"
           },
           "a": {
-            "zh-Hant": "兩次測量、間隔至少 4 小時，都在 140/90 或以上算高；160/110 或以上要立即就醫。",
-            "en": "140/90 or higher on two readings at least 4 hours apart is high; 160/110 or higher needs care right away."
+            "zh-Hant": "收縮壓達 140 或舒張壓達 90 mm Hg 就應聯絡產科，非重度診斷通常需兩次測量相隔至少 4 小時；收縮壓達 160 或舒張壓達 110 應立即就醫，不要等 4 小時。",
+            "en": "Contact obstetric care for systolic ≥140 or diastolic ≥90 mm Hg; non-severe hypertension is usually confirmed at least 4 hours apart. Systolic ≥160 or diastolic ≥110 requires immediate evaluation; do not wait 4 hours."
           }
         },
         {
@@ -3784,8 +3787,8 @@
             "en": "Why might a higher-risk pregnancy get low-dose aspirin, and can you start it yourself?"
           },
           "a": {
-            "zh-Hant": "在適當時間開始（約 12 週起），能幫助降低子癇前症的風險；但要先跟醫師討論，不要自己開始吃。",
-            "en": "Started at the right time (from about 12 weeks), it can help lower the risk of preeclampsia; but talk to your doctor first rather than starting it yourself."
+            "zh-Hant": "高風險者通常由醫師安排每日 81 毫克，12–28 週開始（最好在 16 週前），持續至分娩。勿自行開始或停藥。",
+            "en": "For high-risk patients, clinicians typically prescribe 81 mg daily from 12–28 weeks (ideally before 16) until delivery. Do not start or stop on your own."
           }
         }
       ]

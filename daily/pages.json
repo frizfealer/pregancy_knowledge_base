@@ -3795,25 +3795,29 @@
       "slug": "tdap-every-pregnancy",
       "file": "daily/2026-12-28-tdap-every-pregnancy.html",
       "title": {
-        "zh-Hant": "以前打過，這一胎還是要再打百日咳疫苗：抗體會退，寶寶要到 2 個月才能自己打",
-        "en": "Had the whooping cough shot before? You still need it this pregnancy: antibodies fade, and babies can't get their own until 2 months"
+        "zh-Hant": "以前打過，這一胎還是要再打百日咳疫苗：抗體會退，寶寶通常 2 個月開始接種",
+        "en": "Had the whooping cough shot before? Get it in each pregnancy: antibodies fade, and babies usually start their own shots at 2 months"
       },
       "summary": {
-        "zh-Hant": "CDC 建議每一胎都在第 27–36 週（偏前段）打一劑 Tdap，讓媽媽在出生前把抗體傳給寶寶。跟媽媽沒打相比，寶寶 2 個月前得百日咳的風險低約 78%，住院低約 91%；產後才打則保護不到寶寶。",
-        "en": "The CDC recommends one Tdap dose in every pregnancy, at weeks 27–36 and preferably early, so you pass antibodies to the baby before birth. Compared with no dose, it cuts whooping cough in babies under 2 months by about 78% and hospitalized cases by about 91%; a dose after birth doesn't protect the baby."
+        "zh-Hant": "CDC 建議每次懷孕接種一劑 Tdap，通常在第 27–36 週前段。美國病例對照研究估計，孕晚期接種對未滿 2 個月嬰兒百日咳的保護效果約 78%，對需住院的病例約 91%。產後接種不能取代出生前的抗體傳遞。",
+        "en": "CDC recommends one Tdap dose each pregnancy, preferably early in weeks 27–36. A US case-control study estimated effectiveness of about 78% against pertussis and 91% against hospitalized cases in infants under 2 months. Postpartum vaccination cannot replace prenatal antibody transfer."
       },
       "tags": [
         "health",
         "education",
         "mid",
-        "w20",
         "learn"
       ],
       "sources": [
         "https://www.cdc.gov/pertussis/vaccines/tdap-vaccination-during-pregnancy.html",
         "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
-        "https://www.nhs.uk/pregnancy/keeping-well/whooping-cough-vaccination/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754921/"
+        "https://www.nhs.uk/vaccinations/whooping-cough-vaccine/",
+        "https://academic.oup.com/cid/article/65/12/1977/4237166",
+        "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html",
+        "https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html",
+        "https://www.nyc.gov/site/doh/providers/health-topics/immunization-information-for-healthcare-providers.page",
+        "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html",
+        "https://www.cdc.gov/vaccines/hcp/current-vis/tdap.html"
       ],
       "cards": [
         {
@@ -3842,8 +3846,8 @@
             "en": "Why can't a dose after birth replace the one in pregnancy?"
           },
           "a": {
-            "zh-Hant": "產後打不會讓寶寶得到免疫力，而寶寶要到 2 個月大才開始打自己的疫苗，中間最脆弱的時期就沒有保護。",
-            "en": "A dose after birth gives the baby no immunity, and the baby's own shots don't start until 2 months, leaving the most vulnerable stretch uncovered."
+            "zh-Hant": "產後接種無法透過胎盤傳遞抗體，但可降低媽媽傳染給寶寶的機會；嬰兒通常 2 個月開始接種 DTaP，最早可在 6 週接種。",
+            "en": "Postpartum vaccination cannot transfer antibodies through the placenta, but can reduce transmission from the mother. Infants routinely start DTaP at 2 months; the minimum age is 6 weeks."
           }
         },
         {

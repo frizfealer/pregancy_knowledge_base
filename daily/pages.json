@@ -3789,6 +3789,84 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "tdap-every-pregnancy",
+      "file": "daily/2026-12-28-tdap-every-pregnancy.html",
+      "title": {
+        "zh-Hant": "以前打過，這一胎還是要再打百日咳疫苗：抗體會退，寶寶要到 2 個月才能自己打",
+        "en": "Had the whooping cough shot before? You still need it this pregnancy: antibodies fade, and babies can't get their own until 2 months"
+      },
+      "summary": {
+        "zh-Hant": "CDC 建議每一胎都在第 27–36 週（偏前段）打一劑 Tdap，讓媽媽在出生前把抗體傳給寶寶。跟媽媽沒打相比，寶寶 2 個月前得百日咳的風險低約 78%，住院低約 91%；產後才打則保護不到寶寶。",
+        "en": "The CDC recommends one Tdap dose in every pregnancy, at weeks 27–36 and preferably early, so you pass antibodies to the baby before birth. Compared with no dose, it cuts whooping cough in babies under 2 months by about 78% and hospitalized cases by about 91%; a dose after birth doesn't protect the baby."
+      },
+      "tags": [
+        "health",
+        "education",
+        "mid",
+        "w20",
+        "learn"
+      ],
+      "sources": [
+        "https://www.cdc.gov/pertussis/vaccines/tdap-vaccination-during-pregnancy.html",
+        "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
+        "https://www.nhs.uk/pregnancy/keeping-well/whooping-cough-vaccination/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754921/"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "以前打過百日咳疫苗，這一胎還要打嗎？為什麼？",
+            "en": "You've had a whooping cough shot before. Do you need it again this pregnancy, and why?"
+          },
+          "a": {
+            "zh-Hant": "要，每一胎都要。抗體會隨時間減少，孕期打才能讓媽媽在出生前把高濃度抗體傳給寶寶。",
+            "en": "Yes, every pregnancy. Antibodies decrease over time, and a dose in pregnancy lets you pass high levels to the baby before birth."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "CDC 建議懷孕第幾週打 Tdap？",
+            "en": "In which weeks does the CDC recommend Tdap?"
+          },
+          "a": {
+            "zh-Hant": "第 27 到 36 週，最好在前段。",
+            "en": "Weeks 27 to 36, preferably early in that window."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼產後再打不能取代孕期打？",
+            "en": "Why can't a dose after birth replace the one in pregnancy?"
+          },
+          "a": {
+            "zh-Hant": "產後打不會讓寶寶得到免疫力，而寶寶要到 2 個月大才開始打自己的疫苗，中間最脆弱的時期就沒有保護。",
+            "en": "A dose after birth gives the baby no immunity, and the baby's own shots don't start until 2 months, leaving the most vulnerable stretch uncovered."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "孕晚期打 Tdap，效果有多大？",
+            "en": "How much does a third-trimester Tdap dose help?"
+          },
+          "a": {
+            "zh-Hant": "跟媽媽沒打的寶寶比，2 個月前得百日咳的風險低約 78%，住院個案低約 91%。",
+            "en": "Compared with babies whose mothers weren't vaccinated, about 78% lower risk of whooping cough before 2 months, and about 91% lower for cases needing a hospital."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "家人或保母沒打到最新，最晚什麼時候要打？",
+            "en": "If family or a nanny isn't up to date, when should they get vaccinated?"
+          },
+          "a": {
+            "zh-Hant": "至少在見寶寶前 2 週。",
+            "en": "At least 2 weeks before meeting the baby."
+          }
+        }
+      ]
     }
   ]
 }

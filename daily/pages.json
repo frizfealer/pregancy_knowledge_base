@@ -3873,27 +3873,29 @@
       "slug": "add-newborn-to-insurance",
       "file": "daily/2026-12-29-add-newborn-to-insurance.html",
       "title": {
-        "zh-Hant": "家庭健保不會自動多保一個寶寶：公司健保通常只給 30 天加保，市場保險 60 天",
-        "en": "Family coverage doesn't add your baby by itself: employer plans give you 30 days, marketplace plans 60"
+        "zh-Hant": "寶寶出生後要儘快加保：公司健保至少 30 天，市場保險通常 60 天",
+        "en": "Enroll your newborn promptly: employer plans allow at least 30 days, marketplace plans generally 60"
       },
       "summary": {
-        "zh-Hant": "生產會開啟特殊投保期。公司團體健保要在出生後 30 天內通知計畫，NY State of Health 等市場保險要在 60 天內幫寶寶投保；期限內辦好，保障都從出生當天算起。生產時有 Medicaid，寶寶自動加入。期限從出生就開始倒數，所以現在就先問清楚表格和保費。",
-        "en": "A birth opens a special enrollment period. Employer group plans need notice within 30 days of the birth; marketplace plans such as NY State of Health need the baby enrolled within 60 days. Done in time, coverage counts from the day of birth. With Medicaid at birth, the baby is enrolled automatically. The clock starts at birth, so learn the form and premium now."
+        "zh-Hant": "生產會開啟特殊投保期。符合資格的公司團體健保至少給 30 天申請；市場保險通常為 60 天，及時辦好通常從出生當天生效。生產時有 Medicaid，寶寶自動符合資格，但仍應確認保障。先問清楚表格、保費和生效日，出生後儘快辦理。",
+        "en": "Birth opens a special enrollment period. Eligible employer group plans allow at least 30 days; marketplace plans generally allow 60 days, with timely coverage usually effective from birth. Medicaid at birth establishes automatic eligibility, but confirm coverage. Learn the forms, premiums and effective date now, and apply promptly after birth."
       },
       "tags": [
         "resources",
         "mid",
-        "w20",
         "learn"
       ],
       "sources": [
         "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/life-changes-require-health-choices",
-        "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption",
-        "https://www.dol.gov/node/63429",
+        "https://www.dfs.ny.gov/consumers/womens_healthcare",
+        "https://webapps.dol.gov/elaws/ebsa/health/employer/1C18.asp?1C17=N&1C18=Y&1C19=Y&1C20=Y&1C21=Y&1D22=N&1D24=NA&1D25=Y&1D26=Y&1D27=Y&1D28=Y&1d22=Y&1d23=N&1d24=Y&1d25=Y&1d26=N&1e29=N&end=Y",
         "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
         "https://nystateofhealth.ny.gov/specialenrollment",
         "https://www.nyc.gov/site/ochia/coverage-care/special-enrollment-period.page",
-        "https://www.nysenate.gov/legislation/laws/ISC/3216"
+        "https://www.nysenate.gov/legislation/laws/ISC/3216",
+        "https://www.nysenate.gov/legislation/laws/ISC/4328",
+        "https://press.health.ny.gov/2026-10-28_new-york-state-department-health-announces-open-enrollment-2027-coverage",
+        "https://healthweb-back.health.ny.gov/health_care/medicaid/program/update/2022/no01_2022-01.htm"
       ],
       "cards": [
         {
@@ -3902,8 +3904,8 @@
             "en": "Within how many days of the birth must you notify an employer plan?"
           },
           "a": {
-            "zh-Hant": "30 天內；計畫可以要求書面通知。",
-            "en": "Within 30 days; the plan can require written notice."
+            "zh-Hant": "至少 30 天；建議出生後儘快申請，計畫可能要求書面通知。",
+            "en": "At least 30 days; apply promptly after birth. Written notice may be required."
           }
         },
         {
@@ -3912,8 +3914,8 @@
             "en": "On a marketplace plan such as NY State of Health, how long do you have to enroll the baby, and when does coverage start?"
           },
           "a": {
-            "zh-Hant": "出生後 60 天內；保障從出生當天開始。",
-            "en": "Within 60 days of the birth; coverage starts on the day of birth."
+            "zh-Hant": "一般出生後 60 天內；保障通常從出生當天開始，請確認生效日及保費。",
+            "en": "Generally within 60 days of birth; coverage usually starts at birth. Confirm the effective date and premiums."
           }
         },
         {
@@ -3932,8 +3934,8 @@
             "en": "If the mother has Medicaid at the birth, do you need to apply for the baby?"
           },
           "a": {
-            "zh-Hant": "不用，寶寶自動加入，而且至少一年都符合資格。",
-            "en": "No. The baby is enrolled automatically and stays eligible for at least a year."
+            "zh-Hant": "不需另行申請才能取得資格；寶寶自動符合資格至少一年，但仍應確認通報及保障。",
+            "en": "No separate application is needed to establish eligibility; the baby is automatically eligible for at least one year. Confirm reporting and coverage."
           }
         }
       ]

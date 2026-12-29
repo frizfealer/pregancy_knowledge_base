@@ -3867,6 +3867,76 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "add-newborn-to-insurance",
+      "file": "daily/2026-12-29-add-newborn-to-insurance.html",
+      "title": {
+        "zh-Hant": "家庭健保不會自動多保一個寶寶：公司健保通常只給 30 天加保，市場保險 60 天",
+        "en": "Family coverage doesn't add your baby by itself: employer plans give you 30 days, marketplace plans 60"
+      },
+      "summary": {
+        "zh-Hant": "生產會開啟特殊投保期。公司團體健保要在出生後 30 天內通知計畫，NY State of Health 等市場保險要在 60 天內幫寶寶投保；期限內辦好，保障都從出生當天算起。生產時有 Medicaid，寶寶自動加入。期限從出生就開始倒數，所以現在就先問清楚表格和保費。",
+        "en": "A birth opens a special enrollment period. Employer group plans need notice within 30 days of the birth; marketplace plans such as NY State of Health need the baby enrolled within 60 days. Done in time, coverage counts from the day of birth. With Medicaid at birth, the baby is enrolled automatically. The clock starts at birth, so learn the form and premium now."
+      },
+      "tags": [
+        "resources",
+        "mid",
+        "w20",
+        "learn"
+      ],
+      "sources": [
+        "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/life-changes-require-health-choices",
+        "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption",
+        "https://www.dol.gov/node/63429",
+        "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+        "https://nystateofhealth.ny.gov/specialenrollment",
+        "https://www.nyc.gov/site/ochia/coverage-care/special-enrollment-period.page",
+        "https://www.nysenate.gov/legislation/laws/ISC/3216"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "公司健保要在寶寶出生後幾天內通知？",
+            "en": "Within how many days of the birth must you notify an employer plan?"
+          },
+          "a": {
+            "zh-Hant": "30 天內；計畫可以要求書面通知。",
+            "en": "Within 30 days; the plan can require written notice."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "在 NY State of Health 等市場保險，幫寶寶投保的期限是幾天？保障從哪天開始？",
+            "en": "On a marketplace plan such as NY State of Health, how long do you have to enroll the baby, and when does coverage start?"
+          },
+          "a": {
+            "zh-Hant": "出生後 60 天內；保障從出生當天開始。",
+            "en": "Within 60 days of the birth; coverage starts on the day of birth."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "既然加保是生完才辦，為什麼要在孕期就先問清楚？",
+            "en": "You add the baby after the birth, so why find out the rules during pregnancy?"
+          },
+          "a": {
+            "zh-Hant": "因為期限從出生當天就開始倒數，而那幾週最忙；先知道天數、表格和保費，生完只要送出就好。",
+            "en": "Because the clock starts on the day of birth, in the busiest weeks; knowing the deadline, form and premium ahead means you only have to submit it."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "生產時媽媽有 Medicaid，寶寶要另外申請嗎？",
+            "en": "If the mother has Medicaid at the birth, do you need to apply for the baby?"
+          },
+          "a": {
+            "zh-Hant": "不用，寶寶自動加入，而且至少一年都符合資格。",
+            "en": "No. The baby is enrolled automatically and stays eligible for at least a year."
+          }
+        }
+      ]
     }
   ]
 }

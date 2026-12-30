@@ -3943,18 +3943,17 @@
       "slug": "pregnancy-weight-gain-by-bmi",
       "file": "daily/2026-12-30-pregnancy-weight-gain-by-bmi.html",
       "title": {
-        "zh-Hant": "孕期體重只有 3 成人增加得剛好：該胖多少，要看懷孕前的 BMI",
-        "en": "Only about 1 in 3 pregnant women gain the recommended amount: your target depends on your BMI before pregnancy"
+        "zh-Hant": "孕期增重多少才適合？看孕前 BMI，也留意突然增加的警訊",
+        "en": "How much pregnancy weight gain is appropriate? Start with pre-pregnancy BMI and watch for sudden gain"
       },
       "summary": {
-        "zh-Hant": "美國 CDC 依懷孕前 BMI 給增重範圍，BMI 正常、懷一個寶寶建議增加 25–35 磅（11.5–16 公斤）。寶寶只佔大約四分之一，其餘是血液、羊水、胎盤和養分儲備。大部分重量在 20 週後才上來，熱量從第二孕期起每天多約 340 大卡；增太多或太少都有代價，但不要自己節食。",
-        "en": "The CDC sets a gain range by pre-pregnancy BMI: 25–35 lb (11.5–16 kg) for a normal BMI and one baby. The baby is only about a quarter of it; the rest is blood, fluid, the placenta and stored nutrients. Most weight goes on after week 20, and calorie needs rise by about 340 a day in the second trimester. Too much or too little both carry costs, but don't diet on your own."
+        "zh-Hant": "美國單胎孕期增重目標依孕前 BMI 訂定；正常 BMI 為 25–35 磅（11.5–16 公斤）。從孕早期追蹤，孕中晚期每週參考值及熱量需求因人而異。不要自行節食；突然增重或嚴重水腫等警訊要及時就醫。",
+        "en": "U.S. singleton weight-gain targets depend on pre-pregnancy BMI: 25–35 lb (11.5–16 kg) for normal BMI. Track from early pregnancy; weekly gain and calorie needs vary. Avoid self-directed weight loss and seek prompt care for sudden gain or severe swelling."
       },
       "tags": [
         "growth",
         "health",
         "mid",
-        "w20",
         "learn"
       ],
       "sources": [
@@ -3962,8 +3961,13 @@
         "https://www.niddk.nih.gov/health-information/weight-management/health-tips-pregnant-women",
         "https://www.nhs.uk/pregnancy/keeping-well/weight-gain/",
         "https://www.marchofdimes.org/find-support/topics/pregnancy/weight-gain-during-pregnancy",
-        "https://pmc.ncbi.nlm.nih.gov/articles/5815056",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8689430"
+        "https://pubmed.ncbi.nlm.nih.gov/28586887/",
+        "https://cdn.jamanetwork.com/article-minimal/2787201",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK32799/?report=reader",
+        "https://www.cdc.gov/mmwr/volumes/65/wr/mm6540a10.htm",
+        "https://www.nyc.gov/site/doh/health/health-topics/pregnancy-help.page",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/",
+        "https://www.bmj.com/content/391/bmj-2025-085710.abstract"
       ],
       "cards": [
         {
@@ -3978,22 +3982,22 @@
         },
         {
           "q": {
-            "zh-Hant": "第一、二、三孕期，每天各要多吃多少熱量？",
-            "en": "How many extra calories a day in the first, second and third trimesters?"
+            "zh-Hant": "孕前體重正常、單胎孕婦，各孕期每天額外熱量的通常參考值是什麼？",
+            "en": "For a singleton pregnancy with healthy pre-pregnancy weight, what are the typical extra daily energy needs?"
           },
           "a": {
-            "zh-Hant": "第一孕期一般不用多；第二孕期約 340 大卡；第三孕期約 450 大卡。",
-            "en": "Generally none in the first; about 340 in the second; about 450 in the third."
+            "zh-Hant": "第一孕期通常 0 大卡、第二孕期約 340 大卡、第三孕期約 450 大卡；個別需求由醫護評估。",
+            "en": "Usually 0 kcal, 340 kcal and 450 kcal per day respectively; individual needs vary."
           }
         },
         {
           "q": {
-            "zh-Hant": "為什麼現在（20 週左右）開始注意體重？",
-            "en": "Why start paying attention to weight around week 20?"
+            "zh-Hant": "什麼時候開始追蹤孕期增重？何時需立即聯絡產科？",
+            "en": "When should weight tracking start, and when should you contact obstetric care promptly?"
           },
           "a": {
-            "zh-Hant": "因為多數人的孕期體重大多在 20 週後才增加，熱量需求也從第二孕期開始變多。",
-            "en": "Because most pregnancy weight goes on after week 20, and calorie needs rise from the second trimester."
+            "zh-Hant": "從孕早期開始；一天突然增加超過 2 磅（約 0.9 公斤）立即聯絡產科，嚴重手臉水腫、持續頭痛、視力改變或呼吸困難立即就醫。",
+            "en": "Start in early pregnancy. Contact obstetric care promptly for sudden gain over 2 lb in one day; seek immediate care for extreme hand/face swelling, persistent headache, vision changes or trouble breathing."
           }
         },
         {
@@ -4008,12 +4012,12 @@
         },
         {
           "q": {
-            "zh-Hant": "美國大約多少比例的孕婦增重落在建議範圍內？",
-            "en": "About what share of U.S. pregnant women gain within the recommended range?"
+            "zh-Hant": "CDC 2015 年足月單胎分娩資料中，多少比例在增重建議範圍內？",
+            "en": "In CDC's 2015 full-term singleton birth data, what proportion gained within guidelines?"
           },
           "a": {
-            "zh-Hant": "約 3 分之 1；約 2 分之 1 增得比建議多，約 5 分之 1 比建議少。",
-            "en": "About 1 in 3; about 1 in 2 gain more and about 1 in 5 gain less."
+            "zh-Hant": "32%；48% 高於、21% 低於（四捨五入）。是歷史資料而非現況估計。",
+            "en": "32%; 48% above and 21% below (rounded). These are historical, not current estimates."
           }
         }
       ]

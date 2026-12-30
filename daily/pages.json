@@ -3937,6 +3937,86 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "pregnancy-weight-gain-by-bmi",
+      "file": "daily/2026-12-30-pregnancy-weight-gain-by-bmi.html",
+      "title": {
+        "zh-Hant": "孕期體重只有 3 成人增加得剛好：該胖多少，要看懷孕前的 BMI",
+        "en": "Only about 1 in 3 pregnant women gain the recommended amount: your target depends on your BMI before pregnancy"
+      },
+      "summary": {
+        "zh-Hant": "美國 CDC 依懷孕前 BMI 給增重範圍，BMI 正常、懷一個寶寶建議增加 25–35 磅（11.5–16 公斤）。寶寶只佔大約四分之一，其餘是血液、羊水、胎盤和養分儲備。大部分重量在 20 週後才上來，熱量從第二孕期起每天多約 340 大卡；增太多或太少都有代價，但不要自己節食。",
+        "en": "The CDC sets a gain range by pre-pregnancy BMI: 25–35 lb (11.5–16 kg) for a normal BMI and one baby. The baby is only about a quarter of it; the rest is blood, fluid, the placenta and stored nutrients. Most weight goes on after week 20, and calorie needs rise by about 340 a day in the second trimester. Too much or too little both carry costs, but don't diet on your own."
+      },
+      "tags": [
+        "growth",
+        "health",
+        "mid",
+        "w20",
+        "learn"
+      ],
+      "sources": [
+        "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html",
+        "https://www.niddk.nih.gov/health-information/weight-management/health-tips-pregnant-women",
+        "https://www.nhs.uk/pregnancy/keeping-well/weight-gain/",
+        "https://www.marchofdimes.org/find-support/topics/pregnancy/weight-gain-during-pregnancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/5815056",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8689430"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "懷孕前 BMI 18.5–24.9、懷一個寶寶，建議總共增加多少？",
+            "en": "With a pre-pregnancy BMI of 18.5–24.9 and one baby, how much should you gain in total?"
+          },
+          "a": {
+            "zh-Hant": "25–35 磅（約 11.5–16 公斤）。",
+            "en": "25–35 lb (about 11.5–16 kg)."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "第一、二、三孕期，每天各要多吃多少熱量？",
+            "en": "How many extra calories a day in the first, second and third trimesters?"
+          },
+          "a": {
+            "zh-Hant": "第一孕期一般不用多；第二孕期約 340 大卡；第三孕期約 450 大卡。",
+            "en": "Generally none in the first; about 340 in the second; about 450 in the third."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼現在（20 週左右）開始注意體重？",
+            "en": "Why start paying attention to weight around week 20?"
+          },
+          "a": {
+            "zh-Hant": "因為多數人的孕期體重大多在 20 週後才增加，熱量需求也從第二孕期開始變多。",
+            "en": "Because most pregnancy weight goes on after week 20, and calorie needs rise from the second trimester."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "已經增得比建議多，為什麼不該自己節食？",
+            "en": "If you're above the range, why not diet?"
+          },
+          "a": {
+            "zh-Hant": "NHS 說懷孕期間節食可能傷害寶寶的健康；指引建議的是均衡飲食、規律活動，並和醫師一起追蹤。",
+            "en": "The NHS says dieting in pregnancy may harm the baby's health; guidance recommends balanced eating, regular activity and tracking with your provider."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "美國大約多少比例的孕婦增重落在建議範圍內？",
+            "en": "About what share of U.S. pregnant women gain within the recommended range?"
+          },
+          "a": {
+            "zh-Hant": "約 3 分之 1；約 2 分之 1 增得比建議多，約 5 分之 1 比建議少。",
+            "en": "About 1 in 3; about 1 in 2 gain more and about 1 in 5 gain less."
+          }
+        }
+      ]
     }
   ]
 }

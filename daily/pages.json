@@ -4017,6 +4017,74 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "slug": "fetal-development-guides",
+      "file": "daily/2026-12-31-fetal-development-guides.html",
+      "title": {
+        "zh-Hant": "20 週的寶寶是 16 公分還是 25 公分？兩個都對：看逐週發育指南前，先看它怎麼量",
+        "en": "Is a 20-week baby 16 cm or 25 cm? Both are right: before reading a week-by-week guide, check how it measures"
+      },
+      "summary": {
+        "zh-Hant": "懷孕剛好過半。Mayo Clinic 量頭頂到屁股，20 週約 16 公分；英國 NHS 從這週改量頭頂到腳跟，約 25.6 公分。懷孕週數從最後一次月經算，所以 20 週是受孕後約 18 週。這裡整理 4 份醫療機構的逐週發育指南，挑一份跟著看。",
+        "en": "You're halfway. Mayo Clinic measures crown to rump, about 16 cm at 20 weeks; the NHS switches this week to head to heel, about 25.6 cm. Pregnancy weeks count from the last period, so week 20 is about 18 weeks after conception. Here are four week-by-week guides from medical organizations; pick one to follow."
+      },
+      "tags": [
+        "growth",
+        "education",
+        "mid",
+        "w20",
+        "curated"
+      ],
+      "sources": [
+        "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/fetal-development/art-20046151",
+        "https://medlineplus.gov/ency/article/002398.htm",
+        "https://my.clevelandclinic.org/health/articles/7247-fetal-development-stages-of-growth"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "20 週的寶寶，為什麼有的說 16 公分、有的說 25.6 公分？",
+            "en": "Why do some sources say a 20-week baby is 16 cm and others 25.6 cm?"
+          },
+          "a": {
+            "zh-Hant": "量法不同：16 公分是頭頂到屁股（Mayo），25.6 公分是頭頂到腳跟（NHS）。",
+            "en": "Different measurements: 16 cm is crown to rump (Mayo); 25.6 cm is head to heel (NHS)."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼前半段的身長只量到屁股？",
+            "en": "Why do early lengths stop at the bottom?"
+          },
+          "a": {
+            "zh-Hant": "因為早期寶寶的腿蜷在身前，很難看清楚、量準。",
+            "en": "Because early on the legs are curled up and hard to see and measure."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "懷孕 20 週，等於受孕後幾週？為什麼？",
+            "en": "Week 20 of pregnancy is how many weeks after conception, and why?"
+          },
+          "a": {
+            "zh-Hant": "約 18 週。懷孕週數從最後一次月經第一天算，比受孕早大約兩週。",
+            "en": "About 18. Pregnancy weeks count from the first day of the last period, about two weeks before conception."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "20 週約 320 公克，到 40 週左右大約多重？",
+            "en": "About 320 g at 20 weeks; about how much around week 40?"
+          },
+          "a": {
+            "zh-Hant": "約 7–9 磅（3.2–4.1 公斤），大約是現在的 10 倍以上。",
+            "en": "About 7–9 lb (3.2–4.1 kg), roughly ten times as much or more."
+          }
+        }
+      ]
     }
   ]
 }

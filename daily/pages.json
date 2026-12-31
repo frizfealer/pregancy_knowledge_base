@@ -4023,25 +4023,27 @@
       "slug": "fetal-development-guides",
       "file": "daily/2026-12-31-fetal-development-guides.html",
       "title": {
-        "zh-Hant": "20 週的寶寶是 16 公分還是 25 公分？兩個都對：看逐週發育指南前，先看它怎麼量",
-        "en": "Is a 20-week baby 16 cm or 25 cm? Both are right: before reading a week-by-week guide, check how it measures"
+        "zh-Hant": "胎兒身長為什麼有兩個數字？看逐週發育指南前，先看它怎麼量",
+        "en": "Why do fetal length estimates differ? Check how week-by-week guides measure"
       },
       "summary": {
-        "zh-Hant": "懷孕剛好過半。Mayo Clinic 量頭頂到屁股，20 週約 16 公分；英國 NHS 從這週改量頭頂到腳跟，約 25.6 公分。懷孕週數從最後一次月經算，所以 20 週是受孕後約 18 週。這裡整理 4 份醫療機構的逐週發育指南，挑一份跟著看。",
-        "en": "You're halfway. Mayo Clinic measures crown to rump, about 16 cm at 20 weeks; the NHS switches this week to head to heel, about 25.6 cm. Pregnancy weeks count from the last period, so week 20 is about 18 weeks after conception. Here are four week-by-week guides from medical organizations; pick one to follow."
+        "zh-Hant": "以懷孕 20 週為例，Mayo Clinic 的頭臀長參考值約 16 公分，NHS 的頭到腳跟參考值約 25.6 公分。兩者並非個別胎兒的實測值。認識四份發育指南，以及孕中期超音波如何評估胎兒大小。",
+        "en": "At 20 weeks, for example, Mayo Clinic gives about 16 cm crown to rump, while NHS gives about 25.6 cm head to heel. Neither figure is an individual measurement. Explore four development guides and how mid-pregnancy ultrasound assesses fetal size."
       },
       "tags": [
         "growth",
         "education",
         "mid",
-        "w20",
         "curated"
       ],
       "sources": [
         "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/2nd-trimester/week-20/",
         "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/fetal-development/art-20046151",
         "https://medlineplus.gov/ency/article/002398.htm",
-        "https://my.clevelandclinic.org/health/articles/7247-fetal-development-stages-of-growth"
+        "https://my.clevelandclinic.org/health/articles/7247-fetal-development-stages-of-growth",
+        "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.24888",
+        "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
+        "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
       ],
       "cards": [
         {
@@ -4076,12 +4078,12 @@
         },
         {
           "q": {
-            "zh-Hant": "20 週約 320 公克，到 40 週左右大約多重？",
-            "en": "About 320 g at 20 weeks; about how much around week 40?"
+            "zh-Hant": "孕中期超音波通常用哪些測量評估胎兒大小？",
+            "en": "What measurements are commonly used to assess fetal size at the mid-trimester scan?"
           },
           "a": {
-            "zh-Hant": "約 7–9 磅（3.2–4.1 公斤），大約是現在的 10 倍以上。",
-            "en": "About 7–9 lb (3.2–4.1 kg), roughly ten times as much or more."
+            "zh-Hant": "雙頂徑、頭圍、腹圍和股骨長；由醫護依孕週及參考圖表解讀。",
+            "en": "Biparietal diameter, head circumference, abdominal circumference and femur length, interpreted using gestational age and reference charts."
           }
         }
       ]

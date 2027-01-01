@@ -4085,6 +4085,86 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "birth-hospital-csection-rate",
+      "file": "daily/2027-01-01-birth-hospital-csection-rate.html",
+      "title": {
+        "zh-Hant": "同樣是低風險的第一胎，剖腹率可以差 10 倍：選生產醫院前，先查這個數字",
+        "en": "Same low-risk first birth, up to ten times the C-section rate: check this number before choosing where to give birth"
+      },
+      "summary": {
+        "zh-Hant": "第一胎、足月、單胞胎、頭朝下的生產，2023 年紐約州有 29.6% 剖腹，高於全美 26.6% 和 23.6% 的全國目標；醫院之間的差距更大。紐約州法律要求醫院提供生產資料，Leapfrog 公布個別醫院的數字。拿它去問你的醫師，再確認醫院的周產期等級。",
+        "en": "In 2023, 29.6% of first, full-term, single, head-down births in New York were cesareans, above the U.S. 26.6% and the 23.6% national goal; hospitals differ even more. New York law makes hospitals share their childbirth data, and Leapfrog publishes each hospital's rate. Take it to your doctor, and check the hospital's perinatal level."
+      },
+      "tags": [
+        "resources",
+        "education",
+        "mid",
+        "w20",
+        "learn"
+      ],
+      "sources": [
+        "https://profiles.health.ny.gov/hospital/pages/maternity",
+        "https://healthweb-back.health.ny.gov/facilities/hospital/maternity/",
+        "https://healthweb-back.health.ny.gov/publications/2901/",
+        "https://www.americashealthrankings.org/explore/health-of-women-and-children/measure/low_risk_cesarean/state/NY",
+        "https://hcup-us.ahrq.gov/reports/statbriefs/sb211-Hospital-Variation-C-sections-2013.jsp",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10873027",
+        "https://stacks.cdc.gov/view/cdc/131046",
+        "https://medlineplus.gov/ency/article/002911.htm",
+        "https://www.nhs.uk/tests-and-treatments/caesarean-section/risks/",
+        "https://leapfroggroup.org/sites/default/files/Files/MaternityCare-report-2025-FINAL_1.pdf",
+        "https://www.leapfroggroup.org/node/4551",
+        "https://healthweb-back.health.ny.gov/community/pregnancy/health_care/perinatal/regionalization_descrip.htm",
+        "https://profiles.health.ny.gov/hospital/designated_center/Level+1+Perinatal+Center",
+        "https://profiles.health.ny.gov/hospital/designated_center/Level+3+Perinatal+Center",
+        "https://profiles.health.ny.gov/Hospital/designated_center/Regional+Perinatal+Center",
+        "https://profiles.health.ny.gov/hospital/designated_center/Level+2+Perinatal+Center"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "比較生產醫院時，最值得看的剖腹率是哪一個？",
+            "en": "Which cesarean rate is most useful for comparing birth hospitals?"
+          },
+          "a": {
+            "zh-Hant": "低風險初產剖腹率（NTSV）：第一胎、足月、單胞胎、頭朝下的生產中剖腹的比例，全國目標 23.6% 以下。",
+            "en": "The low-risk first-birth (NTSV) rate: first, full-term, single, head-down births ending in a C-section; the national goal is 23.6% or lower."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼不直接比整體剖腹率？",
+            "en": "Why not just compare overall cesarean rates?"
+          },
+          "a": {
+            "zh-Hant": "整體剖腹率混進了本來就需要開刀的高風險生產；只看最不需要剖腹的生產，醫院之間才好比較。",
+            "en": "Overall rates include high-risk births that need surgery anyway; looking only at the births least likely to need one makes hospitals comparable."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "剖腹產對下一胎有什麼影響？",
+            "en": "How does a C-section affect the next pregnancy?"
+          },
+          "a": {
+            "zh-Hant": "前置胎盤、植入性胎盤和子宮破裂的風險較高；不過多數人下一胎沒有問題，也大多能嘗試自然產。",
+            "en": "Higher risk of placenta previa, placenta accreta and uterine rupture, though most people have no problems and most can try a vaginal birth."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "紐約州醫院的第一級和第二級，最大差別是什麼？",
+            "en": "What is the main difference between a Level 1 and a Level 2 hospital in New York?"
+          },
+          "a": {
+            "zh-Hant": "第一級只照顧低風險、沒有 NICU；第二級起照顧中度風險、有 NICU。紐約市五個行政區內沒有第一級醫院。",
+            "en": "Level 1 cares for low risk only and has no NICU; Level 2 and up care for moderate risk and have NICUs. No Level 1 hospital is in NYC's five boroughs."
+          }
+        }
+      ]
     }
   ]
 }

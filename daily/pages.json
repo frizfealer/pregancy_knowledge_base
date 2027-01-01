@@ -4091,37 +4091,40 @@
       "slug": "birth-hospital-csection-rate",
       "file": "daily/2027-01-01-birth-hospital-csection-rate.html",
       "title": {
-        "zh-Hant": "同樣是低風險的第一胎，剖腹率可以差 10 倍：選生產醫院前，先查這個數字",
-        "en": "Same low-risk first birth, up to ten times the C-section rate: check this number before choosing where to give birth"
+        "zh-Hant": "選生產醫院前，先查低風險初產剖腹率：但不能只看這個數字",
+        "en": "Choosing a birth hospital? Check its low-risk first-birth C-section rate, but not that number alone"
       },
       "summary": {
-        "zh-Hant": "第一胎、足月、單胞胎、頭朝下的生產，2023 年紐約州有 29.6% 剖腹，高於全美 26.6% 和 23.6% 的全國目標；醫院之間的差距更大。紐約州法律要求醫院提供生產資料，Leapfrog 公布個別醫院的數字。拿它去問你的醫師，再確認醫院的周產期等級。",
-        "en": "In 2023, 29.6% of first, full-term, single, head-down births in New York were cesareans, above the U.S. 26.6% and the 23.6% national goal; hospitals differ even more. New York law makes hospitals share their childbirth data, and Leapfrog publishes each hospital's rate. Take it to your doctor, and check the hospital's perinatal level."
+        "zh-Hant": "2023 年紐約州低風險初產剖腹率為 29.6%，全美為 26.6%；Healthy People 2030 的人口健康目標為 23.6%。這項指標可協助比較醫院，但不是個人剖腹機率，也不能取代醫療必要性與母嬰安全的評估。",
+        "en": "In 2023, the low-risk first-birth C-section rate was 29.6% in New York and 26.6% nationally; the Healthy People 2030 population target is 23.6%. Use this measure to inform hospital comparisons, not as a personal probability or a substitute for medical need and maternal and newborn safety."
       },
       "tags": [
         "resources",
         "education",
         "mid",
-        "w20",
         "learn"
       ],
       "sources": [
         "https://profiles.health.ny.gov/hospital/pages/maternity",
         "https://healthweb-back.health.ny.gov/facilities/hospital/maternity/",
         "https://healthweb-back.health.ny.gov/publications/2901/",
-        "https://www.americashealthrankings.org/explore/health-of-women-and-children/measure/low_risk_cesarean/state/NY",
+        "https://www.americashealthrankings.org/explore/measures/low_risk_cesarean/NY",
         "https://hcup-us.ahrq.gov/reports/statbriefs/sb211-Hospital-Variation-C-sections-2013.jsp",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10873027",
         "https://stacks.cdc.gov/view/cdc/131046",
         "https://medlineplus.gov/ency/article/002911.htm",
         "https://www.nhs.uk/tests-and-treatments/caesarean-section/risks/",
-        "https://leapfroggroup.org/sites/default/files/Files/MaternityCare-report-2025-FINAL_1.pdf",
-        "https://www.leapfroggroup.org/node/4551",
+        "https://www.leapfroggroup.org/sites/default/files/Files/MaternityCare-report-2025-FINAL_1.pdf",
+        "https://www.leapfroggroup.org/news-events/c-section-rates-hold-steady-while-episiotomy-rates-drop-new-national-maternity-care",
         "https://healthweb-back.health.ny.gov/community/pregnancy/health_care/perinatal/regionalization_descrip.htm",
-        "https://profiles.health.ny.gov/hospital/designated_center/Level+1+Perinatal+Center",
-        "https://profiles.health.ny.gov/hospital/designated_center/Level+3+Perinatal+Center",
-        "https://profiles.health.ny.gov/Hospital/designated_center/Regional+Perinatal+Center",
-        "https://profiles.health.ny.gov/hospital/designated_center/Level+2+Perinatal+Center"
+        "https://profiles.health.ny.gov/Hospital/designated_center/Level%2B1%2BPerinatal%2BCenter",
+        "https://profiles.health.ny.gov/hospital/designated_center/Level%2B3%2BPerinatal%2BCenter",
+        "https://profiles.health.ny.gov/hospital/designated_center/Regional%20Perinatal%20Center",
+        "https://profiles.health.ny.gov/hospital/designated_center/Level%2B2%2BPerinatal%2BCenter",
+        "https://odphp.health.gov/healthypeople/objectives-and-data/browse-objectives/pregnancy-and-childbirth/reduce-cesarean-births-among-low-risk-women-no-prior-births-mich-06",
+        "https://www.dfs.ny.gov/consumers/womens_healthcare",
+        "https://www.dol.gov/node/25148",
+        "https://www.nysenate.gov/legislation/laws/PBH/2803-J"
       ],
       "cards": [
         {
@@ -4130,8 +4133,8 @@
             "en": "Which cesarean rate is most useful for comparing birth hospitals?"
           },
           "a": {
-            "zh-Hant": "低風險初產剖腹率（NTSV）：第一胎、足月、單胞胎、頭朝下的生產中剖腹的比例，全國目標 23.6% 以下。",
-            "en": "The low-risk first-birth (NTSV) rate: first, full-term, single, head-down births ending in a C-section; the national goal is 23.6% or lower."
+            "zh-Hant": "低風險初產剖腹率（NTSV）：未曾生產、孕滿 37 週、單胞胎、頭位的生產中剖腹的比例。23.6% 是 Healthy People 2030 的人口目標，不是個人目標。",
+            "en": "The NTSV rate: cesarean births among people with no prior births, at 37 or more completed weeks, with a singleton fetus in vertex presentation. 23.6% is a Healthy People 2030 population target, not an individual goal."
           }
         },
         {
@@ -4140,8 +4143,8 @@
             "en": "Why not just compare overall cesarean rates?"
           },
           "a": {
-            "zh-Hant": "整體剖腹率混進了本來就需要開刀的高風險生產；只看最不需要剖腹的生產，醫院之間才好比較。",
-            "en": "Overall rates include high-risk births that need surgery anyway; looking only at the births least likely to need one makes hospitals comparable."
+            "zh-Hant": "NTSV 限定較相似的生產族群，比整體剖腹率更適合比較，但仍不能消除病情、轉診、樣本大小等差異。必要的剖腹產可以救命。",
+            "en": "NTSV compares a more similar group than the overall rate, but differences in clinical risk, referrals and sample size remain. A medically indicated cesarean can save lives."
           }
         },
         {
@@ -4150,8 +4153,8 @@
             "en": "How does a C-section affect the next pregnancy?"
           },
           "a": {
-            "zh-Hant": "前置胎盤、植入性胎盤和子宮破裂的風險較高；不過多數人下一胎沒有問題，也大多能嘗試自然產。",
-            "en": "Higher risk of placenta previa, placenta accreta and uterine rupture, though most people have no problems and most can try a vaginal birth."
+            "zh-Hant": "前置胎盤、植入性胎盤及子宮破裂風險可能增加。是否適合剖腹後陰道試產，須依子宮切口、既往病史及醫院緊急手術能力個別評估。",
+            "en": "Risks of placenta previa, placenta accreta and uterine rupture can increase. Eligibility for labor after cesarean depends on uterine incision, clinical history and access to emergency surgery."
           }
         },
         {

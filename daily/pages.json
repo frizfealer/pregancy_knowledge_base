@@ -4165,6 +4165,88 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "slug": "sex-in-pregnancy",
+      "file": "daily/2027-01-02-sex-in-pregnancy.html",
+      "title": {
+        "zh-Hant": "懷孕了還能親密嗎？健康的懷孕多半可以：寶寶有子宮肌肉、羊水和黏液栓三層保護",
+        "en": "Is sex still OK in pregnancy? In a healthy pregnancy, usually yes: the uterine wall, amniotic fluid and a mucus plug protect the baby"
+      },
+      "summary": {
+        "zh-Hant": "懷孕健康的話，性行為不會傷到寶寶，也不會造成流產，可以一直到生產前；孕中期通常是性慾最高的時候。多胞胎、前置胎盤、子宮頸閉鎖不全、早產或流產風險，先問醫師；大量出血、羊水流出、抽筋或宮縮不退就打電話。",
+        "en": "In a healthy pregnancy, sex doesn't hurt the baby or cause miscarriage, and it's fine until the birth; desire is usually highest in the second trimester. With twins, placenta previa, an incompetent cervix, or a preterm or miscarriage risk, ask your OB first; call for heavy bleeding, leaking fluid, or cramps or contractions that don't ease."
+      },
+      "tags": [
+        "mind",
+        "health",
+        "mid",
+        "w21",
+        "learn"
+      ],
+      "sources": [
+        "https://www.marchofdimes.org/find-support/topics/pregnancy/sex-during-pregnancy",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/art-20045318?p=1",
+        "https://chop.edu/conditions-diseases/sex-during-pregnancy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3080531",
+        "https://pubmed.ncbi.nlm.nih.gov/11165596/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252402/",
+        "https://pubmed.ncbi.nlm.nih.gov/31521572/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10835432/"
+      ],
+      "cards": [
+        {
+          "q": {
+            "zh-Hant": "性行為時，寶寶靠哪三層保護？",
+            "en": "What three things protect the baby during sex?"
+          },
+          "a": {
+            "zh-Hant": "子宮的肌肉壁、包住寶寶的羊水，以及封住子宮頸口的黏液栓。",
+            "en": "The muscular wall of the uterus, the amniotic fluid around the baby, and the mucus plug sealing the cervix."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "事後肚子變硬，為什麼通常不必擔心？什麼時候要打電話？",
+            "en": "Why is belly tightening after sex usually nothing to worry about, and when should you call?"
+          },
+          "a": {
+            "zh-Hant": "性行為和高潮本來就可能讓子宮收縮。宮縮一直不停、抽筋很痛不退，或出血量像月經時要打電話。",
+            "en": "Sex and orgasm can make the uterus contract. Call if contractions don't settle, cramps are painful and don't ease, or bleeding is heavy like a period."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "哪些情況要先問產檢醫師？",
+            "en": "Which situations call for asking your OB first?"
+          },
+          "a": {
+            "zh-Hant": "多胞胎、流產風險或流產過、早產風險或生過早產兒、子宮頸閉鎖不全、前置胎盤。",
+            "en": "Twins or more, a miscarriage risk or history, a preterm labor risk or a previous premature baby, an incompetent cervix, and placenta previa."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "為什麼口交時不能往陰道吹氣？",
+            "en": "Why must a partner never blow air into the vagina?"
+          },
+          "a": {
+            "zh-Hant": "空氣可能進入血管造成空氣栓塞。非常罕見，但文獻彙整的 22 例中有 18 例死亡。",
+            "en": "Air can enter the bloodstream and cause an air embolism. It's very rare, but 18 of 22 reported cases were fatal."
+          }
+        },
+        {
+          "q": {
+            "zh-Hant": "孕期哪個階段性慾通常最高？",
+            "en": "When in pregnancy is desire usually highest?"
+          },
+          "a": {
+            "zh-Hant": "孕中期。女性在孕早期最低，男性在孕晚期最低。",
+            "en": "The second trimester. Women's desire is lowest in the first trimester, men's in the third."
+          }
+        }
+      ]
     }
   ]
 }
